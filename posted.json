@@ -384,6 +384,13 @@
       "platform": "instagram",
       "at": "2026-11-28T18:58:29Z",
       "ref": "https://www.instagram.com/stories/truthwithdata/4040559974731607062"
+    },
+    {
+      "id": "2026-11-29-nl-bf",
+      "platform": "newsletter",
+      "at": "2026-11-29T07:57:30Z",
+      "ref": "",
+      "skipped": "Kit not connected"
     }
   ]
 }
