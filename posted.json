@@ -409,6 +409,12 @@
       "platform": "linkedin",
       "at": "2026-12-01T07:57:30Z",
       "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533439051576672256/"
+    },
+    {
+      "id": "2026-12-01-ig-crime",
+      "platform": "instagram",
+      "at": "2026-12-01T18:57:33Z",
+      "ref": "https://www.instagram.com/p/DgarOfJCdUm/"
     }
   ]
 }
