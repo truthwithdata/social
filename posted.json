@@ -421,6 +421,25 @@
       "platform": "instagram",
       "at": "2026-12-01T18:57:58Z",
       "ref": "https://www.instagram.com/stories/truthwithdata/4042734044052291474"
+    },
+    {
+      "id": "2026-12-02-li-salary",
+      "platform": "linkedin",
+      "at": "2026-12-02T07:58:30Z",
+      "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533801435403034624/"
+    },
+    {
+      "id": "2026-12-02-x-crime",
+      "platform": "x",
+      "at": "2026-12-02T07:58:30Z",
+      "ref": "",
+      "skipped": "X not connected"
+    },
+    {
+      "id": "2026-12-02-tt-crime",
+      "platform": "tiktok",
+      "at": "2026-12-02T07:58:30Z",
+      "ref": "v_inbox_file~v2.7714612171208116246"
     }
   ]
 }
