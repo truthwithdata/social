@@ -1,0 +1,24 @@
+{
+ "out_dir": "img/2026-12-07/money-happiness",
+ "prefix": "money-happiness",
+ "source": "Source: World Happiness Report 2026; World Bank WDI",
+ "slides": [
+  {"type": "title", "h1": "Does money buy happiness?", "p": "Life satisfaction and income in 144 countries, 2023&ndash;2025.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "Each time income per person doubles", "big": "+0.55", "p": "points of life satisfaction on a 0&ndash;10 scale, on average (95% CI 0.48 to 0.62).", "small": "A comparison between countries, not proof of cause"},
+  {"type": "bars", "h2": "Average score, selected income bands (GDP per person, PPP)", "bars": [
+    {"label": "Under $2,500", "value": 4.0, "text": "4.0"},
+    {"label": "$5,000&ndash;10,000", "value": 4.87, "text": "4.9"},
+    {"label": "$10,000&ndash;20,000", "value": 5.50, "text": "5.5"},
+    {"label": "$20,000&ndash;40,000", "value": 6.12, "text": "6.1"},
+    {"label": "$40,000&ndash;80,000", "value": 6.65, "text": "6.6"}], "p": "Income accounts for about 62% of the differences between countries."},
+  {"type": "stat", "h2": "No plateau for countries", "big": "+0.54", "p": "per doubling in the richest third of countries, against <b>+0.40</b> in the poorest third.", "small": "Above $50,000 there are only 26 countries, too few to rule out a flattening there"},
+  {"type": "stat", "h2": "But each extra dollar counts for less", "big": "$2k = $40k", "tone": "amber", "p": "Going from $2,000 to $4,000 goes with the same rise as going from $40,000 to $80,000.", "small": "It takes a doubling each time"},
+  {"type": "bars", "h2": "Share of what the report&rsquo;s six factors explain", "bars": [
+    {"label": "Social support", "value": 34, "text": "34%"},
+    {"label": "GDP per person", "value": 22, "text": "22%"},
+    {"label": "Freedom to make life choices", "value": 20, "text": "20%"},
+    {"label": "Healthy life expectancy", "value": 18, "text": "18%"},
+    {"label": "Corruption and generosity", "value": 5, "text": "5%"}], "highlight": 0, "p": "Having someone to count on matters more than income here."},
+  {"type": "cta", "h2": "How happy is a country like yours?", "p": "See any country&rsquo;s score, what its income predicts, and its trend since 2009&ndash;2011.", "cta": "Free lookup: link in bio", "small": "National averages from surveys of about 1,000 people a year per country."}
+ ]
+}
