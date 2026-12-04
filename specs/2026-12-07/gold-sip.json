@@ -1,0 +1,19 @@
+{
+ "out_dir": "img/2026-12-07/gold-sip",
+ "prefix": "gold-sip",
+ "source": "Source: World Bank; FRED; OECD. SIPs from April 1993 to Oct 2026",
+ "slides": [
+  {"type": "title", "h1": "How much gold in a Sensex SIP?", "p": "Not gold or shares, but how much of each. We tested every start month since 1993.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "Gold and the Sensex rarely move together", "big": "&minus;0.04", "p": "Correlation of their monthly returns, April 1993 to October 2026: no relationship at all.", "small": "Which is why mixing them can help"},
+  {"type": "bars", "h2": "Typical (median) 10-year SIP return, a year", "bars": [
+    {"label": "All Sensex", "value": 13.9, "text": "13.9%"},
+    {"label": "10% gold", "value": 14.0, "text": "14.0%"},
+    {"label": "20% gold", "value": 14.3, "text": "14.3%"},
+    {"label": "30% gold", "value": 14.4, "text": "14.4%"},
+    {"label": "All gold", "value": 10.7, "text": "10.7%"}], "highlight": 2, "p": "A 10&ndash;30% gold slice did not lower the typical result."},
+  {"type": "list", "h2": "The worst start month did better", "items": ["All Sensex: <b>&minus;1.7%</b> a year", "10% gold: <b>&minus;0.9%</b>", "20% gold: <b>&minus;0.1%</b>", "30% gold: <b>+0.6%</b>"], "p": "10-year SIPs; the worst one began in May 1993."},
+  {"type": "stat", "h2": "And the falls were smaller", "big": "47% &rarr; 34%", "p": "Median worst fall of a lump sum over 10 years: all Sensex vs 30% gold.", "small": "With 20% gold it was 39%"},
+  {"type": "list", "h2": "Read this before you act on it", "items": ["<b>One 33-year history</b>, ending in a gold boom", "283 start months, but only <b>3 separate decades</b>", "<b>No costs or taxes</b>; Sensex dividends are assumed at 1.25%", "World gold price in rupees, not shop prices", "Rebalanced back to the target once a year"]},
+  {"type": "cta", "h2": "Try your own SIP", "p": "Pick the months, the amount and the gold share.", "cta": "Free backtester: link in bio", "small": "Not financial advice. Past returns don&rsquo;t predict future ones."}
+ ]
+}

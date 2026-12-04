@@ -1,0 +1,212 @@
+{
+ "week": "2026-12-07",
+ "posts": [
+  {
+   "id": "2026-12-08-li-money-happiness",
+   "date": "2026-12-08",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "\"Money can't buy happiness.\" \"Happiness stops rising at $75,000.\" Two of the most repeated claims about wellbeing, and they can't both be right.\n\nI matched the World Happiness Report 2026 with World Bank income data for 144 countries.\n\n1. Each time income per person doubles, average life satisfaction is about 0.55 points higher on a 0 to 10 scale.\n2. I found no plateau between countries. The slope is +0.54 per doubling in the richest third and +0.40 in the poorest.\n3. Each extra dollar still counts for less: going from $2,000 to $4,000 goes with the same rise as going from $40,000 to $80,000.\n4. Money isn't the biggest part. Of what the report's six factors explain, social support gets 34% and GDP per person 22%.\n\nThe limits: these are associations between countries, not proof of cause, and they say nothing certain about what a pay rise would do for you. Only 26 countries are above $50,000 per person, too few to rule out a flattening at the very top.\n\nWhich would you have guessed mattered more, income or having someone to count on?\n\n#DataAnalysis #Wellbeing #Economics",
+   "first_comment": "The full analysis, with the data and Python and R code: https://truthwithdata.com/blog/does-money-buy-happiness.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-08-li-money-happiness\n\nLook up any country: https://truthwithdata.com/tools/how-happy-is-a-country-like-yours.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-08-li-money-happiness",
+   "images": [
+    "img/2026-12-07/li/money-happiness-poster.png",
+    "img/2026-12-07/li/money-happiness-factors.png"
+   ],
+   "note": "Images: the article's own poster and Figure 5. Repost from the Truth with Data page."
+  },
+  {
+   "id": "2026-12-08-ig-money-happiness",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Does money buy happiness? Across 144 countries, yes, slowly: each time income per person doubles, life satisfaction is about 0.55 points higher out of 10, and I found no plateau between countries.\n\nBut each extra dollar counts for less, and social support explains more of the gap between countries than income does. These are national averages and associations, not proof of cause.\n\nLook up any country with the free lookup: link in bio.\n\n#happiness #economics #worldhappinessreport #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-07/money-happiness/money-happiness-1.png",
+    "img/2026-12-07/money-happiness/money-happiness-2.png",
+    "img/2026-12-07/money-happiness/money-happiness-3.png",
+    "img/2026-12-07/money-happiness/money-happiness-4.png",
+    "img/2026-12-07/money-happiness/money-happiness-5.png",
+    "img/2026-12-07/money-happiness/money-happiness-6.png",
+    "img/2026-12-07/money-happiness/money-happiness-7.png"
+   ]
+  },
+  {
+   "id": "2026-12-08-igs-money-happiness",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-07/story/money-happiness-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker to the happiness lookup by hand if you like."
+  },
+  {
+   "id": "2026-12-08-rd-dib-money-happiness",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "dataisbeautiful",
+   "kind": "image",
+   "title": "[OC] Life satisfaction vs GDP per person (PPP, log scale) in 144 countries, 2023-2025",
+   "images": [
+    "img/reddit/money-happiness-bubble-chart-2025.png"
+   ],
+   "first_comment": "Sources: World Happiness Report 2026, Data for Figure 2.1 (Gallup World Poll life evaluations on a 0-10 ladder, three-year averages, about 1,000 people per country per year); World Bank WDI, GDP per capita PPP in constant 2021 international dollars (same three-year mean) and population. Tools: Python.\n\nWhat the line says: each doubling of GDP per person goes with about +0.55 points (95% CI 0.48 to 0.62), R² 0.62. A straight line in raw dollars fits much worse (R² 0.46). Fitted by thirds, the slope is +0.40 in the poorest third and +0.54 in the richest, so I don't see a plateau. Only 26 countries are above $50k, though, and within that group the interval (-0.25 to 0.78) can't rule out a flattening.\n\nCaveats: this is cross-country association, not causation; GDP per person isn't household income; and people may use the scale differently across cultures. Taiwan and Venezuela, among others, are missing for lack of World Bank PPP data.\n\nWrite-up: https://truthwithdata.com/blog/does-money-buy-happiness.html\n\nWhich of the outliers would you most like explained? Botswana is the one that surprised me.",
+   "note": "r/dataisbeautiful (checked 3 Dec): original visualisation tagged [OC]; sources and tools must be in the first comment; plain titles; no flair needed. Posted by hand."
+  },
+  {
+   "id": "2026-12-09-li-money-growth",
+   "date": "2026-12-09",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "Richer countries are happier. That doesn't tell you whether a country gets happier as it gets richer.\n\nEconomists have argued about this since Richard Easterlin's 1974 paper, so I checked the 138 countries with data for both 2009-2011 and 2023-2025.\n\nMostly, they did. 89% got richer and 64% got happier. The fastest-growing quarter gained a median 0.96 points of life satisfaction (0 to 10). The slowest-growing quarter changed by -0.06.\n\nBut 41 countries got richer and less happy:\n\nIndia: income per person up 94%, score from 4.97 to 4.54.\nBangladesh: up 105%, down 0.49.\nIreland: up 107%, down 0.36.\nUnited States: up 27%, from 7.27 to 6.82.\n\nChina is the opposite case: up 128%, from 4.68 to 6.07.\n\nI wouldn't call this a win against Easterlin. Income growth explains only about a quarter of the changes. 2009-2011 was a slump, so some of the gains are recovery. And 14 years is short for a claim about decades.\n\nWhere you live, has life felt better as the economy grew?\n\n#Economics #DataAnalysis #Happiness",
+   "first_comment": "The full analysis for 144 countries, with data and code: https://truthwithdata.com/blog/does-money-buy-happiness.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-09-li-money-growth\n\nSee any country's trend since 2009-2011: https://truthwithdata.com/tools/how-happy-is-a-country-like-yours.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-09-li-money-growth",
+   "images": [
+    "img/2026-12-07/li/money-happiness-growth-infographic.png",
+    "img/2026-12-07/li/money-happiness-growth-quartiles.png"
+   ],
+   "note": "Images: an infographic of the article's figures and Figure 4. Repost from the Truth with Data page."
+  },
+  {
+   "id": "2026-12-09-x-money-happiness",
+   "date": "2026-12-09",
+   "time": "08:00",
+   "platform": "x",
+   "thread": [
+    "Does money buy happiness? I matched the World Happiness Report 2026 with World Bank income data for 144 countries. Short answer: yes, slowly. Thread.",
+    "Each doubling of GDP per person goes with about +0.55 points of life satisfaction (0-10). $2,000 to $4,000 goes with the same rise as $40,000 to $80,000.",
+    "No plateau between countries: +0.54 per doubling in the richest third, +0.40 in the poorest. But above $50,000 there are too few countries to rule out a flattening.",
+    "Of what the report's six factors explain: social support 34%, GDP per person 22%, freedom 20%, healthy life expectancy 18%.",
+    "Since 2009-2011 the fastest-growing countries mostly got happier. Still, 41 got richer and less happy. All of this is association, not proof of cause.",
+    "Data, code and a lookup for any country: https://truthwithdata.com/blog/does-money-buy-happiness.html?utm_source=x&utm_medium=social&utm_campaign=2026-12-09-x-money-happiness"
+   ],
+   "images": [
+    "img/2026-12-07/li/money-happiness-factors.png"
+   ],
+   "note": "Skipped automatically until X is connected. Image: Figure 5 of the article."
+  },
+  {
+   "id": "2026-12-09-tt-money-happiness",
+   "date": "2026-12-09",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-07/reel/money-happiness-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Does money buy happiness? Across 144 countries, each doubling of income goes with +0.55 points of life satisfaction out of 10. No plateau between countries, but social support explains more than income. Free country lookup: link in bio. #happiness #money #economics #datajournalism #truthwithdata",
+   "note": "TikTok inbox draft of Wednesday's Instagram Reel (carousel slides, not AI footage). The -tiktok.mp4 opens on the cover for 0.5 s. Add a sound and post it yourself."
+  },
+  {
+   "id": "2026-12-09-igr-money-happiness",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-07/reel/money-happiness-reel.mp4",
+   "cover": "img/2026-12-07/reel/money-happiness-reel-cover.jpg",
+   "text": "Does money buy happiness? Each time a country's income per person doubles, life satisfaction is about 0.55 points higher out of 10. Each extra dollar counts for less, but I found no plateau between countries.\n\nSocial support explains more than income does. Look up any country: link in bio.\n\n#happiness #money #economics #datajournalism #truthwithdata",
+   "note": "22 s: the seven money and happiness carousel slides plus the logo outro (make_reel.py). Silent via the API; if you post by hand instead, add trending audio."
+  },
+  {
+   "id": "2026-12-10-li-gold-sip",
+   "date": "2026-12-10",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "\"Gold or the Sensex?\" is the wrong question for most people. The useful one is how much of each.\n\nI simulated a monthly SIP starting in every month since April 1993, with different gold shares and the rest in the Sensex, rebalanced once a year.\n\nOver 10 years:\n\nAll Sensex: typical (median) return 13.9% a year, worst start month -1.7%.\n20% gold: typical 14.3%, worst -0.1%.\n30% gold: typical 14.4%, worst +0.6%.\nAll gold: best worst case (+3.7%), but typical only 10.7%.\n\nThe typical worst fall of a lump sum also shrank, from 47% with no gold to 34% to 43% with 10% to 30%. The reason is that the two have moved independently: the correlation of their monthly returns is -0.04.\n\nPlease don't read this as \"put 30% in gold\". It is one 33-year history that ends in a gold boom. The 283 start months overlap, so there are only three separate decades. There are no costs or taxes, and Sensex dividends are an assumed 1.25% a year. This isn't financial advice.\n\nIf you hold gold, did you choose the share on purpose or did it just happen?\n\n#Investing #Gold #DataAnalysis",
+   "first_comment": "The full analysis, with data and Python and R code: https://truthwithdata.com/blog/has-gold-beaten-the-sensex.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-10-li-gold-sip\n\nTry your own months and gold share in the free backtester: https://truthwithdata.com/tools/gold-vs-sensex-sip-backtester.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-10-li-gold-sip",
+   "images": [
+    "img/2026-12-07/li/gold-sip-infographic.png",
+    "img/2026-12-07/li/gold-sip-outcomes.png"
+   ],
+   "note": "Images: an infographic of the article's table and Figure 5. LinkedIn newsletter edition 5 (money and happiness) goes out by hand at 06:30 the same morning."
+  },
+  {
+   "id": "2026-12-10-ig-gold-sip",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "How much gold in a Sensex SIP? In 10-year SIPs started every month since 1993, a 10-30% gold slice did not lower the typical return and lifted the worst one.\n\nThis is one past history ending in a gold boom, with no costs or taxes and assumed dividends. It is not a recommendation.\n\nTry your own mix in the free backtester: link in bio.\n\n#gold #sensex #sip #indianinvestors #truthwithdata",
+   "images": [
+    "img/2026-12-07/gold-sip/gold-sip-1.png",
+    "img/2026-12-07/gold-sip/gold-sip-2.png",
+    "img/2026-12-07/gold-sip/gold-sip-3.png",
+    "img/2026-12-07/gold-sip/gold-sip-4.png",
+    "img/2026-12-07/gold-sip/gold-sip-5.png",
+    "img/2026-12-07/gold-sip/gold-sip-6.png",
+    "img/2026-12-07/gold-sip/gold-sip-7.png"
+   ]
+  },
+  {
+   "id": "2026-12-10-igs-gold-sip",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-07/story/gold-sip-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker to the backtester by hand if you like."
+  },
+  {
+   "id": "2026-12-10-rd-indiainvestments-gold-sip",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "IndiaInvestments",
+   "kind": "self",
+   "flair": "Discussion/Opinion",
+   "title": "I ran 10-year SIPs from every start month since 1993 with 0-100% gold: 10-30% gold lifted the worst case without lowering the median",
+   "text": "Method: monthly SIPs started in every month from April 1993, data to October 2026. Gold is the World Bank monthly international price converted to rupees. The Sensex is the monthly average price index (OECD via FRED) plus an **assumed** 1.25% dividend yield, because I could not get a free long total-return series. Rebalanced to the target once a year. No costs, no taxes.\n\n**10-year SIP, XIRR a year:**\n\n| Gold share | Median | 1 in 10 did worse than | Worst start month | Median worst fall (lump sum) |\n|---|---|---|---|---|\n| 0% | 13.9% | 9.6% | -1.7% | -47% |\n| 10% | 14.0% | 9.7% | -0.9% | -43% |\n| 20% | 14.3% | 9.9% | -0.1% | -39% |\n| 30% | 14.4% | 9.9% | +0.6% | -34% |\n| 50% | 14.3% | 9.0% | +1.8% | -24% |\n| 100% | 10.7% | 5.5% | +3.7% | -20% |\n\nOver 15 years the pattern holds: with 20% gold the worst SIP rose from 8.2% to 9.5% a year, and the median moved from 14.2% to 14.35%.\n\n**Why:** the correlation of monthly returns is -0.04. Part of the gain is rebalancing: against the same mix never rebalanced, it added about 0.4 to 0.8 points a year to the median with 10-30% gold.\n\n**Reasons not to trust it too much:** one 33-year history that ends in a gold boom; 283 ten-year windows but only three separate decades; international gold price, so no import duty or GST; rebalancing in real life has tax and costs, which I left out and which would shrink the benefit.\n\nNot advice, just a description of what happened.\n\nFor those who rebalance between equity and gold: do you do it by selling, or only by redirecting new SIP money, and what has the tax cost been in practice?",
+   "note": "r/IndiaInvestments (checked 3 Dec): no blogspam or link-only posts, no buy/sell recommendations, body required, no flair requirement. Deliberately no link, so it cannot read as promotion. Posted by hand."
+  },
+  {
+   "id": "2026-12-12-ig-happier",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Which countries are happier than their income predicts? Costa Rica scores 7.44 out of 10, almost Denmark's 7.54, with 39% of the income per person. Botswana, Egypt and Lebanon sit far below the line.\n\nThe UK and the US are almost exactly where income predicts. These are national averages from surveys, and cultures may use the scale differently.\n\nLook up any country: link in bio.\n\n#happiness #costarica #worldhappinessreport #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-07/happier/happier-1.png",
+    "img/2026-12-07/happier/happier-2.png",
+    "img/2026-12-07/happier/happier-3.png",
+    "img/2026-12-07/happier/happier-4.png",
+    "img/2026-12-07/happier/happier-5.png",
+    "img/2026-12-07/happier/happier-6.png",
+    "img/2026-12-07/happier/happier-7.png"
+   ]
+  },
+  {
+   "id": "2026-12-12-igs-happier",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-07/story/happier-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker to the happiness lookup by hand if you like."
+  },
+  {
+   "id": "2026-12-12-rd-datasets-money-happiness",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "datasets",
+   "kind": "self",
+   "flair": "dataset",
+   "title": "[self-promotion] Life satisfaction and GDP per person (PPP) by country and year, 2011-2025: merged World Happiness Report + World Bank panel (CSV)",
+   "text": "I merged these for an analysis on whether money buys happiness and am sharing the CSVs in case the matching saves someone an afternoon. This is my own site, hence the tag.\n\n**Main panel** (2,116 rows): year, country, life evaluation (0-10 Cantril ladder), GDP per capita PPP in constant 2021 international dollars, population. Each year is the report's three-year window ending that year, and GDP is averaged over the same three years.\n\n**Also included:** the 2025 cross-section for 144 countries with the survey's 95% interval and the gap from the income line; changes from 2009-2011 to 2023-2025 for 138 countries; and a country table with ISO codes, World Bank region and income group.\n\n**Original sources:** World Happiness Report 2026, Data for Figure 2.1 (https://worldhappiness.report/); World Bank WDI, NY.GDP.PCAP.PP.KD and SP.POP.TOTL (updated 11 November 2026).\n\n**Caveats:** consecutive windows overlap, so rows are not independent years. There is no 2011-2013 window in the report's file. Taiwan, Venezuela, Yemen, North Cyprus and Somaliland have no World Bank figure and are missing from the 2025 cross-section.\n\n**Licence:** the derived files are CC BY 4.0, as is the World Bank data. The happiness scores are published for research use with attribution, so credit the Wellbeing Research Centre if you reuse them.\n\nDownloads and the scripts that build them: https://truthwithdata.com/blog/does-money-buy-happiness.html#downloads\n\nWhat would you join to this next? I'm curious whether anyone has a good country-level source for inequality with decent coverage.",
+   "note": "r/datasets (checked 3 Dec): own site must be tagged [self-promotion]; flair required (\"dataset\"); body required. Last post here 28 Nov. Posted by hand. Check the #downloads anchor opens the downloads section."
+  },
+  {
+   "id": "2026-12-13-nl-money-happiness",
+   "date": "2026-12-13",
+   "time": "08:00",
+   "platform": "newsletter",
+   "subject": "Does money buy happiness? (one chart)",
+   "text": "<p>Hi,</p>\n<h2>This week: does money buy happiness?</h2>\n<p><img src=\"https://truthwithdata.github.io/social/img/2026-12-07/li/money-happiness-poster.png\" alt=\"Life satisfaction against GDP per person in 144 countries: it rises with each doubling of income, with no plateau\" width=\"540\" style=\"max-width:100%;height:auto\"></p>\n<p>Across 144 countries, each time income per person doubles, life satisfaction is about 0.55 points higher on a 0 to 10 scale, and I found no plateau between countries. Each extra dollar still counts for less, and social support explains more of the gap between countries than income does. Costa Rica nearly matches Denmark on 39% of the income. These are associations between national averages, not proof that money causes anything.</p>\n<p><a href=\"https://truthwithdata.com/blog/does-money-buy-happiness.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-13-nl-money-happiness\">Read the analysis</a> or <a href=\"https://truthwithdata.com/tools/how-happy-is-a-country-like-yours.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-13-nl-money-happiness\">look up a country</a>.</p>\n<p>Also this week: how much gold to hold alongside a Sensex SIP, from <a href=\"https://truthwithdata.com/blog/has-gold-beaten-the-sensex.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-13-nl-money-happiness\">33 years of data on gold and the Sensex</a>, with a <a href=\"https://truthwithdata.com/tools/gold-vs-sensex-sip-backtester.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-13-nl-money-happiness\">backtester</a> for your own dates.</p>\n<p>Vishal</p>",
+   "note": "Kit broadcast. Chart: the article's own poster, copied into this repo."
+  }
+ ]
+}
