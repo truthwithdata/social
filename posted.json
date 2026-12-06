@@ -482,6 +482,25 @@
       "platform": "instagram",
       "at": "2026-12-05T18:57:01Z",
       "ref": "https://www.instagram.com/stories/truthwithdata/4045632667626842372"
+    },
+    {
+      "id": "2026-12-06-igr-gold-vs-sensex",
+      "platform": "instagram",
+      "at": "2026-12-06T07:58:00Z",
+      "ref": "https://www.instagram.com/reel/DgmXoojBiL6/"
+    },
+    {
+      "id": "2026-12-06-tt-gold-vs-sensex",
+      "platform": "tiktok",
+      "at": "2026-12-06T07:58:00Z",
+      "ref": "v_inbox_file~v2.7716096626917509142"
+    },
+    {
+      "id": "2026-12-06-nl-crime",
+      "platform": "newsletter",
+      "at": "2026-12-06T07:59:00Z",
+      "ref": "",
+      "skipped": "Kit not connected"
     }
   ]
 }
