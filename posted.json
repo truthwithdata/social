@@ -501,6 +501,12 @@
       "at": "2026-12-06T07:59:00Z",
       "ref": "",
       "skipped": "Kit not connected"
+    },
+    {
+      "id": "2026-12-08-li-money-happiness",
+      "platform": "linkedin",
+      "at": "2026-12-08T07:57:00Z",
+      "ref": "urn:li:ugcPost:7535975611811688448"
     }
   ]
 }
