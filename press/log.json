@@ -35,6 +35,15 @@
       "file": "control room: press/2026-12-02-does-money-buy-happiness",
       "outlets": 10,
       "drafts": 10
+    },
+    {
+      "slug": "is-crime-going-up-in-the-uk",
+      "article": "blog/is-crime-going-up-in-the-uk.html",
+      "title": "Is Crime Really Going Up in the UK? Two Official Measures, Two Stories",
+      "date": "2026-12-09",
+      "file": "control room: press/2026-12-09-is-crime-going-up-in-the-uk",
+      "outlets": 11,
+      "drafts": 11
     }
   ]
 }
