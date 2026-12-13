@@ -1,0 +1,214 @@
+{
+ "week": "2026-12-14",
+ "posts": [
+  {
+   "id": "2026-12-14-rd-ukweather-winters",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "ukweather",
+   "kind": "self",
+   "flair": "Discussion",
+   "title": "I ranked every winter in the Central England Temperature record since 1659-60: mild winters aren't new, but none has averaged below 2°C since 1978-79",
+   "text": "I went through the Met Office HadCET series (monthly from 1659, daily max/min from 1878, data to 7 December) to test \"we don't get proper winters any more\". Winter = December to February.\n\n**What changed:**\n\n- Average winter: 3.65°C from 1659-60 to 1988-89, 5.01°C since, 5.54°C over the last ten.\n- Before 1990, 39 of 330 winters averaged below 2°C (about 1 in 8). None has since 1978-79, so 47 in a row. With 1.5°C as the line, the last was 1962-63; with 2.5°C, 1981-82.\n- Frost nights (CET minimum below 0°C): 47 a winter in 1879-1960, 29 in the last ten winters. Ice days went from about 2.5 a winter to 3 in total across the last ten.\n- Average first air frost: 3 November then, 12 November now. Last: 14 April then, 8 April now.\n\n**What didn't:**\n\n- The mild end. 2015-16 is the mildest at 6.83°C, but 1868-69 is second and 1833-34 joint third. 7 of the 37 winters since 1990 were above 6°C, against 8 of the 330 before, so more frequent, but not new.\n- Cold snaps. December 2010 averaged -0.7°C, the coldest December since 1890, and the coldest night in the daily series, -16.1°C, was 13 December 1981.\n\n**Caveats:** CET is central England, not the UK, and it's air frost, not ground frost. Values before about 1722 are Manley's reconstructions, rounded to half or whole degrees, so the ranking of the 1680s winters is approximate. CET doesn't record snow, so this says nothing about snowfall.\n\nFull write-up with the Python and R code: https://truthwithdata.com/blog/are-british-winters-getting-milder.html\n\nFor those who track it locally: has your first frost moved the way the CET average says, or does your spot not match at all?",
+   "note": "r/ukweather (checked 10 Dec): pro-science, no tabloid links, no politics; body required; flair required (\"Discussion\"). One link to the write-up, no utm. Posted by hand."
+  },
+  {
+   "id": "2026-12-15-li-winters",
+   "date": "2026-12-15",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "\"We don't get proper winters any more.\" I checked that against the longest instrumental temperature record in the world: the Met Office's Central England series, which starts in 1659.\n\nIt's half right.\n\n1. The average winter (December to February) was 3.65°C from 1659-60 to 1988-89 and 5.01°C since. The last ten averaged 5.54°C.\n2. Cold winters have vanished. Before 1990, 39 of 330 winters averaged below 2°C, about 1 in 8. None has since 1978-79: 47 in a row.\n3. Mild winters aren't new. 1868-69 is still the second mildest on record, and 1833-34 is joint third.\n4. Frost nights fell from 47 a winter in 1879-1960 to 29 in the last ten winters.\n\nSo what has changed most is the cold end, not the mild end.\n\nThe limits: this is central England, not the UK; Scotland and frost hollows are colder. Values before about 1722 are reconstructions, rounded to the nearest half or whole degree. And 2°C is my round-number line for a \"cold\" winter, not an official one, though 1.5°C or 2.5°C give the same answer.\n\nWhat's the coldest winter you remember?\n\n#ClimateData #DataAnalysis #UKWeather",
+   "first_comment": "The full analysis, with the data and Python and R code: https://truthwithdata.com/blog/are-british-winters-getting-milder.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-15-li-winters\n\nHow cold was the winter you were born? Free lookup for any winter since 1659-60: https://truthwithdata.com/tools/how-cold-was-your-birth-winter.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-15-li-winters",
+   "images": [
+    "img/2026-12-14/li/uk-winters-poster-1080x1350.png",
+    "img/2026-12-14/li/uk-winters-cold-and-mild-winters-by-era.png"
+   ],
+   "note": "Images: the article's poster and Figure 3. Repost from the Truth with Data page."
+  },
+  {
+   "id": "2026-12-15-ig-winters",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Are British winters getting milder? In the Met Office's Central England record, the average winter was 3.65°C until 1989 and 5.01°C since. Mild winters aren't new, but cold ones have vanished: none has averaged below 2°C since 1978-79.\n\nCentral England only, not a UK average, and values before about 1722 are reconstructions.\n\nHow cold was the winter you were born? Free lookup: link in bio.\n\n#ukweather #winter #climatechange #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-14/winters/winters-1.png",
+    "img/2026-12-14/winters/winters-2.png",
+    "img/2026-12-14/winters/winters-3.png",
+    "img/2026-12-14/winters/winters-4.png",
+    "img/2026-12-14/winters/winters-5.png",
+    "img/2026-12-14/winters/winters-6.png",
+    "img/2026-12-14/winters/winters-7.png"
+   ]
+  },
+  {
+   "id": "2026-12-15-igs-winters",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-14/story/winters-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker to the birth-winter lookup by hand if you like."
+  },
+  {
+   "id": "2026-12-16-li-frost",
+   "date": "2026-12-16",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "If you garden in England, the frost calendar you learned may be out of date.\n\nI counted every air frost in the Met Office's Central England record since 1878-79, when daily minimum temperatures begin. Comparing 1879-1960 with the last ten winters:\n\nFirst autumn air frost: 3 November on average, now 12 November.\nLast spring air frost: 14 April, now 8 April.\nFrost season: about 162 days, now 149.\nFrost nights: 47 a winter, now 29.\nIce days, when it stays below 0°C all day: about 2.5 a winter until 1989. The last ten winters had 3 between them.\n\nTwo cautions before anyone plants out early. These are air frosts averaged over central England, not the ground frosts that hit seedlings, which are more common and come later in spring. And dates vary by weeks from year to year: frost in May went from about one winter in five to about one in twelve, not to zero. Ten winters is also a small sample, so treat the recent dates as rough averages.\n\nThis winter's first Central England air frost came on 13 November.\n\nHas your own last frost date moved?\n\n#Gardening #ClimateData #DataAnalysis",
+   "first_comment": "The full analysis, with frost dates for every winter since 1878-79 and the code: https://truthwithdata.com/blog/are-british-winters-getting-milder.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-16-li-frost\n\nLook up the frosts in the winter you were born: https://truthwithdata.com/tools/how-cold-was-your-birth-winter.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-16-li-frost",
+   "images": [
+    "img/2026-12-14/li/uk-winters-first-and-last-frost-dates-1879-2026.png",
+    "img/2026-12-14/li/uk-winters-frost-nights-and-ice-days-1879-2026.png"
+   ],
+   "note": "Images: Figures 5 and 4 of the winters article. Repost from the Truth with Data page."
+  },
+  {
+   "id": "2026-12-16-x-winters",
+   "date": "2026-12-16",
+   "time": "08:00",
+   "platform": "x",
+   "thread": [
+    "Are British winters getting milder? I ranked all 367 winters in the Met Office's Central England record since 1659-60. Mild winters aren't new. Cold ones have vanished. Thread.",
+    "Average winter (Dec-Feb): 3.65°C from 1659-60 to 1988-89, 5.01°C since. The last ten averaged 5.54°C.",
+    "Before 1990, 39 of 330 winters averaged below 2°C, about 1 in 8. None has since 1978-79: 47 in a row.",
+    "But 1868-69 is still the second mildest winter on record and 1833-34 is joint third. What changed most is the cold end.",
+    "Frost nights: 47 a winter in 1879-1960, 29 in the last ten winters. The first air frost came on 3 November on average then, 12 November now.",
+    "Limits: central England, not the UK, and values before about 1722 are reconstructions. Data, code and a birth-winter lookup: https://truthwithdata.com/blog/are-british-winters-getting-milder.html?utm_source=x&utm_medium=social&utm_campaign=2026-12-16-x-winters"
+   ],
+   "images": [
+    "img/2026-12-14/li/uk-winters-cold-and-mild-winters-by-era.png"
+   ],
+   "note": "Skipped automatically until X is connected. Image: Figure 3 of the article."
+  },
+  {
+   "id": "2026-12-16-tt-winters",
+   "date": "2026-12-16",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-14/reel/winters-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Are British winters getting milder? In 367 years of Met Office data, the average winter went from 3.65°C to 5.01°C, and none has averaged below 2°C since 1978-79. Mild winters aren't new; cold ones have vanished. Look up the winter you were born: link in bio. #ukweather #winter #climatechange #datajournalism #truthwithdata",
+   "note": "TikTok inbox draft of Wednesday's Instagram Reel (carousel slides, not AI footage). The -tiktok.mp4 opens on the cover for 0.5 s. Add a sound and post it yourself."
+  },
+  {
+   "id": "2026-12-16-igr-winters",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-14/reel/winters-reel.mp4",
+   "cover": "img/2026-12-14/reel/winters-reel-cover.jpg",
+   "text": "Are British winters getting milder? The average winter in Central England was 3.65°C until 1989 and 5.01°C since. 1868-69 is still the second mildest, but no winter has averaged below 2°C since 1978-79.\n\nLook up the winter you were born: link in bio.\n\n#ukweather #winter #climatechange #datajournalism #truthwithdata",
+   "note": "22 s: the seven winters carousel slides plus the logo outro (make_reel.py). Silent via the API; if you post by hand instead, add trending audio."
+  },
+  {
+   "id": "2026-12-16-rd-dataviz-frost-ribbon",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "datavisualization",
+   "kind": "image",
+   "title": "Every frost season in Central England since 1878-79, one row per winter: feedback welcome on this ribbon layout",
+   "images": [
+    "img/reddit/uk-winters-frost-season-ribbon.png"
+   ],
+   "first_comment": "What it shows: each row is one winter. The bar runs from the first autumn air frost to the last spring one, and each month is shaded by the share of its nights with a frost (Central England daily minimum below 0°C). The black lines are 30-year averages of the first and last frost dates, and the grey bars on the right count frost nights per winter.\n\nThe pattern I wanted it to carry: the average first frost moved from 3 November (1879-1960) to 12 November (last ten winters), the last from 14 April to 8 April, and frost nights fell from 47 a winter to 29.\n\nData: Met Office Hadley Centre, Central England Temperature (HadCET daily minimum), Open Government Licence. Built in Python as SVG.\n\nThings I'm unsure about:\n\n1. 148 rows makes each row thin. Is the shading still readable on a phone, or would decade bands work better?\n2. The six-step blue scale: are the middle steps (10-25% vs 25-45%) distinguishable enough?\n3. Does putting the frost-night bars on the right help, or does it compete with the ribbon?\n\nWrite-up with the other charts and the code: https://truthwithdata.com/blog/are-british-winters-getting-milder.html",
+   "note": "r/datavisualization (checked 10 Dec): no explicit rules, no flair needed. Chart-craft community, so the post asks for design feedback. Posted by hand."
+  },
+  {
+   "id": "2026-12-17-li-summers",
+   "date": "2026-12-17",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "Every heatwave, someone says \"it was just as hot in 1976\". They have a point, but it misses what changed.\n\nI ranked all 368 summers in the Met Office's Central England record, which starts in 1659.\n\n1976 really was exceptional: 17.72°C, the record for 50 years and still joint second, with 2025. It had 17 days at 28°C or more; 2025 had 8.\n\nBut 1976 stood out from a run of ordinary summers. Before 1990, a summer averaging 17°C or more came about once in 55 years (6 of 331). Since 1990 it has been about 1 in 5 (7 of 37). And 2026 set a provisional record of 18.5°C.\n\nThe other side overstates it too. Not every summer is a record: it has been broken seven times in 368 years, only three times since 1800, and 2024 was slightly below the 1991-2020 average.\n\nThe limits: central England only, 2026 is provisional, and with so few hot summers the exact ratio is uncertain. The analysis shows the change, not its cause.\n\nWhich summer do you remember as the hottest?\n\n#ClimateData #DataAnalysis #Heatwave",
+   "first_comment": "The full analysis, with the data and Python and R code: https://truthwithdata.com/blog/are-british-summers-getting-hotter.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-17-li-summers\n\nHow hot was the summer you were born? Free lookup for any year since 1659: https://truthwithdata.com/tools/how-hot-was-your-birth-year.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-17-li-summers",
+   "images": [
+    "img/2026-12-14/li/uk-summers-poster-1080x1350.png",
+    "img/2026-12-14/li/uk-summers-share-of-17c-summers-by-era.png"
+   ],
+   "note": "Images: the summers article's poster and Figure 3. LinkedIn newsletter edition 6 (winters) goes out by hand at 06:30 the same morning."
+  },
+  {
+   "id": "2026-12-17-ig-summers",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Are British summers getting hotter? In the Met Office's Central England record the average summer was 15.3°C from 1659 to 1989 and 16.2°C since 1990. A summer of 17°C or more went from about 1 in 55 to about 1 in 5.\n\nBut not every summer is a record: 2024 was slightly below the 1991-2020 average. Central England only, and 2026 is provisional.\n\nHow hot was the summer you were born? Free lookup: link in bio.\n\n#ukweather #heatwave #climatechange #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-14/summers/summers-1.png",
+    "img/2026-12-14/summers/summers-2.png",
+    "img/2026-12-14/summers/summers-3.png",
+    "img/2026-12-14/summers/summers-4.png",
+    "img/2026-12-14/summers/summers-5.png",
+    "img/2026-12-14/summers/summers-6.png",
+    "img/2026-12-14/summers/summers-7.png"
+   ]
+  },
+  {
+   "id": "2026-12-17-igs-summers",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-14/story/summers-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker to the birth-year lookup by hand if you like."
+  },
+  {
+   "id": "2026-12-19-ig-freezes",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Does Britain still get proper winters? The coldest in the Central England record are old: 1683-84, 1739-40 and 1962-63. Frost nights fell from 47 a winter to 29, and the first air frost now comes on 12 November on average, not 3 November.\n\nBut cold snaps still happen: December 2010 averaged -0.7°C, the coldest December since 1890. Air frost over central England, not ground frost in your garden.\n\nLook up the winter you were born: link in bio.\n\n#ukweather #winter #frost #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-14/freezes/freezes-1.png",
+    "img/2026-12-14/freezes/freezes-2.png",
+    "img/2026-12-14/freezes/freezes-3.png",
+    "img/2026-12-14/freezes/freezes-4.png",
+    "img/2026-12-14/freezes/freezes-5.png",
+    "img/2026-12-14/freezes/freezes-6.png",
+    "img/2026-12-14/freezes/freezes-7.png"
+   ]
+  },
+  {
+   "id": "2026-12-19-igs-freezes",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-14/story/freezes-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker to the birth-winter lookup by hand if you like."
+  },
+  {
+   "id": "2026-12-20-nl-winters",
+   "date": "2026-12-20",
+   "time": "08:00",
+   "platform": "newsletter",
+   "subject": "Are British winters getting milder? (one chart)",
+   "text": "<p>Hi,</p>\n<h2>This week: are British winters getting milder?</h2>\n<p><img src=\"https://truthwithdata.github.io/social/img/2026-12-14/li/uk-winters-poster-1080x1350.png\" alt=\"Every frost season in Central England since 1878-79: frosts start later and end earlier, and frost nights have fallen\" width=\"540\" style=\"max-width:100%;height:auto\"></p>\n<p>I ranked all 367 winters in the Met Office's Central England record, which goes back to 1659-60. The average winter was 3.65°C until 1989 and 5.01°C since. Mild winters aren't new (1868-69 is still the second mildest), but cold ones have vanished: none has averaged below 2°C since 1978-79, after about 1 in 8 did before 1990. Frost nights fell from 47 a winter to 29. This is central England, not the whole UK, and the oldest values are reconstructions.</p>\n<p><a href=\"https://truthwithdata.com/blog/are-british-winters-getting-milder.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-20-nl-winters\">Read the analysis</a> or <a href=\"https://truthwithdata.com/tools/how-cold-was-your-birth-winter.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-20-nl-winters\">look up the winter you were born</a>.</p>\n<p>Also this week: <a href=\"https://truthwithdata.com/blog/are-british-summers-getting-hotter.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-20-nl-winters\">are British summers getting hotter?</a> A summer of 17°C or more went from about 1 in 55 to about 1 in 5, but 1976 still ties second. There's a <a href=\"https://truthwithdata.com/tools/how-hot-was-your-birth-year.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2026-12-20-nl-winters\">birth-year lookup</a> for summers too.</p>\n<p>Vishal</p>",
+   "note": "Image: the winters article's poster (copied into this repo)."
+  },
+  {
+   "id": "2026-12-20-rd-dib-winters",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "dataisbeautiful",
+   "kind": "image",
+   "title": "[OC] Winter (December-February) mean temperature in Central England, every winter from 1659-60 to 2025-26, with the ten coldest and ten mildest marked",
+   "images": [
+    "img/reddit/uk-winters-every-winter-1660-2026.png"
+   ],
+   "first_comment": "Source: Met Office Hadley Centre, Central England Temperature (HadCET v2.1.1.0 plus provisional values), monthly means from 1659, downloaded 9 December 2026. Open Government Licence. Tools: Python (charts), with the numbers re-computed in R.\n\nWhat it shows: grey dots are winters, navy the ten coldest, red the ten mildest, and the blue line the average of the previous 30 winters. The average winter was 3.65°C from 1659-60 to 1988-89 and 5.01°C since. Since 1961 the trend is about +0.3°C a decade (95% interval 0.13 to 0.49), roughly ten times the 1660-1899 pace.\n\nThe two ends tell different stories. The mildest ten include 1868-69 (2nd) and 1833-34 (joint 3rd), so mild winters aren't new. But before 1990, 39 of 330 winters averaged below 2°C, and none has since 1978-79.\n\nCaveats: CET covers central England, not the UK. Monthly values before about 1722 are reconstructions rounded to half or whole degrees, so the exact ranking of the 1680s winters is approximate. 2°C is my round-number threshold, not an official one.\n\nWrite-up and data: https://truthwithdata.com/blog/are-british-winters-getting-milder.html\n\nThe late 1600s look brutal even with the rounding. Does anyone know of an independent series from that period to check Manley's reconstruction against?",
+   "note": "r/dataisbeautiful (checked 10 Dec): [OC] in the title, sources and tools in the first comment, plain title, no flair needed. Last post here 8 Dec (12 days before). Posted by hand."
+  }
+ ]
+}

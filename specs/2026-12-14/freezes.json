@@ -1,0 +1,14 @@
+{
+ "out_dir": "img/2026-12-14/freezes",
+ "prefix": "freezes",
+ "source": "Source: Met Office HadCET (Central England Temperature)",
+ "slides": [
+  {"type": "title", "h1": "Does Britain still get proper winters?", "p": "The great freezes, frosts and cold snaps in 367 winters of Central England data.", "kicker": "Swipe &rarr;"},
+  {"type": "list", "h2": "The coldest winters are old", "items": ["<b>1683&ndash;84</b>: &minus;1.17&deg;C, the Great Frost", "<b>1739&ndash;40</b>: &minus;0.37&deg;C", "<b>1962&ndash;63</b>: &minus;0.32&deg;C"], "p": "Average December to February temperature. 1962&ndash;63 is the only winter since 1900 in the coldest ten."},
+  {"type": "stat", "h2": "Winter 1962&ndash;63", "big": "56 days", "p": "with a Central England daily mean below 0&deg;C, and <b>85</b> frost nights.", "small": "The last ten winters had under 4 freezing days a winter"},
+  {"type": "stat", "h2": "The coldest night in the daily record", "big": "&minus;16.1&deg;C", "p": "on 13 December 1981, in a winter that was cold but nowhere near the great freezes.", "small": "Daily minimum temperatures start in 1878"},
+  {"type": "list", "h2": "The frost season is shorter", "items": ["First air frost: <b>3 Nov &rarr; 12 Nov</b>", "Last air frost: <b>14 Apr &rarr; 8 Apr</b>", "Frost nights: <b>47 &rarr; 29</b> a winter"], "p": "1879&ndash;1960 against the last ten winters. Dates vary by weeks from year to year."},
+  {"type": "stat", "h2": "Cold snaps still happen", "big": "&minus;0.7&deg;C", "tone": "amber", "p": "December 2010&rsquo;s average, the coldest December in Central England since 1890.", "small": "Warming makes cold snaps rarer and shorter. It doesn&rsquo;t rule them out"},
+  {"type": "cta", "h2": "How cold was the winter you were born?", "p": "Any winter since 1659&ndash;60: its temperature, rank, frost nights and coldest night.", "cta": "Free lookup: link in bio", "small": "Air frost over central England, not ground frost in your garden."}
+ ]
+}

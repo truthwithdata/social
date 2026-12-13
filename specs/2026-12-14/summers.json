@@ -1,0 +1,17 @@
+{
+ "out_dir": "img/2026-12-14/summers",
+ "prefix": "summers",
+ "source": "Source: Met Office HadCET (Central England Temperature)",
+ "slides": [
+  {"type": "title", "h1": "Are British summers getting hotter?", "p": "368 summers in the Met Office&rsquo;s Central England record, 1659 to 2026.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "The average summer since 1990", "big": "16.2&deg;C", "p": "June to August, against <b>15.3&deg;C</b> from 1659 to 1989.", "small": "For 300 years before that, the typical summer barely changed"},
+  {"type": "stat", "h2": "A summer of 17&deg;C or more", "big": "1 in 5", "p": "summers since 1990 (7 of 37). Before 1990 it was about 1 in 55 (6 of 331).", "small": "Few hot summers, so the exact ratio is uncertain"},
+  {"type": "stat", "h2": "Not every summer is a record", "big": "7", "tone": "amber", "p": "times the record was broken in 368 years, and only three since 1800: 1826, 1976 and 2026.", "small": "2024 was slightly below the 1991&ndash;2020 average"},
+  {"type": "list", "h2": "Was 1976 hotter?", "items": ["<b>2026</b>: 18.50&deg;C, a provisional record", "<b>1976</b> and <b>2025</b>: 17.72&deg;C, joint second", "1976 had <b>17 days</b> at 28&deg;C or more; 2025 had 8", "2025 had warmer nights instead"], "p": "1976 stood out from ordinary summers. Hot summers now come in runs."},
+  {"type": "bars", "h2": "Days a year at 28&deg;C or more", "bars": [
+    {"label": "1878&ndash;1960", "value": 1.3, "text": "1.3"},
+    {"label": "1961&ndash;1990", "value": 1.7, "text": "1.7"},
+    {"label": "2017&ndash;2026", "value": 7.2, "text": "7.2"}], "highlight": 2, "p": "Central England daily maximum. A single heatwave can add ten in a week."},
+  {"type": "cta", "h2": "How hot was the summer you were born?", "p": "Any year since 1659: its temperature, its rank, hot days and the hottest day.", "cta": "Free lookup: link in bio", "small": "Central England, not a UK average. 2026 is provisional."}
+ ]
+}

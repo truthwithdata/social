@@ -1,0 +1,88 @@
+{
+ "out_dir": "img/2026-12-14/winters",
+ "prefix": "winters",
+ "source": "Source: Met Office HadCET (Central England Temperature)",
+ "slides": [
+  {
+   "type": "title",
+   "h1": "Are British winters getting milder?",
+   "p": "367 winters in the Met Office&rsquo;s Central England record, 1659&ndash;60 to 2025&ndash;26.",
+   "kicker": "Swipe &rarr;"
+  },
+  {
+   "type": "stat",
+   "h2": "The average winter since 1989&ndash;90",
+   "big": "5.01&deg;C",
+   "p": "December to February, against <b>3.65&deg;C</b> for the 330 winters before.",
+   "small": "The last ten winters averaged 5.54&deg;C"
+  },
+  {
+   "type": "stat",
+   "h2": "Cold winters have vanished",
+   "big": "47",
+   "p": "winters in a row with none averaging below 2&deg;C. Before 1990, 39 of 330 did, about 1 in 8.",
+   "small": "The last one was 1978&ndash;79"
+  },
+  {
+   "type": "bars",
+   "h2": "Winters averaging below 2&deg;C",
+   "bars": [
+    {
+     "label": "1660&ndash;1699",
+     "value": 27.5,
+     "text": "28%"
+    },
+    {
+     "label": "1700&ndash;1799",
+     "value": 11,
+     "text": "11%"
+    },
+    {
+     "label": "1800&ndash;1899",
+     "value": 11,
+     "text": "11%"
+    },
+    {
+     "label": "1900&ndash;1949",
+     "value": 8,
+     "text": "8%"
+    },
+    {
+     "label": "1950&ndash;1989",
+     "value": 5,
+     "text": "5%"
+    },
+    {
+     "label": "1990&ndash;2026",
+     "value": 0,
+     "text": "0%"
+    }
+   ],
+   "highlight": 5
+  },
+  {
+   "type": "list",
+   "h2": "But mild winters aren&rsquo;t new",
+   "items": [
+    "<b>2015&ndash;16</b>: 6.83&deg;C, the mildest",
+    "<b>1868&ndash;69</b>: 6.74&deg;C, second",
+    "<b>1833&ndash;34</b> and <b>2006&ndash;07</b>: 6.55&deg;C, joint third"
+   ],
+   "p": "They are more frequent now: 7 of the 37 winters since 1990 averaged above 6&deg;C, against 8 of the 330 before."
+  },
+  {
+   "type": "stat",
+   "h2": "Fewer frosts",
+   "big": "47 &rarr; 29",
+   "p": "frost nights a winter, 1879&ndash;1960 against the last ten winters.",
+   "small": "The average first air frost moved from 3 November to 12 November"
+  },
+  {
+   "type": "cta",
+   "h2": "How cold was the winter you were born?",
+   "p": "Any winter since 1659&ndash;60: its temperature, its rank, frost nights and the first frost.",
+   "cta": "Free lookup: link in bio",
+   "small": "Central England, not a UK average. Values before about 1722 are reconstructions."
+  }
+ ]
+}
