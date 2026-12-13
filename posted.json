@@ -574,6 +574,13 @@
       "platform": "instagram",
       "at": "2026-12-12T18:57:26Z",
       "ref": "18207540742388741"
+    },
+    {
+      "id": "2026-12-13-nl-money-happiness",
+      "platform": "newsletter",
+      "at": "2026-12-13T07:57:30Z",
+      "ref": "",
+      "skipped": "Kit not connected"
     }
   ]
 }
