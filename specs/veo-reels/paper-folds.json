@@ -1,0 +1,181 @@
+{
+ "out": "img/2026-12-14/reel/paper-folds-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock/v/paper-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/paper-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/paper-3.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/paper-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/paper-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/paper-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "How many folds"
+    },
+    {
+     "text": "to reach the Moon?",
+     "style": "accent"
+    },
+    {
+     "text": "One sheet of paper, about 0.1 mm thick",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "Each fold doubles it"
+    },
+    {
+     "text": "20 folds: about 105 m",
+     "style": "accent"
+    },
+    {
+     "text": "10 folds: about 10 cm. Big Ben's tower: 96 m",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 31.7,
+   "lines": [
+    {
+     "text": "30 folds"
+    },
+    {
+     "text": "over 100 km: the edge of space",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 31.8,
+   "t1": 42.2,
+   "lines": [
+    {
+     "text": "42 folds"
+    },
+    {
+     "text": "about 440,000 km: past the Moon",
+     "style": "accent"
+    },
+    {
+     "text": "The Moon is about 384,400 km away on average",
+     "style": "small"
+    }
+   ],
+   "y": 1240
+  },
+  {
+   "t0": 42.3,
+   "t1": 52.7,
+   "lines": [
+    {
+     "text": "51 folds"
+    },
+    {
+     "text": "past the Sun",
+     "style": "accent"
+    },
+    {
+     "text": "About 225 million km. The Sun is about 150 million km away",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 52.8,
+   "t1": 63.25,
+   "lines": [
+    {
+     "text": "The real record for one sheet:"
+    },
+    {
+     "text": "12 folds",
+     "style": "accent"
+    },
+    {
+     "text": "Britney Gallivan, 2002 (Guinness World Records)",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock/vo/t_paper1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_paper2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_paper3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_paper4.wav",
+   "at": 31.9
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_paper5.wav",
+   "at": 42.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_paper6.wav",
+   "at": 52.9
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock/v/paper-4.mp4",
+  "t": 4.0,
+  "lines": [
+   {
+    "text": "How many folds"
+   },
+   {
+    "text": "to reach the Moon?",
+    "style": "accent"
+   }
+  ],
+  "sub": "One sheet of paper, doubling every time"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

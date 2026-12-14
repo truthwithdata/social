@@ -11,7 +11,7 @@ SPEC.json:
   "outro": "img/brand/logo-outro-1080x1920.mp4",        # optional, crossfaded on at the end
   "delogo": [570, 1128, 60, 64],                       # optional x,y,w,h box (source pixels) to paint out the Gemini sparkle
   "ambient": 0.25,                                      # volume of the clips' own sound under the voice
-  "cards": [{"t0": 0.5, "t1": 4.4, "lines": [{"text": "...", "style": "main|accent|small"}]}],
+  "cards": [{"t0": 0.5, "t1": 4.4, "lines": [{"text": "...", "style": "main|accent|small"}], "y": 150}],   # y: optional card top (px)
   "voice": [{"wav": "path.wav", "at": 0.5}],
   "cover": {"src": "clip.mp4", "t": 3.0,                # optional designed cover: background frame from a clip,
             "lines": [{"text": "Is renting really"}, {"text": "'dead money'?", "style": "accent"}],
@@ -123,14 +123,14 @@ def cover_jpg(bg, lines, sub, path, logo=os.path.join(ROOT, "TWD_Logo.png")):
     img.convert("RGB").save(path, quality=92)
 
 
-def tiktok_variant(cover, reel, out, hold=0.5, xf=0.25):
+def tiktok_variant(cover, reel, out, hold=0.5, xf=0.25, venc=("-crf", "20")):
     run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", str(hold + xf), "-i", cover,
          "-f", "lavfi", "-t", str(hold + xf), "-i", "anullsrc=r=48000:cl=stereo", "-i", reel,
          "-filter_complex",
          f"[0:v]scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[c];[2:v]fps={FPS},format=yuv420p,setsar=1[r];"
          f"[c][r]xfade=transition=fade:duration={xf}:offset={hold},format=yuv420p[v];"
          f"[1:a][2:a]acrossfade=d={xf}[a]",
-         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", *venc,
          "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac",
          "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out])
 
@@ -189,7 +189,7 @@ def main(spec_path):
     # cards
     for j, c in enumerate(s.get("cards", [])):
         png = os.path.join(tmp, f"card{j}.png")
-        card_png(c["lines"], png)
+        card_png(c["lines"], png, y=c.get("y", 150))
         inputs += ["-loop", "1", "-t", f"{total:.3f}", "-i", png]
         k = n + j
         fv.append(f"[{k}:v]format=rgba,fade=in:st={c['t0']}:d=0.25:alpha=1,fade=out:st={c['t1'] - 0.25}:d=0.25:alpha=1[k{j}]")
@@ -210,8 +210,13 @@ def main(spec_path):
     else:
         fa.append("[amb]loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
     fv.append(f"{lv}format=yuv420p[vout]")
+    # optional "crf" and "maxrate" (e.g. "3M") keep busy stock footage to a sensible file size
+    venc = ["-crf", str(s.get("crf", 20))]
+    if s.get("maxrate"):
+        num, unit = float(s["maxrate"][:-1]), s["maxrate"][-1]
+        venc += ["-maxrate", s["maxrate"], "-bufsize", f"{num * 2:g}{unit}"]
     run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fv + fa), "-map", "[vout]", "-map", "[aout]",
-         "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), "-c:a", "aac",
+         "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "veryfast", *venc, "-r", str(FPS), "-c:a", "aac",
          "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out])
     cover = out[:-4] + "-cover.jpg"
     if s.get("cover"):
@@ -224,7 +229,7 @@ def main(spec_path):
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(c.get("t", 1)), "-i", rel(c["src"]), "-frames:v", "1",
              "-vf", vf + f"scale={W}:{H}:flags=lanczos", frame])
         cover_jpg(frame, c["lines"], c.get("sub", ""), cover)
-        tiktok_variant(cover, out, out[:-4] + "-tiktok.mp4")
+        tiktok_variant(cover, out, out[:-4] + "-tiktok.mp4", venc=venc)
     else:
         first = s.get("cards", [{"t0": 0.5, "t1": 1}])[0]
         run(["ffmpeg", "-v", "error", "-y", "-ss", str((first["t0"] + first["t1"]) / 2), "-i", out, "-frames:v", "1", "-q:v", "3", cover])

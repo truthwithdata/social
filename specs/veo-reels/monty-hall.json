@@ -1,0 +1,168 @@
+{
+ "out": "img/2026-12-21/reel/monty-hall-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock/v/monty-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/monty-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/monty-3.mp4",
+   "start": 0,
+   "end": 8.0
+  },
+  {
+   "src": "/home/claude/stock/v/monty-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/monty-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/monty-6.mp4",
+   "start": 0,
+   "end": 10.0
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "3 doors: 1 car, 2 goats"
+    },
+    {
+     "text": "You pick door 1",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "The host opens a goat door"
+    },
+    {
+     "text": "Switch or stick?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 28.9,
+   "lines": [
+    {
+     "text": "It feels like"
+    },
+    {
+     "text": "50/50",
+     "style": "accent"
+    },
+    {
+     "text": "It isn't",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 29.0,
+   "t1": 39.4,
+   "lines": [
+    {
+     "text": "Your first pick: 1 in 3"
+    },
+    {
+     "text": "Switching: 2 in 3",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 39.5,
+   "t1": 49.9,
+   "lines": [
+    {
+     "text": "With 100 doors"
+    },
+    {
+     "text": "switching is obvious",
+     "style": "accent"
+    },
+    {
+     "text": "Pick 1, the host opens 98 goats",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 50.0,
+   "t1": 59.65,
+   "lines": [
+    {
+     "text": "We simulated 10,000 games"
+    },
+    {
+     "text": "Switch 66.7% · Stick 33.3%",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock/vo/t_monty1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_monty2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_monty3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_monty4.wav",
+   "at": 29.1
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_monty5.wav",
+   "at": 39.6
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_monty6.wav",
+   "at": 50.1
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock/v/monty-2.mp4",
+  "t": 3.0,
+  "lines": [
+   {
+    "text": "Switch or stick?"
+   },
+   {
+    "text": "The Monty Hall puzzle",
+    "style": "accent"
+   }
+  ],
+  "sub": "Your gut says 50/50. It's wrong"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

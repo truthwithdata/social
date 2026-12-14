@@ -1,7 +1,7 @@
 # Truth with Data: social media pipeline
 
 Claude drafts each week's posts as a pull request; Vishal approves the batch by merging it; a scheduled
-task posts what is due from `main` at 07:55 and 18:55 UK time.
+task posts what is due from `main` at 07:55, 13:55 and 18:55 UK time.
 
 This repo is separate from the website (`truthwithdata/webstie`, deployed by Netlify) so that drafting,
 merging and posting never trigger a Netlify deploy. Images and videos are served by **GitHub Pages** from
@@ -59,11 +59,16 @@ reached, carry on with the task and say so in the final summary: reporting never
 1. Read the last two queue files and `posted.json` so the new week does not repeat an angle.
 2. Pick the week's material: any article or tool published since the last batch first, otherwise a fresh
    angle on an existing one (each article has many findings; use a different one each time).
-3. Schedule for the week starting next Monday, in the `08:00` and `19:00` slots only:
+3. Schedule for the week starting next Monday, in the `08:00`, `14:00` (reels only) and `19:00` slots:
    - LinkedIn (personal): Tue, Wed, Thu at 08:00. Links go in `first_comment`, never the post body.
    - Instagram carousels: Tue and Thu 19:00, Sat 19:00 (6–8 slides, 1080x1350), each followed in the
      same slot by a story made from its first slide (`make_reel.py --story`), `kind: "story"`.
-   - Instagram Reel: Wed 19:00, made from that week's strongest carousel with `scripts/make_reel.py`
+   - Reels go out at 14:00 UK time (Vishal's chosen 13:30–15:30 window), on three platforms at once: the
+     Instagram Reel, a LinkedIn video post (`platform: "linkedin"` with the same `video`, the caption rewritten
+     for LinkedIn with 3 CamelCase hashtags and the link in `first_comment`) and a Facebook Page Reel
+     (`platform: "facebook"`, `kind: "reel"`, same `video`, `text` = the Instagram caption). Every reel in
+     the week gets all three, including reels queued in other queue files, unless that item already exists.
+   - Instagram Reel: Wed 14:00, made from that week's strongest carousel with `scripts/make_reel.py`
      (7 slides max, about 20 s), `kind: "reel"`, with `video` and `cover`.
    - TikTok draft: for every Instagram Reel in the week (including Veo reels already queued in another
      file), a `platform: "tiktok"` item at 08:00 the same day with the same `video`, `kind: "draft"`,
@@ -174,7 +179,7 @@ anything that reads like promotion, and a new account is filtered harder. So:
 - Titles describe the data plainly (max 300 characters). Every number follows the same sourcing rule as
   other posts.
 
-## Posting (scheduled: 07:55 and 18:55 UK time, every day)
+## Posting (scheduled: 07:55, 13:55 and 18:55 UK time, every day)
 
 1. `git pull` on `main`, then `python3 scripts/social_check.py --due`. Nothing due: stop.
 2. For each due item, in file order, using the Composio tools:
@@ -188,7 +193,9 @@ anything that reads like promotion, and a new account is filtered harder. So:
      `upload_local_file`, and pass it as `file` instead.
      If `first_comment` is set, `LINKEDIN_CREATE_COMMENT_ON_POST` with actor = the person URN,
      object and target_urn = the post URN, message.text = first_comment.
-   - **Instagram**: first confirm with `INSTAGRAM_GET_USER_INFO` (ig_user_id "me") that the username is
+   - **Instagram**: several Instagram accounts are connected in Composio; always pass account
+     `instagram_miter-dodo` (alias truthwithdata) on every Instagram call, never the default. First confirm
+     with `INSTAGRAM_GET_USER_INFO` (ig_user_id "me") that the username is
      `truthwithdata`; if not, or if the token fails, post nothing to Instagram and report it. Check
      `INSTAGRAM_GET_IG_USER_CONTENT_PUBLISHING_LIMIT`. Then by `kind`:
      carousel → `INSTAGRAM_CREATE_CAROUSEL_CONTAINER` with `child_image_urls` = image_urls and caption;
@@ -241,6 +248,11 @@ anything that reads like promotion, and a new account is filtered harder. So:
      is_aigc, and post around 19:00. Caption: <text>",
      due: today 19:00 UK time, kind: "TikTok", link: "https://www.tiktok.com/@truth.with.data",
      link_label: "Open TikTok", status: "open", source: "Post due social posts", created_at}.
+   - **Facebook** (Page Reels; added 14 Dec 2026): Composio account `facebook_mapau-doris`, Page "Truth with Data"
+     (page_id `1529306370274892`); never the other Page the account manages. `FACEBOOK_PUBLISH_PAGE_REEL` with
+     page_id, `file_url` = `video_url` (if Facebook can't fetch it, download the MP4 in the workbench,
+     `upload_local_file` and pass it as `video`), `description` = text, `video_state` PUBLISHED and
+     `is_ai_generated` = the item's `is_aigc`. `ref` = the returned video or post id (a permalink if returned).
    - **Newsletter**: if there is no active Kit connection, record it as skipped. Otherwise
      `KIT_CREATE_BROADCAST` with subject, content = text, send_at = `slot_iso` converted to UTC (if that
      is already past, 10 minutes from now), public true, description = the item id.

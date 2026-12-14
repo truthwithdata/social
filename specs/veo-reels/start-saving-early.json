@@ -1,0 +1,176 @@
+{
+ "out": "img/2026-12-21/reel/start-saving-early-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock/v/compound-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/compound-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/compound-3.mp4",
+   "start": 0,
+   "end": 8.0
+  },
+  {
+   "src": "/home/claude/stock/v/compound-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/compound-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock/v/compound-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "£100 a month until 65"
+    },
+    {
+     "text": "Start at 25 or at 35?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "Paid in"
+    },
+    {
+     "text": "£48,000 vs £36,000",
+     "style": "accent"
+    },
+    {
+     "text": "Only £12,000 apart",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 30.07,
+   "lines": [
+    {
+     "text": "At 5% a year, by 65"
+    },
+    {
+     "text": "£152,600 vs £83,200",
+     "style": "accent"
+    },
+    {
+     "text": "Monthly saving, 5% a year compounded monthly",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 30.17,
+   "t1": 39.4,
+   "lines": [
+    {
+     "text": "10 extra years, £12,000 extra"
+    },
+    {
+     "text": "about £69,400 more",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 39.5,
+   "t1": 49.9,
+   "lines": [
+    {
+     "text": "Starting late still helps"
+    },
+    {
+     "text": "2.3 times what you paid in",
+     "style": "accent"
+    },
+    {
+     "text": "Starting at 25: 3.2 times",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 50.0,
+   "t1": 60.45,
+   "lines": [
+    {
+     "text": "Time beats timing"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    },
+    {
+     "text": "5% is an assumption, not a promise. Not financial advice",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock/vo/t_compound1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_compound2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_compound3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_compound4.wav",
+   "at": 30.27
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_compound5.wav",
+   "at": 39.6
+  },
+  {
+   "wav": "/home/claude/stock/vo/t_compound6.wav",
+   "at": 50.1
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock/v/compound-2.mp4",
+  "t": 4.0,
+  "lines": [
+   {
+    "text": "Start saving at 25"
+   },
+   {
+    "text": "or at 35?",
+    "style": "accent"
+   }
+  ],
+  "sub": "£100 a month, a £69,000 difference"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

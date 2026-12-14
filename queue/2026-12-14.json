@@ -93,18 +93,39 @@
    "video": "img/2026-12-14/reel/winters-reel-tiktok.mp4",
    "is_aigc": false,
    "text": "Are British winters getting milder? In 367 years of Met Office data, the average winter went from 3.65°C to 5.01°C, and none has averaged below 2°C since 1978-79. Mild winters aren't new; cold ones have vanished. Look up the winter you were born: link in bio. #ukweather #winter #climatechange #datajournalism #truthwithdata",
-   "note": "TikTok inbox draft of Wednesday's Instagram Reel (carousel slides, not AI footage). The -tiktok.mp4 opens on the cover for 0.5 s. Add a sound and post it yourself."
+   "note": "TikTok inbox draft of Wednesday's Instagram Reel (carousel slides, not AI footage). The -tiktok.mp4 opens on the cover for 0.5 s. Add a sound and post it yourself at about 14:00, when the reel goes out on Instagram, LinkedIn and Facebook."
   },
   {
    "id": "2026-12-16-igr-winters",
    "date": "2026-12-16",
-   "time": "19:00",
+   "time": "14:00",
    "platform": "instagram",
    "kind": "reel",
    "video": "img/2026-12-14/reel/winters-reel.mp4",
    "cover": "img/2026-12-14/reel/winters-reel-cover.jpg",
    "text": "Are British winters getting milder? The average winter in Central England was 3.65°C until 1989 and 5.01°C since. 1868-69 is still the second mildest, but no winter has averaged below 2°C since 1978-79.\n\nLook up the winter you were born: link in bio.\n\n#ukweather #winter #climatechange #datajournalism #truthwithdata",
    "note": "22 s: the seven winters carousel slides plus the logo outro (make_reel.py). Silent via the API; if you post by hand instead, add trending audio."
+  },
+  {
+   "id": "2026-12-16-liv-winters",
+   "date": "2026-12-16",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-14/reel/winters-reel.mp4",
+   "text": "Yesterday I wrote about 367 winters of Met Office data. Here are the findings as a 22-second reel.\n\nThe average winter in Central England was 3.65°C until 1989 and 5.01°C since. 1868-69 is still the second mildest on record, so mild winters aren't new. What has gone is the cold end: no winter has averaged below 2°C since 1978-79.\n\nCentral England only, not a UK average, and values before about 1722 are reconstructions.\n\n#ClimateData #DataVisualization #UKWeather",
+   "first_comment": "Look up how cold the winter you were born was: https://truthwithdata.com/blog/are-british-winters-getting-milder.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-16-liv-winters",
+   "note": "LinkedIn native video post of Wednesday's reel."
+  },
+  {
+   "id": "2026-12-16-fbr-winters",
+   "date": "2026-12-16",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-14/reel/winters-reel.mp4",
+   "is_aigc": false,
+   "text": "Are British winters getting milder? The average winter in Central England was 3.65°C until 1989 and 5.01°C since. 1868-69 is still the second mildest, but no winter has averaged below 2°C since 1978-79.\n\nLook up the winter you were born: link in bio.\n\n#ukweather #winter #climatechange #datajournalism #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
   },
   {
    "id": "2026-12-16-rd-dataviz-frost-ribbon",

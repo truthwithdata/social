@@ -1,0 +1,91 @@
+{
+ "week": "2026-12-21",
+ "posts": [
+  {
+   "id": "2026-12-21-tt-monty-hall",
+   "date": "2026-12-21",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-21/reel/monty-hall-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "The Monty Hall problem: three doors, one car. The host opens a goat door. Switch or stick? Switch: it wins 2 in 3 times. We simulated 10,000 games: switching won 66.7%, sticking 33.3%. #montyhall #probability #maths #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2026-12-21-igr-monty-hall",
+   "date": "2026-12-21",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/monty-hall-reel.mp4",
+   "cover": "img/2026-12-21/reel/monty-hall-reel-cover.jpg",
+   "text": "Three doors: one car, two goats. You pick a door, the host (who knows where the car is) opens another to show a goat, and offers you the switch. Should you?\n\nYes. Your first pick has a 1 in 3 chance and that doesn't change, so the other closed door carries the other 2 in 3. We simulated 10,000 games: switching won 66.7% of the time, sticking 33.3%.\n\n#montyhall #probability #maths #statistics #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12.py."
+  },
+  {
+   "id": "2026-12-21-liv-monty-hall",
+   "date": "2026-12-21",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-21/reel/monty-hall-reel.mp4",
+   "text": "The Monty Hall problem still trips up clever people.\n\nThree doors: one car, two goats. You pick one. The host, who knows where the car is, opens another door to show a goat and offers you the switch.\n\nIt feels like 50:50. It isn't. Your first pick had a 1 in 3 chance and nothing the host did changes that, so the other closed door carries the remaining 2 in 3.\n\nI simulated 10,000 games (the code is in our public analysis repo): switching won 66.7% of the time, sticking 33.3%.\n\nThe business version: when someone with more information than you acts, their action is information. Ignoring it is the expensive choice.\n\nWould you have switched?\n\n#Probability #Statistics #DecisionMaking",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-21-liv-monty-hall",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2026-12-21-fbr-monty-hall",
+   "date": "2026-12-21",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/monty-hall-reel.mp4",
+   "is_aigc": false,
+   "text": "Three doors: one car, two goats. You pick a door, the host (who knows where the car is) opens another to show a goat, and offers you the switch. Should you?\n\nYes. Your first pick has a 1 in 3 chance and that doesn't change, so the other closed door carries the other 2 in 3. We simulated 10,000 games: switching won 66.7% of the time, sticking 33.3%.\n\n#montyhall #probability #maths #statistics #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2026-12-24-tt-start-saving-early",
+   "date": "2026-12-24",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-21/reel/start-saving-early-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Save £100 a month from 25 vs from 35. Paid in: £48,000 vs £36,000. At an assumed 5% a year, worth about £152,600 vs £83,200 by 65. Ten extra years worth about £69,400. Not financial advice. #compoundinterest #saving #moneytok #ukmoney #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2026-12-24-igr-start-saving-early",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/start-saving-early-reel.mp4",
+   "cover": "img/2026-12-21/reel/start-saving-early-reel-cover.jpg",
+   "text": "Two people save £100 a month until 65. One starts at 25, the other at 35.\n\nThe early starter pays in £48,000, the late starter £36,000: just £12,000 apart. At an assumed 5% a year (compounded monthly), the early starter ends up with about £152,600 and the late starter about £83,200. Those extra ten years are worth about £69,400.\n\n5% is an assumption, not a promise, and this isn't financial advice.\n\n#compoundinterest #saving #personalfinance #ukmoney #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12.py."
+  },
+  {
+   "id": "2026-12-24-liv-start-saving-early",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-21/reel/start-saving-early-reel.mp4",
+   "text": "Two people save £100 a month until they're 65. One starts at 25, the other at 35.\n\nThe early starter pays in £48,000, the late starter £36,000. A difference of £12,000.\n\nAt an assumed 5% a year, compounded monthly, the early starter ends up with about £152,600 and the late starter about £83,200. The extra ten years are worth about £69,400, nearly six times what they cost.\n\nTwo caveats. 5% is an assumption, not a promise, and real returns go up and down. And this ignores inflation, fees and tax relief, which all matter. It isn't financial advice.\n\nBut the shape of the answer holds at almost any positive rate: the early years do the most work.\n\nWhen did you start saving?\n\n#PersonalFinance #CompoundInterest #FinancialLiteracy",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-24-liv-start-saving-early",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2026-12-24-fbr-start-saving-early",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/start-saving-early-reel.mp4",
+   "is_aigc": false,
+   "text": "Two people save £100 a month until 65. One starts at 25, the other at 35.\n\nThe early starter pays in £48,000, the late starter £36,000: just £12,000 apart. At an assumed 5% a year (compounded monthly), the early starter ends up with about £152,600 and the late starter about £83,200. Those extra ten years are worth about £69,400.\n\n5% is an assumption, not a promise, and this isn't financial advice.\n\n#compoundinterest #saving #personalfinance #ukmoney #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}

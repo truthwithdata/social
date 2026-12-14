@@ -11,7 +11,7 @@ Queue file format (queue/<monday YYYY-MM-DD>.json):
   "week": "2026-11-02",
   "posts": [
     {"id": "2026-11-03-li-rent-vs-buy", "date": "2026-11-03", "time": "08:00",
-     "platform": "linkedin",            # linkedin | instagram | x | newsletter | reddit | tiktok
+     "platform": "linkedin",            # linkedin | instagram | x | newsletter | reddit | tiktok | facebook
      "kind": "carousel",                # instagram only: carousel (default) | reel | story
      "video": "img/.../x.mp4",   # instagram reel, linkedin video post or tiktok draft: the MP4; "cover" = optional JPG (instagram)
      "subject": "...",                  # newsletter: subject line; "text" = HTML body
@@ -24,6 +24,10 @@ Queue file format (queue/<monday YYYY-MM-DD>.json):
      "flair": "OC",                     # reddit, optional: flair text to pick (matched case-insensitively)
      "url": "https://...",              # reddit link posts only
      "note": "..."}                     # optional, for the reviewer; never posted
+
+Facebook items (kind "reel", the only kind) are published as Reels on the Truth with Data Facebook Page:
+"video" (MP4), "text" = the description, optional "is_aigc". Reels go out at 14:00 on Instagram, LinkedIn
+(video post) and Facebook together; the matching TikTok draft is sent at 08:00 for Vishal to post at 14:00.
 
 TikTok items (kind "draft", the only kind) are uploaded to the @truth.with.data TikTok inbox as drafts, never
 published: Vishal adds a sound, pastes "text" as the caption and posts from the app. "is_aigc": true marks
@@ -51,7 +55,7 @@ POSTED = os.path.join(ROOT, "posted.json")
 # Media is served by GitHub Pages from this repo (truthwithdata/social), not by the website,
 # so merging a week of posts never triggers a Netlify deploy.
 MEDIA = "https://truthwithdata.github.io/social"
-SLOTS = {"08:00", "19:00"}
+SLOTS = {"08:00", "14:00", "19:00"}  # 14:00 = reels (Instagram, LinkedIn, Facebook)
 HASHTAG = re.compile(r"(?<![\w#])#[A-Za-z]\w*")
 
 
@@ -206,6 +210,18 @@ def validate(files):
                     for u in URL_RE.findall(p.get(field, "") or ""):
                         if "utm_" in u:
                             errors.append(f"{where}: no utm tracking parameters in Reddit links: {u}")
+            elif plat == "facebook":
+                v = p.get("video", "")
+                if p.get("kind", "reel") != "reel":
+                    errors.append(f"{where}: facebook kind must be reel")
+                if not v.endswith(VIDEO_EXT) or not os.path.exists(os.path.join(ROOT, v)):
+                    errors.append(f"{where}: facebook reel needs an existing .mp4 in 'video'")
+                elif os.path.getsize(os.path.join(ROOT, v)) > 1024 * 1024 * 1024:
+                    errors.append(f"{where}: facebook reel video over 1 GB")
+                if not p.get("text") or len(p["text"]) > 2200:
+                    errors.append(f"{where}: facebook reel description ('text') required, max 2,200 characters")
+                if imgs:
+                    errors.append(f"{where}: facebook reels take a video, not images")
             elif plat == "tiktok":
                 v = p.get("video", "")
                 if p.get("kind", "draft") != "draft":
@@ -222,7 +238,7 @@ def validate(files):
                 if not p.get("subject") or not p.get("text"):
                     errors.append(f"{where}: newsletter needs subject and text (HTML)")
             else:
-                errors.append(f"{where}: platform must be linkedin, instagram, x, newsletter, reddit or tiktok")
+                errors.append(f"{where}: platform must be linkedin, instagram, x, newsletter, reddit, tiktok or facebook")
     return errors
 
 
