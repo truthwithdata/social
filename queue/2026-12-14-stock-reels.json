@@ -1,0 +1,48 @@
+{
+ "week": "2026-12-14",
+ "posts": [
+  {
+   "id": "2026-12-18-tt-paper-folds",
+   "date": "2026-12-18",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-14/reel/paper-folds-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Fold a 0.1 mm sheet of paper 42 times and it would reach past the Moon. 20 folds beats Big Ben, 30 reaches space, 51 passes the Sun. The real record is 12 folds. #maths #exponentialgrowth #space #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2026-12-18-igr-paper-folds",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-14/reel/paper-folds-reel.mp4",
+   "cover": "img/2026-12-14/reel/paper-folds-reel-cover.jpg",
+   "text": "How many times would you need to fold a sheet of paper to reach the Moon? Just 42.\n\nA sheet is about 0.1 mm thick and every fold doubles it. 10 folds: about 10 cm. 20 folds: about 105 m, taller than Big Ben's 96 m tower. 30 folds: over 100 km, past the edge of space. 42 folds: about 440,000 km, further than the Moon. 51 folds: past the Sun.\n\nIn real life the record for a single sheet is 12 folds (Britney Gallivan, 2002). That's exponential growth: tiny for ages, then enormous.\n\n#exponentialgrowth #maths #space #funfacts #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12.py."
+  },
+  {
+   "id": "2026-12-18-liv-paper-folds",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-14/reel/paper-folds-reel.mp4",
+   "text": "How many times would you need to fold a sheet of paper to reach the Moon?\n\n42.\n\nA sheet is about 0.1 mm thick and every fold doubles it. After 20 folds it is about 105 m, taller than Big Ben's tower. After 30 it is past 100 km, the usual edge of space. After 42 it is about 440,000 km, further than the Moon's average distance of 384,400 km.\n\nYou can't actually do it: the record for a single sheet is 12 folds. But this is why anything that doubles, from compound interest to a viral post to an infection rate, looks harmless for a long time and then suddenly isn't.\n\nWhere have you seen exponential growth catch people out?\n\n#DataLiteracy #Statistics #Maths",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-18-liv-paper-folds",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2026-12-18-fbr-paper-folds",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-14/reel/paper-folds-reel.mp4",
+   "is_aigc": false,
+   "text": "How many times would you need to fold a sheet of paper to reach the Moon? Just 42.\n\nA sheet is about 0.1 mm thick and every fold doubles it. 10 folds: about 10 cm. 20 folds: about 105 m, taller than Big Ben's 96 m tower. 30 folds: over 100 km, past the edge of space. 42 folds: about 440,000 km, further than the Moon. 51 folds: past the Sun.\n\nIn real life the record for a single sheet is 12 folds (Britney Gallivan, 2002). That's exponential growth: tiny for ages, then enormous.\n\n#exponentialgrowth #maths #space #funfacts #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}
