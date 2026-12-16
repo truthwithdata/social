@@ -593,6 +593,13 @@
       "platform": "linkedin",
       "at": "2026-12-16T07:57:05Z",
       "ref": "urn:li:ugcPost:7538874823582715905"
+    },
+    {
+      "id": "2026-12-16-x-winters",
+      "platform": "x",
+      "at": "2026-12-16T07:58:00Z",
+      "ref": "",
+      "skipped": "X not connected"
     }
   ]
 }
