@@ -1,0 +1,22 @@
+{
+ "out_dir": "img/2026-12-21/alpha",
+ "prefix": "alpha",
+ "source": "Source: Truth with Data simulation, 40,000 A/B tests",
+ "slides": [
+  {"type": "title", "h1": "What does &ldquo;significant at 95%&rdquo; actually buy you?", "p": "Alpha, shown with 40,000 simulated A/B tests.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "Alpha is chosen, not calculated", "big": "&alpha; = 0.05", "p": "The share of false winners you agree to accept when nothing has really changed.", "small": "Alpha = 1 minus the confidence level. Set it before you look at the data."},
+  {"type": "bars", "h2": "No real difference: how often a test &ldquo;wins&rdquo;", "bars": [
+    {"label": "&alpha; = 0.10", "value": 9.9, "text": "9.9%"},
+    {"label": "&alpha; = 0.05", "value": 4.8, "text": "4.8%"},
+    {"label": "&alpha; = 0.01", "value": 1.0, "text": "1.0%"},
+    {"label": "&alpha; = 0.005", "value": 0.5, "text": "0.5%"}], "highlight": 1, "p": "20,000 tests where both versions convert at exactly 5%."},
+  {"type": "bars", "h2": "A real 10% lift: how often it is caught", "bars": [
+    {"label": "&alpha; = 0.10", "value": 87.5, "text": "87.5%"},
+    {"label": "&alpha; = 0.05", "value": 80.2, "text": "80.2%"},
+    {"label": "&alpha; = 0.01", "value": 59.0, "text": "59.0%"},
+    {"label": "&alpha; = 0.005", "value": 49.5, "text": "49.5%"}], "highlight": 2, "p": "Same traffic: 31,234 visitors a version."},
+  {"type": "stat", "h2": "Stricter costs traffic", "big": "+49%", "tone": "amber", "p": "about that many more visitors to keep 80% power when you move from &alpha; = 0.05 to 0.01."},
+  {"type": "list", "h2": "Which one to use", "items": ["<b>0.05</b>: the default for most tests", "<b>0.01</b> or lower: a false win is costly or hard to undo", "<b>0.10</b>: cheap changes you can easily reverse", "Never change it after seeing the data"]},
+  {"type": "cta", "h2": "Check your own test", "p": "p-value, lift, confidence interval and the visitors you need.", "cta": "Free calculator: link in bio", "small": "Simulation: two-sided two-proportion z-tests. Code and results are public."}
+ ]
+}

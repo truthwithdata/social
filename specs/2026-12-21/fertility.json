@@ -1,0 +1,25 @@
+{
+ "out_dir": "img/2026-12-21/fertility",
+ "prefix": "fertility",
+ "source": "Source: UN WPP 2024; World Bank; ONS",
+ "slides": [
+  {"type": "title", "h1": "Why are people having fewer children?", "p": "Is it really about money? I checked the newest official data.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "Fewer than 2.1 children per woman", "big": "129 of 236", "p": "countries and territories, home to <b>67%</b> of the world&rsquo;s people.", "small": "2.1 is the level that replaces each generation. 2024 figures are the UN&rsquo;s projection."},
+  {"type": "bars", "h2": "Richer countries have fewer children", "bars": [
+    {"label": "Under $5,000 a head", "value": 4.14, "text": "4.14"},
+    {"label": "$5,000 to $20,000", "value": 2.42, "text": "2.42"},
+    {"label": "$20,000 to $40,000", "value": 1.50, "text": "1.50"},
+    {"label": "$40,000 and over", "value": 1.44, "text": "1.44"}], "highlight": 3, "p": "Median births per woman, 2023. Above $40,000, income makes no difference."},
+  {"type": "bars", "h2": "England and Wales: births per woman before 30", "bars": [
+    {"label": "At 2010&rsquo;s birth rates", "value": 1.01, "text": "1.01"},
+    {"label": "At 2025&rsquo;s birth rates", "value": 0.57, "text": "0.57"}], "highlight": 1, "p": "After 30 it only slipped, from 0.93 to 0.82."},
+  {"type": "bars", "h2": "Delayed, or never had?", "bars": [
+    {"label": "Born 1953", "value": 2.05, "text": "2.05"},
+    {"label": "Born 1979", "value": 1.95, "text": "1.95"},
+    {"label": "Born 1990 (ONS projection)", "value": 1.79, "text": "1.79"},
+    {"label": "Born 2000 (ONS projection)", "value": 1.51, "text": "1.51"}], "highlight": 3, "p": "Average children per woman by 45. Projections can be wrong either way."},
+  {"type": "stat", "h2": "Is it infertility?", "big": "16%", "p": "of women born in 1979 had no children by 45. For women born in 1953 it was <b>15%</b>.", "small": "England and Wales. We won&rsquo;t know about women now in their 30s for years."},
+  {"type": "stat", "h2": "And India?", "big": "31 of 36", "p": "states and union territories are below 2.1. The national rate was <b>2.0</b> in 2019&ndash;21.", "small": "The population still grows because so many people are young. National Family Health Survey."},
+  {"type": "cta", "h2": "Where is your country heading?", "p": "Compare up to four countries, 1950 to 2100. These are correlations, not proof of a cause.", "cta": "Free explorer: link in bio", "small": "UN figures. National statistics can differ."}
+ ]
+}
