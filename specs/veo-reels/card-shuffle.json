@@ -1,0 +1,164 @@
+{
+ "out": "img/2026-12-28/reel/card-shuffle-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock2/v/shuffle-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/shuffle-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/shuffle-3.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/shuffle-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/shuffle-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/shuffle-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "Shuffle a deck properly"
+    },
+    {
+     "text": "This order is probably new",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "52 × 51 × 50 × ..."
+    },
+    {
+     "text": "all the way down",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 31.7,
+   "lines": [
+    {
+     "text": "Possible orders: 52!"
+    },
+    {
+     "text": "A 68-digit number",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 31.8,
+   "t1": 42.2,
+   "lines": [
+    {
+     "text": "A billion shuffles a second"
+    },
+    {
+     "text": "since the Big Bang",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 42.3,
+   "t1": 52.7,
+   "lines": [
+    {
+     "text": "Orders you'd have seen"
+    },
+    {
+     "text": "Practically none",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 52.8,
+   "t1": 63.25,
+   "lines": [
+    {
+     "text": "Every good shuffle"
+    },
+    {
+     "text": "A first in history",
+     "style": "accent"
+    },
+    {
+     "text": "Follow for more",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock2/vo2/t_shuffle1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_shuffle2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_shuffle3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_shuffle4.wav",
+   "at": 31.9
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_shuffle5.wav",
+   "at": 42.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_shuffle6.wav",
+   "at": 52.9
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock2/v/shuffle-2.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Your shuffled deck"
+   },
+   {
+    "text": "has never existed before",
+    "style": "accent"
+   }
+  ],
+  "sub": "The maths of 52 cards"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

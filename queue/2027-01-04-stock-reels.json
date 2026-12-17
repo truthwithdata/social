@@ -1,0 +1,91 @@
+{
+ "week": "2027-01-04",
+ "posts": [
+  {
+   "id": "2027-01-04-tt-coin-streaks",
+   "date": "2027-01-04",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-04/reel/coin-streaks-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Six heads in a row in 100 coin flips? We simulated 100,000 sets: a run of 6+ appeared 81% of the time, 7+ 54%. After 5 heads, the next flip was still heads half the time. #probability #maths #statistics #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-04-igr-coin-streaks",
+   "date": "2027-01-04",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-04/reel/coin-streaks-reel.mp4",
+   "cover": "img/2027-01-04/reel/coin-streaks-reel-cover.jpg",
+   "text": "Flip a coin 100 times. Would you expect six heads (or six tails) in a row somewhere?\n\nWe simulated 100,000 sets of 100 flips. A run of 6 or more of the same side turned up in 81% of them, and a run of 7+ in 54%. After five heads in a row, the next flip was still heads 49.8% of the time.\n\nThe coin has no memory. Real randomness is streakier than we expect.\n\n#probability #statistics #maths #gamblersfallacy #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12b.py."
+  },
+  {
+   "id": "2027-01-04-liv-coin-streaks",
+   "date": "2027-01-04",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-04/reel/coin-streaks-reel.mp4",
+   "text": "Asked to invent 100 coin flips, most of us would avoid long runs. Six heads in a row feels too suspicious to write down.\n\nReal coins do. I simulated 100,000 sets of 100 fair flips: a run of six or more of the same side appeared in 81% of them, and seven or more in 54%.\n\nAnd after five heads in a row, the next flip came up heads 49.8% of the time. The coin has no memory.\n\nThis matters beyond coins. A sales rep's hot streak, a fund's run of good years, a cluster of incidents in one month: streaks are what randomness looks like, so they need a base rate before they need an explanation.\n\nHave you seen a streak treated as proof when it was probably noise?\n\n#Statistics #Probability #DecisionMaking",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-04-liv-coin-streaks",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-04-fbr-coin-streaks",
+   "date": "2027-01-04",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-04/reel/coin-streaks-reel.mp4",
+   "is_aigc": false,
+   "text": "Flip a coin 100 times. Would you expect six heads (or six tails) in a row somewhere?\n\nWe simulated 100,000 sets of 100 flips. A run of 6 or more of the same side turned up in 81% of them, and a run of 7+ in 54%. After five heads in a row, the next flip was still heads 49.8% of the time.\n\nThe coin has no memory. Real randomness is streakier than we expect.\n\n#probability #statistics #maths #gamblersfallacy #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-08-tt-positive-test",
+   "date": "2027-01-08",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-04/reel/positive-test-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "A 99% accurate test says positive. If 1 in 1,000 people have the condition, there's only about a 9% chance you do. 99 real positives vs 999 false alarms. Illustrative numbers, not medical advice. #statistics #probability #maths #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-08-igr-positive-test",
+   "date": "2027-01-08",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-04/reel/positive-test-reel.mp4",
+   "cover": "img/2027-01-04/reel/positive-test-reel-cover.jpg",
+   "text": "A test is 99% accurate and it says you're positive. What are the chances you really have the condition?\n\nIf 1 in 1,000 people have it and 100,000 are tested: 100 have it and 99 are caught. But 1% of the 99,900 who don't have it also test positive: 999 false alarms. So only 99 of about 1,100 positives are real: 9%.\n\nIllustrative numbers, not medical advice. It's why a positive result usually gets a second test.\n\n#statistics #probability #baserate #dataliteracy #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12b.py."
+  },
+  {
+   "id": "2027-01-08-liv-positive-test",
+   "date": "2027-01-08",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-04/reel/positive-test-reel.mp4",
+   "text": "A test is 99% accurate. It comes back positive. What's the chance the result is right?\n\nIf the condition affects 1 in 1,000 people, the answer is about 9%.\n\nTest 100,000 people: 100 have the condition and the test catches 99 of them. But it also wrongly flags 1% of the 99,900 who don't: 999 false alarms. So of roughly 1,100 positives, only 99 are real.\n\nThis is the base rate fallacy, and it isn't only medical. Fraud models, CV screening and security alerts all hit it: when the thing you're looking for is rare, even a very accurate detector produces mostly false positives.\n\nThe numbers here are illustrative, not medical advice; it's why a positive result usually gets a confirmatory test.\n\n#Statistics #DataScience #MachineLearning",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-08-liv-positive-test",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-08-fbr-positive-test",
+   "date": "2027-01-08",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-04/reel/positive-test-reel.mp4",
+   "is_aigc": false,
+   "text": "A test is 99% accurate and it says you're positive. What are the chances you really have the condition?\n\nIf 1 in 1,000 people have it and 100,000 are tested: 100 have it and 99 are caught. But 1% of the 99,900 who don't have it also test positive: 999 false alarms. So only 99 of about 1,100 positives are real: 9%.\n\nIllustrative numbers, not medical advice. It's why a positive result usually gets a second test.\n\n#statistics #probability #baserate #dataliteracy #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}
