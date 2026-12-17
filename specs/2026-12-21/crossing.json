@@ -1,0 +1,14 @@
+{
+ "out_dir": "img/2026-12-21/crossing",
+ "prefix": "crossing",
+ "source": "Source: UN World Population Prospects 2024",
+ "slides": [
+  {"type": "title", "h1": "When did your country drop below 2.1 children?", "p": "The level that replaces each generation, country by country, since 1950.", "kicker": "Swipe &rarr;"},
+  {"type": "list", "h2": "Five crossing years", "items": ["<b>Japan</b>: 1957", "<b>United States</b>: 1972", "<b>United Kingdom</b>: 1973", "<b>China</b>: 1991", "<b>India</b>: 2020"], "p": "The first year below 2.1 after each country&rsquo;s post-1950 peak."},
+  {"type": "stat", "h2": "The world average", "big": "5.31 &rarr; 2.25", "p": "children per woman, from the 1963 peak to 2024.", "small": "The UN expects about 2.1 around 2050"},
+  {"type": "stat", "h2": "South Korea", "big": "0.73", "p": "children per woman in 2024, down from <b>6.06</b> in 1950. The steepest fall on record.", "small": "2024 is the UN&rsquo;s first projection year"},
+  {"type": "stat", "h2": "Still above 2.1", "big": "102", "tone": "amber", "p": "countries. The UN expects <b>35</b> of them to cross by 2050.", "small": "The other 67 are mostly in sub-Saharan Africa"},
+  {"type": "stat", "h2": "It can reverse", "big": "5", "p": "countries crossed and then rose back above 2.1, including Kazakhstan and Mongolia.", "small": "No large country has recovered once it went well below"},
+  {"type": "cta", "h2": "Find your country", "p": "Crossing year, rank, the 2050 projection and the mother&rsquo;s average age at birth.", "cta": "Free explorer: link in bio", "small": "236 countries and territories"}
+ ]
+}
