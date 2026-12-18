@@ -648,6 +648,24 @@
       "platform": "tiktok",
       "at": "2026-12-18T07:59:00Z",
       "ref": "v_inbox_file~v2.7720547254100215830"
+    },
+    {
+      "id": "2026-12-18-igr-paper-folds",
+      "platform": "instagram",
+      "at": "2026-12-18T13:59:30Z",
+      "ref": "https://www.instagram.com/reel/DhF6f8DNl49/"
+    },
+    {
+      "id": "2026-12-18-liv-paper-folds",
+      "platform": "linkedin",
+      "at": "2026-12-18T13:59:30Z",
+      "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539690322449125377/"
+    },
+    {
+      "id": "2026-12-18-fbr-paper-folds",
+      "platform": "facebook",
+      "at": "2026-12-18T13:59:30Z",
+      "ref": "https://www.facebook.com/reel/2287489961835204"
     }
   ]
 }
