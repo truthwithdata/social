@@ -1,0 +1,164 @@
+{
+ "out": "img/2027-01-04/reel/coin-streaks-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock2/v/streaks-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/streaks-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/streaks-3.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/streaks-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/streaks-5.mp4",
+   "start": 0,
+   "end": 9.22
+  },
+  {
+   "src": "/home/claude/stock2/v/streaks-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "Flip a coin 100 times"
+    },
+    {
+     "text": "6 in a row somewhere?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "6 in a row"
+    },
+    {
+     "text": "Feels suspicious",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 31.7,
+   "lines": [
+    {
+     "text": "A run of 6+ in 100 flips"
+    },
+    {
+     "text": "81% of the time",
+     "style": "accent"
+    },
+    {
+     "text": "100,000 simulated sets",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 31.8,
+   "t1": 42.2,
+   "lines": [
+    {
+     "text": "A run of 7+"
+    },
+    {
+     "text": "54% of the time",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 42.3,
+   "t1": 51.12,
+   "lines": [
+    {
+     "text": "After 5 heads in a row"
+    },
+    {
+     "text": "Next is heads: 50%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 51.22,
+   "t1": 61.67,
+   "lines": [
+    {
+     "text": "Randomness is streaky"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock2/vo2/t_streaks1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_streaks2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_streaks3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_streaks4.wav",
+   "at": 31.9
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_streaks5.wav",
+   "at": 42.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_streaks6.wav",
+   "at": 51.32
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock2/v/streaks-2.mp4",
+  "t": 3,
+  "lines": [
+   {
+    "text": "6 heads in a row?"
+   },
+   {
+    "text": "More likely than not",
+    "style": "accent"
+   }
+  ],
+  "sub": "We simulated 10 million flips"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

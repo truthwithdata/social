@@ -1,0 +1,164 @@
+{
+ "out": "img/2027-01-11/reel/people-ever-lived-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock2/v/everlived-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/everlived-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/everlived-3.mp4",
+   "start": 4.0,
+   "end": 11.55
+  },
+  {
+   "src": "/home/claude/stock2/v/everlived-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/everlived-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock2/v/everlived-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "8 billion alive today"
+    },
+    {
+     "text": "How many ever lived?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "Estimated from births"
+    },
+    {
+     "text": "over ~200,000 years",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 28.94,
+   "lines": [
+    {
+     "text": "People ever born"
+    },
+    {
+     "text": "About 117 billion",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 29.04,
+   "t1": 38.95,
+   "lines": [
+    {
+     "text": "Everyone alive today"
+    },
+    {
+     "text": "About 7% of all humans",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 39.05,
+   "t1": 49.45,
+   "lines": [
+    {
+     "text": "Born per person alive"
+    },
+    {
+     "text": "Nearly 15",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 49.55,
+   "t1": 60.0,
+   "lines": [
+    {
+     "text": "An estimate, not a count"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    },
+    {
+     "text": "Source: Population Reference Bureau, 2022",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock2/vo2/t_everlived1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_everlived2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_everlived3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_everlived4.wav",
+   "at": 29.14
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_everlived5.wav",
+   "at": 39.15
+  },
+  {
+   "wav": "/home/claude/stock2/vo2/t_everlived6.wav",
+   "at": 49.65
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock2/v/everlived-4.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "How many people"
+   },
+   {
+    "text": "have ever lived?",
+    "style": "accent"
+   }
+  ],
+  "sub": "You're one of about 7%"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

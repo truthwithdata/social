@@ -1,0 +1,91 @@
+{
+ "week": "2026-12-28",
+ "posts": [
+  {
+   "id": "2026-12-28-tt-billion-seconds",
+   "date": "2026-12-28",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-28/reel/billion-seconds-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "A million seconds is 11.6 days. A billion seconds is 31.7 years. A trillion seconds is 31,700 years. Each one is 1,000 times the last. #maths #bignumbers #learnontiktok #funfacts #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2026-12-28-igr-billion-seconds",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-28/reel/billion-seconds-reel.mp4",
+   "cover": "img/2026-12-28/reel/billion-seconds-reel-cover.jpg",
+   "text": "How long is a billion seconds?\n\nA million seconds is about 11.6 days. A billion seconds is about 31.7 years. A trillion seconds is about 31,700 years, long before farming or writing.\n\nMillion, billion and trillion sound like neighbours, but each is a thousand times the last. Next time a headline says billions, try turning it into seconds.\n\n#bignumbers #maths #numeracy #funfacts #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12b.py."
+  },
+  {
+   "id": "2026-12-28-liv-billion-seconds",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-28/reel/billion-seconds-reel.mp4",
+   "text": "How long is a billion seconds?\n\nA million seconds is about 11.6 days. A billion seconds is about 31.7 years. A trillion seconds is about 31,700 years.\n\nMillion, billion and trillion sound like neighbours in a sentence, which is why budgets, valuations and national debts blur together. Each step is a thousand times the last.\n\nA trick I use when a number feels abstract: turn it into time. £1 billion spread over a billion seconds is £1 a second for nearly 32 years.\n\nWhat's a big number you've seen recently that deserved this treatment?\n\n#DataLiteracy #Numeracy #Statistics",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-28-liv-billion-seconds",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2026-12-28-fbr-billion-seconds",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-28/reel/billion-seconds-reel.mp4",
+   "is_aigc": false,
+   "text": "How long is a billion seconds?\n\nA million seconds is about 11.6 days. A billion seconds is about 31.7 years. A trillion seconds is about 31,700 years, long before farming or writing.\n\nMillion, billion and trillion sound like neighbours, but each is a thousand times the last. Next time a headline says billions, try turning it into seconds.\n\n#bignumbers #maths #numeracy #funfacts #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-01-tt-card-shuffle",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-28/reel/card-shuffle-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Every properly shuffled deck is almost certainly a first in history. 52 cards can be ordered in 52! ways, a 68-digit number. A billion shuffles a second since the Big Bang wouldn't come close. #maths #probability #cards #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-01-igr-card-shuffle",
+   "date": "2027-01-01",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-28/reel/card-shuffle-reel.mp4",
+   "cover": "img/2026-12-28/reel/card-shuffle-reel-cover.jpg",
+   "text": "Shuffle a deck of cards properly and the order you're holding has almost certainly never existed before.\n\nThere are 52! possible orders: a 68-digit number. Shuffle a billion decks every second since the Big Bang, 13.8 billion years ago, and you'd still have seen less than a trillion-trillion-trillionth of them.\n\n#maths #probability #cards #funfacts #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12b.py."
+  },
+  {
+   "id": "2027-01-01-liv-card-shuffle",
+   "date": "2027-01-01",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-28/reel/card-shuffle-reel.mp4",
+   "text": "Every properly shuffled deck of cards is almost certainly an order that has never existed before.\n\n52 cards can be arranged in 52! ways: 52 × 51 × 50 and so on down to 1. That is a 68-digit number, about 8 × 10^67.\n\nIf a machine had shuffled a billion decks every second since the Big Bang, it would have produced about 4 × 10^26 orders. That is less than a trillion-trillion-trillionth of the total.\n\nIt's my favourite example of how quickly combinations explode, and why brute-forcing a good password or a large search space is hopeless.\n\nWhere have you seen combinatorial explosion bite in your own work?\n\n#Probability #Maths #DataScience",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-01-liv-card-shuffle",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-01-fbr-card-shuffle",
+   "date": "2027-01-01",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-28/reel/card-shuffle-reel.mp4",
+   "is_aigc": false,
+   "text": "Shuffle a deck of cards properly and the order you're holding has almost certainly never existed before.\n\nThere are 52! possible orders: a 68-digit number. Shuffle a billion decks every second since the Big Bang, 13.8 billion years ago, and you'd still have seen less than a trillion-trillion-trillionth of them.\n\n#maths #probability #cards #funfacts #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}

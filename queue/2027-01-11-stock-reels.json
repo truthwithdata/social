@@ -1,0 +1,48 @@
+{
+ "week": "2027-01-11",
+ "posts": [
+  {
+   "id": "2027-01-11-tt-people-ever-lived",
+   "date": "2027-01-11",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-11/reel/people-ever-lived-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "8 billion people alive today. About 117 billion ever born (Population Reference Bureau estimate). So everyone alive is about 7% of all humans ever. #history #population #funfacts #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-11-igr-people-ever-lived",
+   "date": "2027-01-11",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-11/reel/people-ever-lived-reel.mp4",
+   "cover": "img/2027-01-11/reel/people-ever-lived-reel-cover.jpg",
+   "text": "About 8 billion people are alive today. How many people have ever lived?\n\nThe Population Reference Bureau estimates about 117 billion people have ever been born, counting births over roughly 200,000 years. That makes everyone alive today about 7% of all the humans there have ever been: nearly 15 people born for every one of us alive.\n\nIt's an estimate, not a count: there's no data for most of human history.\n\n#population #history #demographics #funfacts #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12b.py."
+  },
+  {
+   "id": "2027-01-11-liv-people-ever-lived",
+   "date": "2027-01-11",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-11/reel/people-ever-lived-reel.mp4",
+   "text": "About 8 billion people are alive today. How many have ever lived?\n\nThe Population Reference Bureau's estimate is about 117 billion people ever born, from births modelled over roughly 200,000 years. That makes the living about 7% of everyone who has ever existed, or nearly 15 people born for each person alive now.\n\nWhat I like about this number is how openly uncertain it is. PRB notes there is no demographic data for more than 99% of human existence, so the figure rests on assumptions about early population size and birth rates. Change those and it moves by billions.\n\nA useful reminder that a single precise-looking number can hide a wide range.\n\n#Demographics #DataLiteracy #Statistics",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-11-liv-people-ever-lived",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-11-fbr-people-ever-lived",
+   "date": "2027-01-11",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-11/reel/people-ever-lived-reel.mp4",
+   "is_aigc": false,
+   "text": "About 8 billion people are alive today. How many people have ever lived?\n\nThe Population Reference Bureau estimates about 117 billion people have ever been born, counting births over roughly 200,000 years. That makes everyone alive today about 7% of all the humans there have ever been: nearly 15 people born for every one of us alive.\n\nIt's an estimate, not a count: there's no data for most of human history.\n\n#population #history #demographics #funfacts #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}
