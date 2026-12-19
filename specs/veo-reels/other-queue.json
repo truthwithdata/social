@@ -1,0 +1,164 @@
+{
+ "out": "img/2027-01-18/reel/other-queue-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock3/v/queue-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/queue-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/queue-3.mp4",
+   "start": 0,
+   "end": 8.85
+  },
+  {
+   "src": "/home/claude/stock3/v/queue-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/queue-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/queue-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "The other queue"
+    },
+    {
+     "text": "always moves faster?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "3 tills, equally fast"
+    },
+    {
+     "text": "You pick one",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 29.75,
+   "lines": [
+    {
+     "text": "Chance yours is fastest"
+    },
+    {
+     "text": "1 in 3",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 29.85,
+   "t1": 40.25,
+   "lines": [
+    {
+     "text": "Another queue beats you"
+    },
+    {
+     "text": "67% of the time",
+     "style": "accent"
+    },
+    {
+     "text": "100,000 simulated trips",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 40.35,
+   "t1": 50.75,
+   "lines": [
+    {
+     "text": "With 4 queues"
+    },
+    {
+     "text": "75% of the time",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 50.85,
+   "t1": 61.3,
+   "lines": [
+    {
+     "text": "Not bad luck. Just odds"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock3/vo/t_queue1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_queue2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_queue3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_queue4.wav",
+   "at": 29.95
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_queue5.wav",
+   "at": 40.45
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_queue6.wav",
+   "at": 50.95
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock3/v/queue-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Why the other queue"
+   },
+   {
+    "text": "always seems faster",
+    "style": "accent"
+   }
+  ],
+  "sub": "It's not bad luck"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}
