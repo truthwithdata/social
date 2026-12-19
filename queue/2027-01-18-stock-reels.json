@@ -1,0 +1,91 @@
+{
+ "week": "2027-01-18",
+ "posts": [
+  {
+   "id": "2027-01-18-tt-benfords-law",
+   "date": "2027-01-18",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-18/reel/benfords-law-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Benford's law: in real data, 30% of numbers start with 1 and only about 3% with 9. We checked 236 country populations from UN data and got exactly 30.1%. Auditors use it to spot made-up numbers. #maths #statistics #benfordslaw #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-18-igr-benfords-law",
+   "date": "2027-01-18",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-18/reel/benfords-law-reel.mp4",
+   "cover": "img/2027-01-18/reel/benfords-law-reel-cover.jpg",
+   "text": "In real-world data, what share of numbers start with the digit 1? Most people guess about 1 in 9.\n\nWe checked 236 country populations (UN World Population Prospects 2024): 30.1% start with a 1. Only 3.4% start with a 9.\n\nThat's Benford's law. Numbers that grow and multiply spend longer starting with 1. It's why auditors use it as a red flag: made-up numbers often don't follow it.\n\n#benfordslaw #statistics #maths #frauddetection #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12c.py."
+  },
+  {
+   "id": "2027-01-18-liv-benfords-law",
+   "date": "2027-01-18",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-18/reel/benfords-law-reel.mp4",
+   "text": "If you take a real-world list of numbers, what share start with the digit 1?\n\nIntuition says about 11%, one in nine. I checked the 2024 populations of 236 countries and territories from the UN's World Population Prospects: 30.1% start with a 1, and just 3.4% with a 9.\n\nThat's Benford's law, which predicts 30.1% for 1 and 4.6% for 9. It holds for data that spans several orders of magnitude and grows multiplicatively: populations, invoice amounts, expense claims.\n\nIt's a well-known screening test in forensic accounting, because invented figures tend to spread their first digits too evenly. It is a prompt to look closer, not proof of fraud, and it doesn't apply to numbers in a narrow range like heights or prices set at £9.99.\n\nHave you ever run a Benford check on your own data?\n\n#DataAnalytics #FraudDetection #Statistics",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-18-liv-benfords-law",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-18-fbr-benfords-law",
+   "date": "2027-01-18",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-18/reel/benfords-law-reel.mp4",
+   "is_aigc": false,
+   "text": "In real-world data, what share of numbers start with the digit 1? Most people guess about 1 in 9.\n\nWe checked 236 country populations (UN World Population Prospects 2024): 30.1% start with a 1. Only 3.4% start with a 9.\n\nThat's Benford's law. Numbers that grow and multiply spend longer starting with 1. It's why auditors use it as a red flag: made-up numbers often don't follow it.\n\n#benfordslaw #statistics #maths #frauddetection #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-22-tt-other-queue",
+   "date": "2027-01-22",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-18/reel/other-queue-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Why the other queue always seems faster: with 3 equally fast tills, yours is quickest only 1 time in 3. Another queue beats you 67% of the time (100,000 simulated trips). With 4 queues, 75%. #maths #probability #funfacts #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-22-igr-other-queue",
+   "date": "2027-01-22",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-18/reel/other-queue-reel.mp4",
+   "cover": "img/2027-01-18/reel/other-queue-reel-cover.jpg",
+   "text": "Why does the other queue always seem to move faster?\n\nWith three equally fast tills, your queue has to beat both others to be quickest. That happens 1 time in 3. So 2 times out of 3, another queue really does finish first: 67% in 100,000 simulated trips. With four queues it's 75%.\n\nAdd the fact that we remember losing more than winning, and it feels like a curse. It's just the odds.\n\n#probability #maths #everydaymaths #funfacts #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12c.py."
+  },
+  {
+   "id": "2027-01-22-liv-other-queue",
+   "date": "2027-01-22",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-18/reel/other-queue-reel.mp4",
+   "text": "Why does the other queue always seem faster?\n\nNot bad luck, just odds. With three equally fast tills, your queue has to beat both of the others to be the quickest, which happens one time in three. So two times in three, some other queue really does finish first. I simulated 100,000 trips: 67%. With four queues, 75%.\n\nThere's a useful work lesson in here. When you compare yourself with the best of several alternatives, you will usually lose, even when you chose well. Teams that benchmark against \"whichever competitor did best this quarter\" fall into the same trap.\n\nWhere else does comparing against the best of many make a fair choice look like a bad one?\n\n#Probability #DecisionMaking #Statistics",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-22-liv-other-queue",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-22-fbr-other-queue",
+   "date": "2027-01-22",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-18/reel/other-queue-reel.mp4",
+   "is_aigc": false,
+   "text": "Why does the other queue always seem to move faster?\n\nWith three equally fast tills, your queue has to beat both others to be quickest. That happens 1 time in 3. So 2 times out of 3, another queue really does finish first: 67% in 100,000 simulated trips. With four queues it's 75%.\n\nAdd the fact that we remember losing more than winning, and it feels like a curse. It's just the odds.\n\n#probability #maths #everydaymaths #funfacts #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}

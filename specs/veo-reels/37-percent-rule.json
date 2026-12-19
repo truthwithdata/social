@@ -1,0 +1,172 @@
+{
+ "out": "img/2027-01-11/reel/37-percent-rule-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock3/v/rule37-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/rule37-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/rule37-3.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/rule37-4.mp4",
+   "start": 0,
+   "end": 9.52
+  },
+  {
+   "src": "/home/claude/stock3/v/rule37-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/rule37-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "Flat hunting: 20 viewings"
+    },
+    {
+     "text": "When do you say yes?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "The secretary problem"
+    },
+    {
+     "text": "The 37% rule",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 31.7,
+   "lines": [
+    {
+     "text": "Look at the first 37%"
+    },
+    {
+     "text": "With 20 viewings: 7",
+     "style": "accent"
+    },
+    {
+     "text": "Don't commit to any of them",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 31.8,
+   "t1": 40.92,
+   "lines": [
+    {
+     "text": "Then say yes to the next one"
+    },
+    {
+     "text": "better than all of those",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 41.02,
+   "t1": 51.42,
+   "lines": [
+    {
+     "text": "Best one chosen"
+    },
+    {
+     "text": "38% of the time",
+     "style": "accent"
+    },
+    {
+     "text": "vs 5% at random. 100,000 simulations",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 51.52,
+   "t1": 61.97,
+   "lines": [
+    {
+     "text": "Flats, jobs, dating"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    },
+    {
+     "text": "Assumes there's no going back",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock3/vo/t_rule371.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_rule372.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_rule373.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_rule374.wav",
+   "at": 31.9
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_rule375.wav",
+   "at": 41.12
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_rule376.wav",
+   "at": 51.62
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock3/v/rule37-2.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "The 37% rule"
+   },
+   {
+    "text": "When to stop searching",
+    "style": "accent"
+   }
+  ],
+  "sub": "For flats, jobs, even dating"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}
