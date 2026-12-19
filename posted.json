@@ -666,6 +666,18 @@
       "platform": "facebook",
       "at": "2026-12-18T13:59:30Z",
       "ref": "https://www.facebook.com/reel/2287489961835204"
+    },
+    {
+      "id": "2026-12-19-ig-freezes",
+      "platform": "instagram",
+      "at": "2026-12-19T18:58:00Z",
+      "ref": "https://www.instagram.com/p/DhJBkiViUFX/"
+    },
+    {
+      "id": "2026-12-19-igs-freezes",
+      "platform": "instagram",
+      "at": "2026-12-19T18:59:00Z",
+      "ref": "https://www.instagram.com/stories/truthwithdata/17963265381272609/"
     }
   ]
 }
