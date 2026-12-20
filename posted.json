@@ -678,6 +678,13 @@
       "platform": "instagram",
       "at": "2026-12-19T18:59:00Z",
       "ref": "https://www.instagram.com/stories/truthwithdata/17963265381272609/"
+    },
+    {
+      "id": "2026-12-20-nl-winters",
+      "platform": "newsletter",
+      "at": "2026-12-20T07:59:00Z",
+      "ref": "",
+      "skipped": "Kit not connected"
     }
   ]
 }
