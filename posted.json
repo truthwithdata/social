@@ -703,6 +703,12 @@
       "platform": "linkedin",
       "at": "2026-12-21T14:01:00Z",
       "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540777659795042305/"
+    },
+    {
+      "id": "2026-12-21-fbr-monty-hall",
+      "platform": "facebook",
+      "at": "2026-12-21T14:02:00Z",
+      "ref": "https://www.facebook.com/reel/1527723785928771"
     }
   ]
 }
