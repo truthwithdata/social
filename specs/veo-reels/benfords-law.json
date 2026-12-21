@@ -1,0 +1,172 @@
+{
+ "out": "img/2027-01-18/reel/benfords-law-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock3/v/benford-1.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/benford-2.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/benford-3.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/benford-4.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/benford-5.mp4",
+   "start": 0,
+   "end": 10.8
+  },
+  {
+   "src": "/home/claude/stock3/v/benford-6.mp4",
+   "start": 0,
+   "end": 10.8
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "cards": [
+  {
+   "t0": 0.3,
+   "t1": 10.7,
+   "lines": [
+    {
+     "text": "Real-world numbers"
+    },
+    {
+     "text": "How many start with 1?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 21.2,
+   "lines": [
+    {
+     "text": "Most people guess"
+    },
+    {
+     "text": "1 in 9, about 11%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 31.7,
+   "lines": [
+    {
+     "text": "236 country populations"
+    },
+    {
+     "text": "30% start with 1",
+     "style": "accent"
+    },
+    {
+     "text": "UN World Population Prospects 2024",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 31.8,
+   "t1": 42.2,
+   "lines": [
+    {
+     "text": "Start with 9"
+    },
+    {
+     "text": "Just 3%",
+     "style": "accent"
+    },
+    {
+     "text": "This is Benford's law",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 42.3,
+   "t1": 52.7,
+   "lines": [
+    {
+     "text": "Growing numbers"
+    },
+    {
+     "text": "linger on 1",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 52.8,
+   "t1": 63.25,
+   "lines": [
+    {
+     "text": "Auditors check it"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    },
+    {
+     "text": "Made-up numbers often don't fit",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock3/vo/t_benford1.wav",
+   "at": 0.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_benford2.wav",
+   "at": 10.9
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_benford3.wav",
+   "at": 21.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_benford4.wav",
+   "at": 31.9
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_benford5.wav",
+   "at": 42.4
+  },
+  {
+   "wav": "/home/claude/stock3/vo/t_benford6.wav",
+   "at": 52.9
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock3/v/benford-3.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Why so many numbers"
+   },
+   {
+    "text": "start with a 1",
+    "style": "accent"
+   }
+  ],
+  "sub": "Benford's law, checked on UN data"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}
