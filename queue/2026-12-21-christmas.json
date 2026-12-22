@@ -1,0 +1,48 @@
+{
+ "week": "2026-12-21",
+ "posts": [
+  {
+   "id": "2026-12-25-tt-christmas-2026",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-21/reel/christmas-2026-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Merry Christmas from Truth with Data! Thank you for every question you asked this year. Here's to a spreadsheet-free Christmas. #merrychristmas #christmas #smallbusiness #data #truthwithdata",
+   "note": "TikTok inbox draft. The video already has music, so just paste the caption and post it at about 14:00 on Christmas Day."
+  },
+  {
+   "id": "2026-12-25-igr-christmas-2026",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+   "cover": "img/2026-12-21/reel/christmas-2026-reel-cover.jpg",
+   "text": "Merry Christmas from all of us at Truth with Data.\n\nThank you for reading, sharing and asking even better questions this year. We hope your Christmas is full of good food, good company and absolutely no spreadsheets.\n\nAnd when the new year comes round, if your business has data you'd love to make sense of, that's exactly what we do. Say hello: link in bio.\n\n#merrychristmas #christmas2026 #smallbusiness #dataanalytics #truthwithdata",
+   "note": "46 s Christmas greeting: real Pixabay footage, HeyGen voice 'Joanna - Warm & Conversational' (British), Orshot 'Christmas magic' music bed ducked under the voice, brand cards, logo outro. Soft service mention at the end."
+  },
+  {
+   "id": "2026-12-25-liv-christmas-2026",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+   "text": "Merry Christmas from Truth with Data.\n\nThank you to everyone who read, shared, questioned and improved the analysis this year, from whether renting is really dead money to whether British winters are getting milder.\n\nI hope your Christmas is full of good food, good company and no spreadsheets at all.\n\nAnd in the new year, if your business has data you'd love to make sense of, I'd be glad to help.\n\n#MerryChristmas #DataAnalytics #SmallBusiness",
+   "first_comment": "What I do for businesses, from dashboards to one-off analysis: https://truthwithdata.com/services.html?utm_source=linkedin&utm_medium=social&utm_campaign=christmas-2026",
+   "note": "LinkedIn native video post of the Christmas greeting."
+  },
+  {
+   "id": "2026-12-25-fbr-christmas-2026",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+   "is_aigc": false,
+   "text": "Merry Christmas from all of us at Truth with Data.\n\nThank you for reading, sharing and asking even better questions this year. We hope your Christmas is full of good food, good company and absolutely no spreadsheets.\n\nAnd when the new year comes round, if your business has data you'd love to make sense of, that's exactly what we do. Say hello: link in bio.\n\n#merrychristmas #christmas2026 #smallbusiness #dataanalytics #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}

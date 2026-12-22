@@ -1,0 +1,170 @@
+{
+ "out": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/xmas/v/y1.mp4",
+   "start": 0.2,
+   "end": 4.55
+  },
+  {
+   "src": "/home/claude/xmas/v/y2.mp4",
+   "start": 0.2,
+   "end": 4.9
+  },
+  {
+   "src": "/home/claude/xmas/v/y3.mp4",
+   "start": 0.2,
+   "end": 7.6
+  },
+  {
+   "src": "/home/claude/xmas/v/y4.mp4",
+   "start": 0.2,
+   "end": 5.2
+  },
+  {
+   "src": "/home/claude/xmas/v/x5.mp4",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "src": "/home/claude/xmas/v/laptop.mp4",
+   "start": 0.2,
+   "end": 11.2
+  },
+  {
+   "src": "/home/claude/xmas/v/x5b.mp4",
+   "start": 0.2,
+   "end": 4.45
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/xmas/trim/music-magic.m4a",
+  "volume": 0.22
+ },
+ "cards": [
+  {
+   "t0": 0.4,
+   "t1": 4.05,
+   "lines": [
+    {
+     "text": "Merry Christmas"
+    },
+    {
+     "text": "from Truth with Data",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 4.3,
+   "t1": 8.45,
+   "lines": [
+    {
+     "text": "This year you asked"
+    },
+    {
+     "text": "the big questions",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 8.7,
+   "t1": 15.55,
+   "lines": [
+    {
+     "text": "Is renting dead money?"
+    },
+    {
+     "text": "Are winters getting milder?",
+     "style": "accent"
+    },
+    {
+     "text": "Does money buy happiness?",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 15.8,
+   "t1": 20.25,
+   "lines": [
+    {
+     "text": "Thank you"
+    },
+    {
+     "text": "for reading and sharing",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.5,
+   "t1": 28.05,
+   "lines": [
+    {
+     "text": "Good food, good company"
+    },
+    {
+     "text": "and zero spreadsheets",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 28.3,
+   "t1": 38.75,
+   "lines": [
+    {
+     "text": "New year, new questions?"
+    },
+    {
+     "text": "We turn your data into answers",
+     "style": "accent"
+    },
+    {
+     "text": "truthwithdata.com",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 39.0,
+   "t1": 42.9,
+   "lines": [
+    {
+     "text": "Merry Christmas"
+    },
+    {
+     "text": "and a happy new year",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/xmas/trim/voice.wav",
+   "at": 0.4
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/xmas/v/y2.mp4",
+  "t": 3,
+  "lines": [
+   {
+    "text": "Merry Christmas"
+   },
+   {
+    "text": "from Truth with Data",
+    "style": "accent"
+   }
+  ],
+  "sub": "Thank you for an amazing 2026"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}
