@@ -1,0 +1,48 @@
+{
+ "week": "2026-12-21",
+ "posts": [
+  {
+   "id": "2026-12-25-tt-christmas",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-21/reel/christmas-2026-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Merry Christmas! We made a Christmas tree out of a bar chart. Thank you to everyone who read, watched, shared or argued with a chart this year. PS: website builds are 50% off with code CHRISTMAS until 8 January 2027, domain cost extra. Link in bio. #merrychristmas #dataviz #christmastree #smallbusinessuk #truthwithdata",
+   "note": "TikTok inbox draft (cover-first). It already has music and a voice, so no added sound is needed. Post it at about 14:00, with the other platforms."
+  },
+  {
+   "id": "2026-12-25-igr-christmas",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+   "cover": "img/2026-12-21/reel/christmas-2026-reel-cover.jpg",
+   "text": "Merry Christmas from Truth with Data!\n\nThis year's tree is a bar chart, a trend line and a few well-placed data points. To everyone who read, watched, shared or argued with one of our charts this year: thank you.\n\nAnd if a new website is on your list for the new year, we'd love to build it. Website builds are 50% off with the code CHRISTMAS until 8 January 2027 (domain cost extra). Details on the services page at truthwithdata.com, or just send us a message.\n\nHave a wonderful Christmas and a very happy New Year.\n\n#merrychristmas #dataviz #christmas2026 #smallbusinessuk #truthwithdata",
+   "note": "Original animation (22 s). Voice: HeyGen Joanna. Music: own arrangement of the traditional We Wish You a Merry Christmas. Offer: Stripe code CHRISTMAS, active, ends 8 Jan 2027 23:59 UK."
+  },
+  {
+   "id": "2026-12-25-liv-christmas",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+   "text": "Merry Christmas from Truth with Data.\n\nThis year's tree is a bar chart, a trend line and a few well-placed data points.\n\nTo everyone who read, shared, questioned or argued with a chart this year: thank you. The arguments made the work better.\n\nOne small idea for the new year. If your business needs a website, I'd love to build it. Builds are 50% off with the code CHRISTMAS until 8 January 2027 (domain cost extra). Details are in the first comment.\n\nHave a wonderful Christmas and a very happy New Year.\n\n#MerryChristmas #DataVisualization #SmallBusiness",
+   "first_comment": "Website packages and prices: https://truthwithdata.com/services.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-25-liv-christmas#websites Message me with the code CHRISTMAS and I'll take the 50% off.",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2026-12-25-fbr-christmas",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-21/reel/christmas-2026-reel.mp4",
+   "is_aigc": false,
+   "text": "Merry Christmas from Truth with Data!\n\nThis year's tree is a bar chart, a trend line and a few well-placed data points. To everyone who read, watched, shared or argued with one of our charts this year: thank you.\n\nAnd if a new website is on your list for the new year, we'd love to build it. Website builds are 50% off with the code CHRISTMAS until 8 January 2027 (domain cost extra). Details on the services page at truthwithdata.com, or just send us a message.\n\nHave a wonderful Christmas and a very happy New Year.\n\n#merrychristmas #dataviz #christmas2026 #smallbusinessuk #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}
