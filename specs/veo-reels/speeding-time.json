@@ -1,0 +1,176 @@
+{
+ "out": "img/2027-01-25/reel/speeding-time-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/speeding-1.mp4",
+   "start": 0,
+   "end": 10.16
+  },
+  {
+   "src": "/home/claude/stock4/v/speeding-2.mp4",
+   "start": 0,
+   "end": 10.9
+  },
+  {
+   "src": "/home/claude/stock4/v/speeding-3.mp4",
+   "start": 0,
+   "end": 11.24
+  },
+  {
+   "src": "/home/claude/stock4/v/speeding-4.mp4",
+   "start": 0,
+   "end": 11.4
+  },
+  {
+   "src": "/home/claude/stock4/v/speeding-5.mp4",
+   "start": 0,
+   "end": 12.28
+  },
+  {
+   "src": "/home/claude/stock4/v/speeding-6.mp4",
+   "start": 0,
+   "end": 7.38
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-dataflow.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 9.86,
+   "lines": [
+    {
+     "text": "Does speeding"
+    },
+    {
+     "text": "save much time?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 9.96,
+   "t1": 20.46,
+   "lines": [
+    {
+     "text": "10 miles: 20 → 30 mph"
+    },
+    {
+     "text": "Saves 10 minutes",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.56,
+   "t1": 31.4,
+   "lines": [
+    {
+     "text": "60 → 70 mph"
+    },
+    {
+     "text": "Saves 1.4 minutes",
+     "style": "accent"
+    },
+    {
+     "text": "Over 10 miles, no traffic",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 31.5,
+   "t1": 42.5,
+   "lines": [
+    {
+     "text": "Stopping distance"
+    },
+    {
+     "text": "30 mph 23 m · 40 mph 36 m",
+     "style": "accent"
+    },
+    {
+     "text": "Highway Code",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 42.6,
+   "t1": 54.48,
+   "lines": [
+    {
+     "text": "At 70 mph"
+    },
+    {
+     "text": "96 metres",
+     "style": "accent"
+    },
+    {
+     "text": "About 24 car lengths",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 54.58,
+   "t1": 61.76,
+   "lines": [
+    {
+     "text": "A minute or two saved"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_speeding1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_speeding2.wav",
+   "at": 10.06
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_speeding3.wav",
+   "at": 20.66
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_speeding4.wav",
+   "at": 31.6
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_speeding5.wav",
+   "at": 42.7
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_speeding6.wav",
+   "at": 54.68
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/speeding-2.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Speeding saves"
+   },
+   {
+    "text": "less time than you think",
+    "style": "accent"
+   }
+  ],
+  "sub": "The maths of a 10-mile trip"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

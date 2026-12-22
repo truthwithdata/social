@@ -1,0 +1,134 @@
+{
+ "week": "2027-02-01",
+ "posts": [
+  {
+   "id": "2027-02-01-tt-losses-gains",
+   "date": "2027-02-01",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-02-01/reel/losses-gains-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Lose 50% and you need a 100% gain to get back. Lose 75%? You need 300%. And +50% then -50% = down 25%. Maths, not financial advice. #investing #moneytok #stockmarket #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-02-01-igr-losses-gains",
+   "date": "2027-02-01",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-02-01/reel/losses-gains-reel.mp4",
+   "cover": "img/2027-02-01/reel/losses-gains-reel-cover.jpg",
+   "text": "If an investment falls 50%, how much does it need to rise to get back? 100%.\n\nLose 20%, you need +25%. Lose 75%, you need +300%. And +50% then −50% leaves you down 25%, even though the average return looks like zero.\n\nMaths, not financial advice.\n\n#investing #stockmarket #personalfinance #maths #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-02-01-liv-losses-gains",
+   "date": "2027-02-01",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-02-01/reel/losses-gains-reel.mp4",
+   "text": "Losses and gains aren't symmetrical, and average returns can hide it.\n\nA 50% fall needs a 100% rise to recover. A 20% fall needs 25%. A 75% fall needs 300%.\n\nAnd a year of +50% followed by a year of −50% has an arithmetic average of zero but leaves you 25% down. That's why investment returns should be judged on geometric (compound) averages, not simple ones.\n\nThe same trap appears in any metric that compounds: revenue growth, conversion funnels, retention.\n\nMaths, not financial advice.\n\n#Investing #FinancialLiteracy #Statistics",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-02-01-liv-losses-gains",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-02-01-fbr-losses-gains",
+   "date": "2027-02-01",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-02-01/reel/losses-gains-reel.mp4",
+   "is_aigc": false,
+   "text": "If an investment falls 50%, how much does it need to rise to get back? 100%.\n\nLose 20%, you need +25%. Lose 75%, you need +300%. And +50% then −50% leaves you down 25%, even though the average return looks like zero.\n\nMaths, not financial advice.\n\n#investing #stockmarket #personalfinance #maths #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-02-05-tt-friendship-paradox",
+   "date": "2027-02-05",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-02-01/reel/friendship-paradox-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Your friends probably DO have more friends than you. In our simulated network, the average person had 6 friends, the average friend had 20. 90% had fewer friends than their friends. It's maths! #maths #friends #socialmedia #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-02-05-igr-friendship-paradox",
+   "date": "2027-02-05",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-02-01/reel/friendship-paradox-reel.mp4",
+   "cover": "img/2027-02-01/reel/friendship-paradox-reel-cover.jpg",
+   "text": "Do your friends seem to have more friends than you? For most people, they do.\n\nIn a simulated network of 20,000 people, the average person had 6 friends but the average friend had 20, and 90% of people had fewer friends than their friends did on average.\n\nIt's the friendship paradox: popular people appear in more friend lists, including yours.\n\n#friendshipparadox #maths #socialmedia #psychology #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-02-05-liv-friendship-paradox",
+   "date": "2027-02-05",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-02-01/reel/friendship-paradox-reel.mp4",
+   "text": "The friendship paradox: on average, your friends have more friends than you do.\n\nIt isn't about you. People with many connections appear in many people's friend lists, so they're over-represented when anyone looks at \"their friends\". In a simulated network of 20,000 people, the average person had 6 friends, the average friend had 20, and 90% of people had fewer friends than their friends' average.\n\nThe same sampling effect explains why classes feel bigger than the average class size and why your busiest customers dominate your feedback.\n\nWhere does this bias show up in your data?\n\n#DataScience #Statistics #NetworkAnalysis",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-02-05-liv-friendship-paradox",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-02-05-fbr-friendship-paradox",
+   "date": "2027-02-05",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-02-01/reel/friendship-paradox-reel.mp4",
+   "is_aigc": false,
+   "text": "Do your friends seem to have more friends than you? For most people, they do.\n\nIn a simulated network of 20,000 people, the average person had 6 friends but the average friend had 20, and 90% of people had fewer friends than their friends did on average.\n\nIt's the friendship paradox: popular people appear in more friend lists, including yours.\n\n#friendshipparadox #maths #socialmedia #psychology #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-02-07-tt-one-percent-better",
+   "date": "2027-02-07",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-02-01/reel/one-percent-better-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "1% better every day = 37x better in a year? The maths (1.01^365 = 37.8) is right, but skills don't compound like money. The real lesson is consistency. #selfimprovement #habits #maths #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-02-07-igr-one-percent-better",
+   "date": "2027-02-07",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-02-01/reel/one-percent-better-reel.mp4",
+   "cover": "img/2027-02-01/reel/one-percent-better-reel-cover.jpg",
+   "text": "\"Get 1% better every day and you'll be 37 times better in a year.\" Is that real?\n\nThe arithmetic is right: 1.01^365 ≈ 37.8. But skills don't compound like interest. Early practice brings big gains, then progress flattens.\n\nThe true part is consistency: small, steady effort adds up.\n\n#selfimprovement #maths #habits #motivation #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-02-07-liv-one-percent-better",
+   "date": "2027-02-07",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-02-01/reel/one-percent-better-reel.mp4",
+   "text": "\"1% better every day makes you 37 times better in a year.\"\n\nThe arithmetic holds: 1.01 to the power 365 is about 37.8. The model doesn't. Skills and businesses rarely compound at a fixed rate; most improvement curves rise quickly and then flatten.\n\nI think the useful version of the idea is about consistency and measurement: small, regular improvements, judged over months rather than days. That's how most analytics and optimisation work actually pays off.\n\nWhat's a habit that worked for you because it was small?\n\n#ContinuousImprovement #Habits #DataDriven",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-02-07-liv-one-percent-better",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-02-07-fbr-one-percent-better",
+   "date": "2027-02-07",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-02-01/reel/one-percent-better-reel.mp4",
+   "is_aigc": false,
+   "text": "\"Get 1% better every day and you'll be 37 times better in a year.\" Is that real?\n\nThe arithmetic is right: 1.01^365 ≈ 37.8. But skills don't compound like interest. Early practice brings big gains, then progress flattens.\n\nThe true part is consistency: small, steady effort adds up.\n\n#selfimprovement #maths #habits #motivation #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}

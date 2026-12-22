@@ -1,0 +1,164 @@
+{
+ "out": "img/2027-02-01/reel/one-percent-better-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/onepercent-1.mp4",
+   "start": 0,
+   "end": 10.21
+  },
+  {
+   "src": "/home/claude/stock4/v/onepercent-2.mp4",
+   "start": 0,
+   "end": 12.73
+  },
+  {
+   "src": "/home/claude/stock4/v/onepercent-3.mp4",
+   "start": 0,
+   "end": 10.89
+  },
+  {
+   "src": "/home/claude/stock4/v/onepercent-4.mp4",
+   "start": 0,
+   "end": 11.56
+  },
+  {
+   "src": "/home/claude/stock4/v/onepercent-5.mp4",
+   "start": 0,
+   "end": 10.04
+  },
+  {
+   "src": "/home/claude/stock4/v/onepercent-6.mp4",
+   "start": 0,
+   "end": 9.22
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-whiteboard.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 9.91,
+   "lines": [
+    {
+     "text": "1% better every day"
+    },
+    {
+     "text": "37x better in a year?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.01,
+   "t1": 22.34,
+   "lines": [
+    {
+     "text": "1.01 ^ 365 = 37.8"
+    },
+    {
+     "text": "0.99 ^ 365 = 0.03",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 22.44,
+   "t1": 32.93,
+   "lines": [
+    {
+     "text": "But skills"
+    },
+    {
+     "text": "don't compound like interest",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 33.03,
+   "t1": 44.19,
+   "lines": [
+    {
+     "text": "Progress"
+    },
+    {
+     "text": "flattens out",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 44.29,
+   "t1": 53.93,
+   "lines": [
+    {
+     "text": "The real lesson"
+    },
+    {
+     "text": "Consistency",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 54.03,
+   "t1": 63.05,
+   "lines": [
+    {
+     "text": "Keep showing up"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_onepercent1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_onepercent2.wav",
+   "at": 10.11
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_onepercent3.wav",
+   "at": 22.54
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_onepercent4.wav",
+   "at": 33.13
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_onepercent5.wav",
+   "at": 44.39
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_onepercent6.wav",
+   "at": 54.13
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/onepercent-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "1% better a day"
+   },
+   {
+    "text": "Is it real maths?",
+    "style": "accent"
+   }
+  ],
+  "sub": "What the numbers really say"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

@@ -1,0 +1,168 @@
+{
+ "out": "img/2027-01-25/reel/rule-of-72-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/rule72-1.mp4",
+   "start": 0,
+   "end": 10.31
+  },
+  {
+   "src": "/home/claude/stock4/v/rule72-2.mp4",
+   "start": 0,
+   "end": 10.63
+  },
+  {
+   "src": "/home/claude/stock4/v/rule72-3.mp4",
+   "start": 0,
+   "end": 10.58
+  },
+  {
+   "src": "/home/claude/stock4/v/rule72-4.mp4",
+   "start": 0,
+   "end": 9.88
+  },
+  {
+   "src": "/home/claude/stock4/v/rule72-5.mp4",
+   "start": 0,
+   "end": 10.29
+  },
+  {
+   "src": "/home/claude/stock4/v/rule72-6.mp4",
+   "start": 0,
+   "end": 9.63
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-finance.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 10.01,
+   "lines": [
+    {
+     "text": "How long to"
+    },
+    {
+     "text": "double your money?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.11,
+   "t1": 20.34,
+   "lines": [
+    {
+     "text": "72 ÷ your rate"
+    },
+    {
+     "text": "4% → ~18 years",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.44,
+   "t1": 30.62,
+   "lines": [
+    {
+     "text": "7% → ~10 years"
+    },
+    {
+     "text": "10% → ~7 years",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 30.72,
+   "t1": 40.2,
+   "lines": [
+    {
+     "text": "3% inflation"
+    },
+    {
+     "text": "Prices double in ~24 years",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 40.3,
+   "t1": 50.19,
+   "lines": [
+    {
+     "text": "24% card interest"
+    },
+    {
+     "text": "Debt doubles in ~3 years",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 50.29,
+   "t1": 59.72,
+   "lines": [
+    {
+     "text": "The rule of 72"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    },
+    {
+     "text": "Not financial advice",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_rule721.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_rule722.wav",
+   "at": 10.21
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_rule723.wav",
+   "at": 20.54
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_rule724.wav",
+   "at": 30.82
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_rule725.wav",
+   "at": 40.4
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_rule726.wav",
+   "at": 50.39
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/rule72-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Double your money"
+   },
+   {
+    "text": "in your head",
+    "style": "accent"
+   }
+  ],
+  "sub": "The rule of 72"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

@@ -1,0 +1,168 @@
+{
+ "out": "img/2027-02-08/reel/simpsons-paradox-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/simpson-1.mp4",
+   "start": 0,
+   "end": 11.22
+  },
+  {
+   "src": "/home/claude/stock4/v/simpson-2.mp4",
+   "start": 0,
+   "end": 9.93
+  },
+  {
+   "src": "/home/claude/stock4/v/simpson-3.mp4",
+   "start": 0,
+   "end": 9.72
+  },
+  {
+   "src": "/home/claude/stock4/v/simpson-4.mp4",
+   "start": 0,
+   "end": 10.65
+  },
+  {
+   "src": "/home/claude/stock4/v/simpson-5.mp4",
+   "start": 0,
+   "end": 11.45
+  },
+  {
+   "src": "/home/claude/stock4/v/simpson-6.mp4",
+   "start": 0,
+   "end": 9.85
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-dataflow.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 10.92,
+   "lines": [
+    {
+     "text": "A beat B for small stones"
+    },
+    {
+     "text": "and for large stones",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 11.02,
+   "t1": 20.55,
+   "lines": [
+    {
+     "text": "But overall"
+    },
+    {
+     "text": "B 83% vs A 78%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.65,
+   "t1": 29.97,
+   "lines": [
+    {
+     "text": "Small: A 93%, B 87%"
+    },
+    {
+     "text": "Large: A 73%, B 69%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 30.07,
+   "t1": 40.32,
+   "lines": [
+    {
+     "text": "A got the hard cases"
+    },
+    {
+     "text": "B got the easy ones",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 40.42,
+   "t1": 51.47,
+   "lines": [
+    {
+     "text": "Simpson's paradox"
+    },
+    {
+     "text": "Trends can reverse",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 51.57,
+   "t1": 61.22,
+   "lines": [
+    {
+     "text": "Look inside averages"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    },
+    {
+     "text": "Charig et al., BMJ 1986. Not medical advice",
+     "style": "small"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_simpson1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_simpson2.wav",
+   "at": 11.12
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_simpson3.wav",
+   "at": 20.75
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_simpson4.wav",
+   "at": 30.17
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_simpson5.wav",
+   "at": 40.52
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_simpson6.wav",
+   "at": 51.67
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/simpson-2.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Better in every group,"
+   },
+   {
+    "text": "worse overall",
+    "style": "accent"
+   }
+  ],
+  "sub": "Simpson's paradox"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

@@ -1,0 +1,134 @@
+{
+ "week": "2027-02-08",
+ "posts": [
+  {
+   "id": "2027-02-08-tt-simpsons-paradox",
+   "date": "2027-02-08",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-02-08/reel/simpsons-paradox-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Treatment A was better for small stones AND large stones, but B looked better overall (83% vs 78%). Simpson's paradox, from a real 1986 study. Not medical advice. #statistics #datascience #maths #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-02-08-igr-simpsons-paradox",
+   "date": "2027-02-08",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-02-08/reel/simpsons-paradox-reel.mp4",
+   "cover": "img/2027-02-08/reel/simpsons-paradox-reel-cover.jpg",
+   "text": "Treatment A beat treatment B for small kidney stones (93% vs 87%) and for large ones (73% vs 69%). Yet overall, B looked better: 83% vs 78%.\n\nWhy? A was mostly used on the harder, large stones. Combine very different groups and a trend can reverse. That's Simpson's paradox.\n\nFrom Charig et al., BMJ 1986. A historic study, not medical advice.\n\n#simpsonsparadox #statistics #datascience #maths #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-02-08-liv-simpsons-paradox",
+   "date": "2027-02-08",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-02-08/reel/simpsons-paradox-reel.mp4",
+   "text": "One of the most important ideas in data, from a real 1986 study of kidney stone treatments (Charig et al., BMJ).\n\nTreatment A had the higher success rate for small stones (93% vs 87%) and for large stones (73% vs 69%). But overall, treatment B looked better: 83% vs 78%.\n\nThe reason: A was mostly used on large, harder stones and B on small, easier ones. Pool groups with different mixes and the overall comparison can reverse.\n\nThis is Simpson's paradox, and I see it in sales dashboards, pay gap figures and A/B tests whenever the segment mix differs. Always ask what an overall number is made of.\n\n#DataAnalytics #Statistics #BusinessIntelligence",
+   "first_comment": "If you suspect your dashboards are averaging over very different groups, this is the kind of check I do for clients: https://truthwithdata.com/services.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-02-08-liv-simpsons-paradox",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-02-08-fbr-simpsons-paradox",
+   "date": "2027-02-08",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-02-08/reel/simpsons-paradox-reel.mp4",
+   "is_aigc": false,
+   "text": "Treatment A beat treatment B for small kidney stones (93% vs 87%) and for large ones (73% vs 69%). Yet overall, B looked better: 83% vs 78%.\n\nWhy? A was mostly used on the harder, large stones. Combine very different groups and a trend can reverse. That's Simpson's paradox.\n\nFrom Charig et al., BMJ 1986. A historic study, not medical advice.\n\n#simpsonsparadox #statistics #datascience #maths #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-02-12-tt-mean-vs-median",
+   "date": "2027-02-12",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-02-08/reel/mean-vs-median-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Most UK households earn less than the 'average'. Median household disposable income: £39,200. Mean: about £45,600 (ONS, 2024/25). A few high earners pull the mean up. #ukmoney #statistics #salary #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-02-12-igr-mean-vs-median",
+   "date": "2027-02-12",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-02-08/reel/mean-vs-median-reel.mp4",
+   "cover": "img/2027-02-08/reel/mean-vs-median-reel-cover.jpg",
+   "text": "Most people in the UK live in households with less than the average income. How?\n\nThe ONS put median household disposable income at £39,200 in the year to March 2025. The mean was about £45,600, pulled up by a small number of very high incomes. When the mean is above the median, more than half sit below average.\n\n#income #ukmoney #statistics #averages #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-02-12-liv-mean-vs-median",
+   "date": "2027-02-12",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-02-08/reel/mean-vs-median-reel.mp4",
+   "text": "Most people in the UK live in households with less than the average income. Both statements can be true because there's more than one average.\n\nThe ONS put median household disposable income at £39,200 in the year to March 2025; the mean was about £45,600. A small number of very high incomes pull the mean up but barely move the median, so more than half of households sit below the mean.\n\nThe same applies to salaries, house prices, customer spend and deal sizes. When a report says \"average\", it's worth asking which one, and looking at the distribution.\n\n#DataLiteracy #Statistics #Economics",
+   "first_comment": "Choosing the right summary statistic is half of a good report. If you'd like a second pair of eyes on yours: https://truthwithdata.com/services.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-02-12-liv-mean-vs-median",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-02-12-fbr-mean-vs-median",
+   "date": "2027-02-12",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-02-08/reel/mean-vs-median-reel.mp4",
+   "is_aigc": false,
+   "text": "Most people in the UK live in households with less than the average income. How?\n\nThe ONS put median household disposable income at £39,200 in the year to March 2025. The mean was about £45,600, pulled up by a small number of very high incomes. When the mean is above the median, more than half sit below average.\n\n#income #ukmoney #statistics #averages #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-02-14-tt-regression-to-mean",
+   "date": "2027-02-14",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-02-08/reel/regression-to-mean-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Why great seasons are often followed by worse ones: regression to the mean. Top 10% on test 1 scored 126, then 113 on test 2 in our simulation. Luck evens out. #statistics #football #psychology #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-02-14-igr-regression-to-mean",
+   "date": "2027-02-14",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-02-08/reel/regression-to-mean-reel.mp4",
+   "cover": "img/2027-02-08/reel/regression-to-mean-reel-cover.jpg",
+   "text": "A record season, then a slump. Is there a curse?\n\nNo: results are part skill, part luck. In a simulation of 100,000 people taking two tests, the top 10% on the first averaged 126 and the same people averaged 113 on the second. The bottom 10% improved by about as much.\n\nThat's regression to the mean.\n\n#statistics #regressiontothemean #sport #psychology #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-02-14-liv-regression-to-mean",
+   "date": "2027-02-14",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-02-08/reel/regression-to-mean-reel.mp4",
+   "text": "Why do record seasons so often get followed by worse ones?\n\nRegression to the mean. Any result is part skill and part luck, and exceptional results usually need both. In a simulation where 100,000 people took two tests with scores half skill and half luck, the top 10% on the first test averaged 126 and the same people averaged 113 on the second. The bottom 10% rose by about as much.\n\nDaniel Kahneman popularised the management version: praise a great result and it often dips, criticise a poor one and it often improves, and people wrongly conclude that criticism works.\n\nBefore crediting an intervention, check whether the group was picked for being extreme.\n\n#Statistics #Management #DecisionMaking",
+   "first_comment": "Separating real effects from regression to the mean is a common part of the analysis I do for clients: https://truthwithdata.com/services.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-02-14-liv-regression-to-mean",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-02-14-fbr-regression-to-mean",
+   "date": "2027-02-14",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-02-08/reel/regression-to-mean-reel.mp4",
+   "is_aigc": false,
+   "text": "A record season, then a slump. Is there a curse?\n\nNo: results are part skill, part luck. In a simulation of 100,000 people taking two tests, the top 10% on the first averaged 126 and the same people averaged 113 on the second. The bottom 10% improved by about as much.\n\nThat's regression to the mean.\n\n#statistics #regressiontothemean #sport #psychology #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}
