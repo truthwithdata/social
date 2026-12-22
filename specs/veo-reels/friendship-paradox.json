@@ -1,0 +1,168 @@
+{
+ "out": "img/2027-02-01/reel/friendship-paradox-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/friends-1.mp4",
+   "start": 0,
+   "end": 10.24
+  },
+  {
+   "src": "/home/claude/stock4/v/friends-2.mp4",
+   "start": 0,
+   "end": 11.31
+  },
+  {
+   "src": "/home/claude/stock4/v/friends-3.mp4",
+   "start": 0,
+   "end": 10.58
+  },
+  {
+   "src": "/home/claude/stock4/v/friends-4.mp4",
+   "start": 0,
+   "end": 10.43
+  },
+  {
+   "src": "/home/claude/stock4/v/friends-5.mp4",
+   "start": 0,
+   "end": 9.48
+  },
+  {
+   "src": "/home/claude/stock4/v/friends-6.mp4",
+   "start": 0,
+   "end": 9.47
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-curious.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 9.94,
+   "lines": [
+    {
+     "text": "Your friends have"
+    },
+    {
+     "text": "more friends than you?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.04,
+   "t1": 20.95,
+   "lines": [
+    {
+     "text": "The friendship paradox"
+    },
+    {
+     "text": "Popular people count twice",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.05,
+   "t1": 31.23,
+   "lines": [
+    {
+     "text": "20,000-person network"
+    },
+    {
+     "text": "You: 6 · Friends: 20",
+     "style": "accent"
+    },
+    {
+     "text": "Simulated network",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 31.33,
+   "t1": 41.36,
+   "lines": [
+    {
+     "text": "Fewer friends than"
+    },
+    {
+     "text": "their friends: 90%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 41.46,
+   "t1": 50.54,
+   "lines": [
+    {
+     "text": "Same maths:"
+    },
+    {
+     "text": "crowded classes, busy gyms",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 50.64,
+   "t1": 59.91,
+   "lines": [
+    {
+     "text": "It's maths, not you"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_friends1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_friends2.wav",
+   "at": 10.14
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_friends3.wav",
+   "at": 21.15
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_friends4.wav",
+   "at": 31.43
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_friends5.wav",
+   "at": 41.56
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_friends6.wav",
+   "at": 50.74
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/friends-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Your friends have"
+   },
+   {
+    "text": "more friends than you",
+    "style": "accent"
+   }
+  ],
+  "sub": "And that's just maths"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

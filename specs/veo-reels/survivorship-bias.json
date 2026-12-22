@@ -1,0 +1,164 @@
+{
+ "out": "img/2027-01-25/reel/survivorship-bias-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/survivorship-1.mp4",
+   "start": 0,
+   "end": 10.82
+  },
+  {
+   "src": "/home/claude/stock4/v/survivorship-2.mp4",
+   "start": 0,
+   "end": 10.26
+  },
+  {
+   "src": "/home/claude/stock4/v/survivorship-3.mp4",
+   "start": 0,
+   "end": 10.28
+  },
+  {
+   "src": "/home/claude/stock4/v/survivorship-4.mp4",
+   "start": 0,
+   "end": 10.5
+  },
+  {
+   "src": "/home/claude/stock4/v/survivorship-5.mp4",
+   "start": 0,
+   "end": 11.53
+  },
+  {
+   "src": "/home/claude/stock4/v/survivorship-6.mp4",
+   "start": 0,
+   "end": 9.1
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-whiteboard.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 10.52,
+   "lines": [
+    {
+     "text": "WWII planes came back"
+    },
+    {
+     "text": "full of bullet holes",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.62,
+   "t1": 20.48,
+   "lines": [
+    {
+     "text": "Armour the holes?"
+    },
+    {
+     "text": "Abraham Wald said no",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.58,
+   "t1": 30.46,
+   "lines": [
+    {
+     "text": "Planes hit in the engine"
+    },
+    {
+     "text": "never came back",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 30.56,
+   "t1": 40.66,
+   "lines": [
+    {
+     "text": "The missing data"
+    },
+    {
+     "text": "Survivorship bias",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 40.76,
+   "t1": 51.89,
+   "lines": [
+    {
+     "text": "We only hear about"
+    },
+    {
+     "text": "the survivors",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 51.99,
+   "t1": 60.89,
+   "lines": [
+    {
+     "text": "Ask about the failures"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_survivorship1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_survivorship2.wav",
+   "at": 10.72
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_survivorship3.wav",
+   "at": 20.68
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_survivorship4.wav",
+   "at": 30.66
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_survivorship5.wav",
+   "at": 40.86
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_survivorship6.wav",
+   "at": 52.09
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/survivorship-1.mp4",
+  "t": 3,
+  "lines": [
+   {
+    "text": "Where would you"
+   },
+   {
+    "text": "add the armour?",
+    "style": "accent"
+   }
+  ],
+  "sub": "The story of survivorship bias"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

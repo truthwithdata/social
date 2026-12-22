@@ -11,6 +11,7 @@ SPEC.json:
   "outro": "img/brand/logo-outro-1080x1920.mp4",        # optional, crossfaded on at the end
   "delogo": [570, 1128, 60, 64],                       # optional x,y,w,h box (source pixels) to paint out the Gemini sparkle
   "ambient": 0.25,                                      # volume of the clips' own sound under the voice
+  "music": {"src": "music/bed.m4a", "volume": 0.12},     # optional looped music bed, ducked under the voice
   "cards": [{"t0": 0.5, "t1": 4.4, "lines": [{"text": "...", "style": "main|accent|small"}], "y": 150}],   # y: optional card top (px)
   "voice": [{"wav": "path.wav", "at": 0.5}],
   "cover": {"src": "clip.mp4", "t": 3.0,                # optional designed cover: background frame from a clip,
@@ -204,9 +205,23 @@ def main(spec_path):
         fa.append(f"[{m + j}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[vo{j}]")
         vlabels.append(f"[vo{j}]")
     fa.append(f"{la}volume={s.get('ambient', 0.25)}[amb]")
+    # optional music bed: {"src": file, "volume": 0.12}; looped, faded, and ducked under the voice
+    mu = s.get("music")
+    if mu:
+        inputs += ["-stream_loop", "-1", "-i", rel(mu["src"])]
+        mi = m + len(s.get("voice", []))
+        fa.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},asetpts=PTS-STARTPTS,"
+                  f"volume={mu.get('volume', 0.12)},afade=t=in:d=1,afade=t=out:st={max(0, total - 2.5):.3f}:d=2.5[mus]")
     if vlabels:
-        fa.append(f"{''.join(vlabels)}amix=inputs={len(vlabels)}:normalize=0[vo]")
-        fa.append("[amb][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
+        fa.append(f"{''.join(vlabels)}amix=inputs={len(vlabels)}:normalize=0,apad=whole_dur={total:.3f}[vo]")
+        if mu:
+            fa.append("[vo]asplit=2[vo1][vok]")
+            fa.append("[mus][vok]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=600[musd]")
+            fa.append("[amb][musd][vo1]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
+        else:
+            fa.append("[amb][vo]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
+    elif mu:
+        fa.append("[amb][mus]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
     else:
         fa.append("[amb]loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
     fv.append(f"{lv}format=yuv420p[vout]")

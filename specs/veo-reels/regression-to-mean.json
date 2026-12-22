@@ -1,0 +1,168 @@
+{
+ "out": "img/2027-02-08/reel/regression-to-mean-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/regression-1.mp4",
+   "start": 0,
+   "end": 10.58
+  },
+  {
+   "src": "/home/claude/stock4/v/regression-2.mp4",
+   "start": 0,
+   "end": 11.8
+  },
+  {
+   "src": "/home/claude/stock4/v/regression-3.mp4",
+   "start": 0,
+   "end": 10.92
+  },
+  {
+   "src": "/home/claude/stock4/v/regression-4.mp4",
+   "start": 0,
+   "end": 11.69
+  },
+  {
+   "src": "/home/claude/stock4/v/regression-5.mp4",
+   "start": 0,
+   "end": 11.41
+  },
+  {
+   "src": "/home/claude/stock4/v/regression-6.mp4",
+   "start": 0,
+   "end": 8.56
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-curious.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 10.28,
+   "lines": [
+    {
+     "text": "Great season,"
+    },
+    {
+     "text": "then a slump?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.38,
+   "t1": 21.78,
+   "lines": [
+    {
+     "text": "Results = skill + luck"
+    },
+    {
+     "text": "Luck doesn't repeat",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 21.88,
+   "t1": 32.4,
+   "lines": [
+    {
+     "text": "Top 10% on test 1"
+    },
+    {
+     "text": "Average 126",
+     "style": "accent"
+    },
+    {
+     "text": "100,000 simulated people",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 32.5,
+   "t1": 43.79,
+   "lines": [
+    {
+     "text": "Same people on test 2"
+    },
+    {
+     "text": "Average 113",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 43.89,
+   "t1": 54.9,
+   "lines": [
+    {
+     "text": "Praise, then a dip"
+    },
+    {
+     "text": "It's not the praise",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 55.0,
+   "t1": 63.36,
+   "lines": [
+    {
+     "text": "Regression to the mean"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_regression1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_regression2.wav",
+   "at": 10.48
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_regression3.wav",
+   "at": 21.98
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_regression4.wav",
+   "at": 32.6
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_regression5.wav",
+   "at": 43.99
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_regression6.wav",
+   "at": 55.1
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/regression-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "The curse of"
+   },
+   {
+    "text": "a great season",
+    "style": "accent"
+   }
+  ],
+  "sub": "Regression to the mean"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

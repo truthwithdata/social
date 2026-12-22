@@ -1,0 +1,168 @@
+{
+ "out": "img/2027-01-18/reel/sticker-album-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/stickers-1.mp4",
+   "start": 0,
+   "end": 9.91
+  },
+  {
+   "src": "/home/claude/stock4/v/stickers-2.mp4",
+   "start": 0,
+   "end": 10.98
+  },
+  {
+   "src": "/home/claude/stock4/v/stickers-3.mp4",
+   "start": 0,
+   "end": 10.5
+  },
+  {
+   "src": "/home/claude/stock4/v/stickers-4.mp4",
+   "start": 0,
+   "end": 11.17
+  },
+  {
+   "src": "/home/claude/stock4/v/stickers-5.mp4",
+   "start": 0,
+   "end": 10.96
+  },
+  {
+   "src": "/home/claude/stock4/v/stickers-6.mp4",
+   "start": 0,
+   "end": 8.75
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-curious.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 9.61,
+   "lines": [
+    {
+     "text": "How many stickers"
+    },
+    {
+     "text": "to finish the album?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 9.71,
+   "t1": 20.29,
+   "lines": [
+    {
+     "text": "600-sticker album"
+    },
+    {
+     "text": "Half done: ~415 stickers",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.39,
+   "t1": 30.49,
+   "lines": [
+    {
+     "text": "Then it slows down"
+    },
+    {
+     "text": "Swaps, swaps, swaps",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 30.59,
+   "t1": 41.36,
+   "lines": [
+    {
+     "text": "To finish alone"
+    },
+    {
+     "text": "~4,200 stickers",
+     "style": "accent"
+    },
+    {
+     "text": "About 830 packets. 2,000 simulated albums",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 41.46,
+   "t1": 52.02,
+   "lines": [
+    {
+     "text": "Second half costs"
+    },
+    {
+     "text": "~9x the first half",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 52.12,
+   "t1": 60.67,
+   "lines": [
+    {
+     "text": "Swap with friends"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_stickers1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_stickers2.wav",
+   "at": 9.81
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_stickers3.wav",
+   "at": 20.49
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_stickers4.wav",
+   "at": 30.69
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_stickers5.wav",
+   "at": 41.56
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_stickers6.wav",
+   "at": 52.22
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/stickers-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Finishing a sticker album"
+   },
+   {
+    "text": "takes ~4,200 stickers",
+    "style": "accent"
+   }
+  ],
+  "sub": "Why the last ones cost the most"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

@@ -86,6 +86,49 @@
    "is_aigc": false,
    "text": "Why does the other queue always seem to move faster?\n\nWith three equally fast tills, your queue has to beat both others to be quickest. That happens 1 time in 3. So 2 times out of 3, another queue really does finish first: 67% in 100,000 simulated trips. With four queues it's 75%.\n\nAdd the fact that we remember losing more than winning, and it feels like a curse. It's just the odds.\n\n#probability #maths #everydaymaths #funfacts #truthwithdata",
    "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-24-tt-sticker-album",
+   "date": "2027-01-24",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-18/reel/sticker-album-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Finishing a 600-sticker album alone takes about 4,200 random stickers (830 packets) on average. The first half takes ~415. The last few cost the most. Swap with friends! #stickers #football #maths #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-24-igr-sticker-album",
+   "date": "2027-01-24",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-18/reel/sticker-album-reel.mp4",
+   "cover": "img/2027-01-18/reel/sticker-album-reel-cover.jpg",
+   "text": "How many stickers does it take to finish a sticker album on your own?\n\nWith 600 stickers and random packets, the first half takes about 415 stickers. Finishing the lot took about 4,200 on average in 2,000 simulated albums, around 830 packets. The second half costs roughly nine times the first.\n\nSwap your duplicates.\n\n#stickeralbum #maths #probability #football #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-01-24-liv-sticker-album",
+   "date": "2027-01-24",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-18/reel/sticker-album-reel.mp4",
+   "text": "How many stickers does it take to fill a 600-sticker album on your own?\n\nThis is the coupon collector's problem. The first half of the album takes about 415 random stickers. The whole album takes about 4,200 on average (I simulated 2,000 albums), so the second half costs roughly nine times as much as the first.\n\nThe same maths shows up at work: the last 10% of data cleaning, test coverage or customer coverage costs far more than the first 90%. Plan for it.\n\nWhere have you seen the \"last few\" cost the most?\n\n#Probability #DataScience #ProjectManagement",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-24-liv-sticker-album",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-24-fbr-sticker-album",
+   "date": "2027-01-24",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-18/reel/sticker-album-reel.mp4",
+   "is_aigc": false,
+   "text": "How many stickers does it take to finish a sticker album on your own?\n\nWith 600 stickers and random packets, the first half takes about 415 stickers. Finishing the lot took about 4,200 on average in 2,000 simulated albums, around 830 packets. The second half costs roughly nine times the first.\n\nSwap your duplicates.\n\n#stickeralbum #maths #probability #football #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
   }
  ]
 }

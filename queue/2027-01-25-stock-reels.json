@@ -1,0 +1,134 @@
+{
+ "week": "2027-01-25",
+ "posts": [
+  {
+   "id": "2027-01-25-tt-rule-of-72",
+   "date": "2027-01-25",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-25/reel/rule-of-72-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "The rule of 72: divide 72 by your interest rate to see how many years it takes to double. 4% = 18 years, 7% = 10, 10% = 7. A 24% credit card doubles debt in ~3 years. Not financial advice. #moneytok #ruleof72 #ukmoney #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-25-igr-rule-of-72",
+   "date": "2027-01-25",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-25/reel/rule-of-72-reel.mp4",
+   "cover": "img/2027-01-25/reel/rule-of-72-reel-cover.jpg",
+   "text": "How long does it take to double your money? Divide 72 by the yearly rate.\n\n4% a year: about 18 years. 7%: about 10. 10%: about 7.\n\nIt works in reverse too: 3% inflation doubles prices in about 24 years, and a card charging 24% doubles unpaid debt in about 3.\n\nMaths, not financial advice.\n\n#ruleof72 #compoundinterest #personalfinance #ukmoney #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-01-25-liv-rule-of-72",
+   "date": "2027-01-25",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-25/reel/rule-of-72-reel.mp4",
+   "text": "The fastest piece of money maths I know: divide 72 by a yearly rate and you get roughly how many years it takes to double.\n\nAt 4% a year, about 18 years (exactly 17.7). At 7%, about 10. At 10%, about 7.\n\nIt cuts both ways. 3% inflation doubles prices in about 24 years. A 24% credit card doubles an unpaid balance in about 3.\n\nIt's an approximation that works best between roughly 2% and 15%, and it's maths rather than financial advice, but it makes any rate you see instantly comparable.\n\n#PersonalFinance #CompoundInterest #FinancialLiteracy",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-25-liv-rule-of-72",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-25-fbr-rule-of-72",
+   "date": "2027-01-25",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-25/reel/rule-of-72-reel.mp4",
+   "is_aigc": false,
+   "text": "How long does it take to double your money? Divide 72 by the yearly rate.\n\n4% a year: about 18 years. 7%: about 10. 10%: about 7.\n\nIt works in reverse too: 3% inflation doubles prices in about 24 years, and a card charging 24% doubles unpaid debt in about 3.\n\nMaths, not financial advice.\n\n#ruleof72 #compoundinterest #personalfinance #ukmoney #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-29-tt-survivorship-bias",
+   "date": "2027-01-29",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-25/reel/survivorship-bias-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "WWII planes came back full of bullet holes. Abraham Wald said armour the places with NO holes, because planes hit there never came back. That's survivorship bias. #history #statistics #survivorshipbias #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-29-igr-survivorship-bias",
+   "date": "2027-01-29",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-25/reel/survivorship-bias-reel.mp4",
+   "cover": "img/2027-01-25/reel/survivorship-bias-reel-cover.jpg",
+   "text": "In WWII, planes came back covered in bullet holes. Where should the armour go?\n\nStatistician Abraham Wald's answer: where the holes weren't. Planes hit in the engines never made it home, so they never got counted.\n\nThat's survivorship bias. Billionaire dropouts, old buildings that seem better built, funds that beat the market: we mostly hear from the survivors.\n\n#survivorshipbias #statistics #history #datascience #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-01-29-liv-survivorship-bias",
+   "date": "2027-01-29",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-25/reel/survivorship-bias-reel.mp4",
+   "text": "The best-known story in statistics is about missing data.\n\nIn the Second World War, bombers came back with bullet holes in the wings and fuselage. The instinct was to armour those areas. Abraham Wald, at Columbia's Statistical Research Group, pointed out that the planes hit in the engines weren't in the sample at all, because they never came back.\n\nI see the same bias in business data all the time: churn analysis built only on current customers, \"best practice\" drawn from the companies that survived, A/B tests that drop users who left early.\n\nThe question to ask of any dataset: who isn't in here, and why?\n\n#DataAnalytics #Statistics #DecisionMaking",
+   "first_comment": "Survivorship bias is one of the first things I check when I review a company's dashboards and analysis. More here: https://truthwithdata.com/services.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-29-liv-survivorship-bias",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-29-fbr-survivorship-bias",
+   "date": "2027-01-29",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-25/reel/survivorship-bias-reel.mp4",
+   "is_aigc": false,
+   "text": "In WWII, planes came back covered in bullet holes. Where should the armour go?\n\nStatistician Abraham Wald's answer: where the holes weren't. Planes hit in the engines never made it home, so they never got counted.\n\nThat's survivorship bias. Billionaire dropouts, old buildings that seem better built, funds that beat the market: we mostly hear from the survivors.\n\n#survivorshipbias #statistics #history #datascience #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-31-tt-speeding-time",
+   "date": "2027-01-31",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-25/reel/speeding-time-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Speeding saves less time than you think. 10 miles at 70 vs 60 mph saves 1.4 minutes. But stopping distance at 70 is 96 metres (Highway Code). #driving #roadsafety #maths #learnontiktok #truthwithdata",
+   "note": "TikTok inbox draft (cover-first -tiktok.mp4). The reel already has a music bed, so no extra sound is needed. Post it yourself at about 14:00, when it goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-31-igr-speeding-time",
+   "date": "2027-01-31",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-25/reel/speeding-time-reel.mp4",
+   "cover": "img/2027-01-25/reel/speeding-time-reel-cover.jpg",
+   "text": "Does speeding save much time?\n\nOver 10 miles, going 30 instead of 20 mph saves 10 minutes. Going 70 instead of 60 saves about 1.4 minutes, with no traffic at all.\n\nMeanwhile the Highway Code's typical stopping distance grows from 23 m at 30 mph to 36 m at 40 mph, and 96 m at 70 mph.\n\n#speeding #driving #roadsafety #ukroads #truthwithdata",
+   "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma, speed 1.12, pauses tightened), continuous narration, Orshot library music bed ducked under the voice, logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2027_01.py."
+  },
+  {
+   "id": "2027-01-31-liv-speeding-time",
+   "date": "2027-01-31",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-25/reel/speeding-time-reel.mp4",
+   "text": "A small piece of maths worth knowing before you put your foot down.\n\nThe time to cover a mile is 60 divided by your speed, in minutes. So over 10 miles, going 30 instead of 20 mph saves 10 minutes, but going 70 instead of 60 saves about 1.4 minutes, and that's with empty roads.\n\nThe cost runs the other way. The Highway Code's typical stopping distance is 23 metres at 30 mph, 36 at 40 and 96 at 70.\n\nDiminishing returns on one side, rising risk on the other. A lot of business decisions look like this too.\n\n#DataLiteracy #RoadSafety #Statistics",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-31-liv-speeding-time",
+   "note": "LinkedIn native video post of the same reel."
+  },
+  {
+   "id": "2027-01-31-fbr-speeding-time",
+   "date": "2027-01-31",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-25/reel/speeding-time-reel.mp4",
+   "is_aigc": false,
+   "text": "Does speeding save much time?\n\nOver 10 miles, going 30 instead of 20 mph saves 10 minutes. Going 70 instead of 60 saves about 1.4 minutes, with no traffic at all.\n\nMeanwhile the Highway Code's typical stopping distance grows from 23 m at 30 mph to 36 m at 40 mph, and 96 m at 70 mph.\n\n#speeding #driving #roadsafety #ukroads #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  }
+ ]
+}

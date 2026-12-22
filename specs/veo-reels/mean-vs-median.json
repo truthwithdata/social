@@ -1,0 +1,168 @@
+{
+ "out": "img/2027-02-08/reel/mean-vs-median-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/income-1.mp4",
+   "start": 0,
+   "end": 9.37
+  },
+  {
+   "src": "/home/claude/stock4/v/income-2.mp4",
+   "start": 0,
+   "end": 11.65
+  },
+  {
+   "src": "/home/claude/stock4/v/income-3.mp4",
+   "start": 0,
+   "end": 10.71
+  },
+  {
+   "src": "/home/claude/stock4/v/income-4.mp4",
+   "start": 0,
+   "end": 11.78
+  },
+  {
+   "src": "/home/claude/stock4/v/income-5.mp4",
+   "start": 0,
+   "end": 9.62
+  },
+  {
+   "src": "/home/claude/stock4/v/income-6.mp4",
+   "start": 0,
+   "end": 7.61
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-finance.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 9.07,
+   "lines": [
+    {
+     "text": "Most people earn"
+    },
+    {
+     "text": "less than average?",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 9.17,
+   "t1": 20.42,
+   "lines": [
+    {
+     "text": "Median household income"
+    },
+    {
+     "text": "£39,200",
+     "style": "accent"
+    },
+    {
+     "text": "ONS, year to March 2025",
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "t0": 20.52,
+   "t1": 30.83,
+   "lines": [
+    {
+     "text": "Mean income"
+    },
+    {
+     "text": "about £45,600",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 30.93,
+   "t1": 42.31,
+   "lines": [
+    {
+     "text": "A few big earners"
+    },
+    {
+     "text": "pull the mean up",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 42.41,
+   "t1": 51.63,
+   "lines": [
+    {
+     "text": "Mean above median"
+    },
+    {
+     "text": "Most are below average",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 51.73,
+   "t1": 59.14,
+   "lines": [
+    {
+     "text": "Mean or median?"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_income1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_income2.wav",
+   "at": 9.27
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_income3.wav",
+   "at": 20.62
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_income4.wav",
+   "at": 31.03
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_income5.wav",
+   "at": 42.51
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_income6.wav",
+   "at": 51.83
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/income-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Why most people"
+   },
+   {
+    "text": "earn less than average",
+    "style": "accent"
+   }
+  ],
+  "sub": "UK household income, explained"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}

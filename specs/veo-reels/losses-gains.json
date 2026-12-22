@@ -1,0 +1,164 @@
+{
+ "out": "img/2027-02-01/reel/losses-gains-reel.mp4",
+ "clips": [
+  {
+   "src": "/home/claude/stock4/v/losses-1.mp4",
+   "start": 0,
+   "end": 11.06
+  },
+  {
+   "src": "/home/claude/stock4/v/losses-2.mp4",
+   "start": 0,
+   "end": 10.33
+  },
+  {
+   "src": "/home/claude/stock4/v/losses-3.mp4",
+   "start": 0,
+   "end": 11.61
+  },
+  {
+   "src": "/home/claude/stock4/v/losses-4.mp4",
+   "start": 0,
+   "end": 11.04
+  },
+  {
+   "src": "/home/claude/stock4/v/losses-5.mp4",
+   "start": 0,
+   "end": 10.56
+  },
+  {
+   "src": "/home/claude/stock4/v/losses-6.mp4",
+   "start": 0,
+   "end": 7.54
+  }
+ ],
+ "xfade": 0.3,
+ "outro": "img/brand/logo-outro-1080x1920.mp4",
+ "ambient": 0.25,
+ "music": {
+  "src": "/home/claude/stock4/music/music-finance.m4a",
+  "volume": 0.16
+ },
+ "cards": [
+  {
+   "t0": 0.35,
+   "t1": 10.76,
+   "lines": [
+    {
+     "text": "Lose 50%"
+    },
+    {
+     "text": "Need +100% to recover",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.86,
+   "t1": 20.79,
+   "lines": [
+    {
+     "text": "£1,000 → £500"
+    },
+    {
+     "text": "must double back",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 20.89,
+   "t1": 32.1,
+   "lines": [
+    {
+     "text": "Lose 20% → need +25%"
+    },
+    {
+     "text": "Lose 75% → need +300%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 32.2,
+   "t1": 42.84,
+   "lines": [
+    {
+     "text": "+50% then −50%"
+    },
+    {
+     "text": "You're down 25%",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 42.94,
+   "t1": 53.1,
+   "lines": [
+    {
+     "text": "Avoid big losses"
+    },
+    {
+     "text": "Climbing out is slow",
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 53.2,
+   "t1": 60.54,
+   "lines": [
+    {
+     "text": "Maths, not advice"
+    },
+    {
+     "text": "Follow for more",
+     "style": "accent"
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "wav": "/home/claude/stock4/vo2/t_losses1.wav",
+   "at": 0.45
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_losses2.wav",
+   "at": 10.96
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_losses3.wav",
+   "at": 20.99
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_losses4.wav",
+   "at": 32.3
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_losses5.wav",
+   "at": 43.04
+  },
+  {
+   "wav": "/home/claude/stock4/vo2/t_losses6.wav",
+   "at": 53.3
+  }
+ ],
+ "cover": {
+  "src": "/home/claude/stock4/v/losses-1.mp4",
+  "t": 4,
+  "lines": [
+   {
+    "text": "Lose 50%?"
+   },
+   {
+    "text": "You need +100% back",
+    "style": "accent"
+   }
+  ],
+  "sub": "The maths investors forget"
+ },
+ "crf": 24,
+ "maxrate": "3M"
+}
