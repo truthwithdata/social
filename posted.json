@@ -758,6 +758,12 @@
       "platform": "linkedin",
       "at": "2026-12-23T14:01:30Z",
       "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541502323336859648/"
+    },
+    {
+      "id": "2026-12-23-fbr-fertility",
+      "platform": "facebook",
+      "at": "2026-12-23T14:02:00Z",
+      "ref": "https://www.facebook.com/reel/2409368989885006"
     }
   ]
 }
