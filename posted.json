@@ -733,6 +733,19 @@
       "platform": "linkedin",
       "at": "2026-12-23T07:58:00Z",
       "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541411713699471360/"
+    },
+    {
+      "id": "2026-12-23-tt-fertility",
+      "platform": "tiktok",
+      "at": "2026-12-23T07:58:30Z",
+      "ref": "v_inbox_file~v2.7722405212614543382"
+    },
+    {
+      "id": "2026-12-23-x-fertility",
+      "platform": "x",
+      "at": "2026-12-23T07:59:00Z",
+      "ref": "",
+      "skipped": "X not connected"
     }
   ]
 }
