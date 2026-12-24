@@ -770,6 +770,12 @@
       "platform": "tiktok",
       "at": "2026-12-24T07:57:30Z",
       "ref": "v_inbox_file~v2.7722776057484675094"
+    },
+    {
+      "id": "2026-12-24-li-alpha",
+      "platform": "linkedin",
+      "at": "2026-12-24T07:57:45Z",
+      "ref": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541773878071582721/"
     }
   ]
 }
