@@ -1,0 +1,17 @@
+{
+ "out_dir": "img/2026-12-28/foodprices",
+ "prefix": "foodprices",
+ "source": "Source: ONS CPI and average weekly earnings",
+ "slides": [
+  {"type": "title", "h1": "Inflation fell. Why didn&rsquo;t food prices?", "p": "UK food inflation went from 19.1% to 1.5%. I checked the prices themselves.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "The inflation rate", "big": "19.1% &rarr; 1.5%", "p": "UK food inflation, March 2023 and November 2026.", "small": "A low rate means prices rise slowly. It does not mean they fall."},
+  {"type": "stat", "h2": "The price level", "big": "+40.3%", "tone": "amber", "p": "food and soft drinks since January 2021. The index hit a record <b>145.1</b> in November 2026.", "small": "ONS consumer price index, D7BU."},
+  {"type": "bars", "h2": "Since January 2021", "bars": [
+    {"label": "All consumer prices", "value": 32.6, "text": "+32.6%"},
+    {"label": "Average weekly pay", "value": 33.7, "text": "+33.7%"},
+    {"label": "Food and soft drinks", "value": 40.3, "text": "+40.3%"}], "highlight": 2, "p": "Pay has caught up with prices in general, not with food. Pay is to October 2026."},
+  {"type": "stat", "h2": "A shop that cost &pound;100", "big": "&pound;140.33", "p": "in January 2021 costs this now. At &pound;100 a week that is about <b>&pound;2,100</b> more a year.", "small": "Averages hide a lot: lower-income households spend more of their budget on food."},
+  {"type": "stat", "h2": "Anything cheaper than 2021?", "big": "0 of 49", "tone": "amber", "p": "foods and drinks ONS tracks are cheaper than in January 2021.", "small": "Ten are at least 5% below their peak, and 15 are cheaper than a year ago."},
+  {"type": "cta", "h2": "What does your basket cost now?", "p": "Pick the foods you buy and compare with any January since 2019.", "cta": "Free basket calculator: link in bio", "small": "Price indices are averages, not one pack in one shop."}
+ ]
+}
