@@ -1,0 +1,20 @@
+{
+ "out_dir": "img/2026-12-28/foodwhy",
+ "prefix": "foodwhy",
+ "source": "Source: ONS CPI and PPI; CMA; Eurostat; US BLS",
+ "slides": [
+  {"type": "title", "h1": "Is it the supermarkets? Is it just Britain?", "p": "What the official data says about why food costs more.", "kicker": "Swipe &rarr;"},
+  {"type": "bars", "h2": "Costs moved first", "bars": [
+    {"label": "Manufacturers&rsquo; input costs", "value": 38.3, "text": "+38.3%"},
+    {"label": "Factory-gate prices", "value": 32.5, "text": "+32.5%"},
+    {"label": "Shop food prices", "value": 40.3, "text": "+40.3%"}], "highlight": 2, "p": "January 2021 to November 2026. A gap between indices is not a profit margin."},
+  {"type": "stat", "h2": "What the competition regulator found", "big": "3.2% &rarr; 1.8%", "p": "the 11 largest grocers&rsquo; margin on sales, 2022/23. Operating profits fell <b>41.5%</b>.", "small": "Competition and Markets Authority, July 2023."},
+  {"type": "list", "h2": "A year later", "items": ["Margins had <b>risen only slightly</b>", "Still &ldquo;broadly at or below&rdquo; earlier levels", "No evidence of weak competition driving inflation"], "p": "CMA follow-up, July 2024. It then ended its monitoring."},
+  {"type": "bars", "h2": "Is it just Britain?", "bars": [
+    {"label": "United States (food at home)", "value": 28.3, "text": "+28.3%"},
+    {"label": "EU27", "value": 37.0, "text": "+37.0%"},
+    {"label": "United Kingdom", "value": 40.3, "text": "+40.3%"}], "highlight": 2, "p": "Food prices since January 2021. Same shape everywhere, Britain at the high end."},
+  {"type": "stat", "h2": "What this data can&rsquo;t say", "big": "Since 2024?", "tone": "amber", "p": "Whether margins have widened since the CMA stopped monitoring is not something price indices can answer.", "small": "The industry&rsquo;s own estimate (IGD) comes from an industry-funded body."},
+  {"type": "cta", "h2": "The full analysis", "p": "Charts, data and Python and R code for every figure.", "cta": "Link in bio", "small": "Price indices cannot measure profit."}
+ ]
+}
