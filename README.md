@@ -248,7 +248,7 @@ anything that reads like promotion, and a new account is filtered harder. So:
      is_aigc, and post around 19:00. Caption: <text>",
      due: today 19:00 UK time, kind: "TikTok", link: "https://www.tiktok.com/@truth.with.data",
      link_label: "Open TikTok", status: "open", source: "Post due social posts", created_at}.
-   - **Facebook** (Page Reels; added 14 Dec 2026): Composio account `facebook_mapau-doris`, Page "Truth with Data"
+   - **Facebook** (Page Reels; added 14 Dec 2026): Composio account `facebook_posted-ductor`, Page "Truth with Data"
      (page_id `1529306370274892`); never the other Page the account manages. `FACEBOOK_PUBLISH_PAGE_REEL` with
      page_id, `file_url` = `video_url` (if Facebook can't fetch it, download the MP4 in the workbench,
      `upload_local_file` and pass it as `video`), `description` = text, `video_state` PUBLISHED and
