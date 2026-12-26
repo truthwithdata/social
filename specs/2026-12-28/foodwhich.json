@@ -1,0 +1,26 @@
+{
+ "out_dir": "img/2026-12-28/foodwhich",
+ "prefix": "foodwhich",
+ "source": "Source: ONS CPI by item, Jan 2021 to Nov 2026",
+ "slides": [
+  {"type": "title", "h1": "Which foods have gone up the most?", "p": "49 foods and drinks, January 2021 to November 2026.", "kicker": "Swipe &rarr;"},
+  {"type": "bars", "h2": "The biggest rises", "bars": [
+    {"label": "Olive oil", "value": 125.2, "text": "+125%"},
+    {"label": "Bottled water", "value": 71.8, "text": "+72%"},
+    {"label": "Sugar", "value": 67.1, "text": "+67%"},
+    {"label": "Eggs", "value": 63.7, "text": "+64%"},
+    {"label": "Beef and veal", "value": 63.4, "text": "+63%"},
+    {"label": "Whole milk", "value": 55.4, "text": "+55%"}], "highlight": 0, "p": "Olive oil followed poor harvests in Spain."},
+  {"type": "list", "h2": "The famous ones", "items": ["<b>Coffee</b> +43%", "<b>Chocolate</b> +42%", "<b>Cheese</b> +40%", "<b>Butter</b> +39%", "<b>Bread</b> +32%"], "p": "Average pay rose 34% over the same years."},
+  {"type": "bars", "h2": "The smallest rises", "bars": [
+    {"label": "Pizza and quiche", "value": 11.5, "text": "+12%"},
+    {"label": "Chips and potato products", "value": 12.8, "text": "+13%"},
+    {"label": "Frozen seafood", "value": 15.7, "text": "+16%"},
+    {"label": "Rice", "value": 16.4, "text": "+16%"},
+    {"label": "Bacon and ham", "value": 18.2, "text": "+18%"},
+    {"label": "Flour", "value": 19.8, "text": "+20%"}], "highlight": 0, "p": "Even these rose. Nothing is cheaper than in 2021."},
+  {"type": "stat", "h2": "Faster than pay", "big": "39 of 49", "tone": "amber", "p": "items rose faster than average weekly pay (+33.7%). <b>28</b> rose faster than the food average of 40.3%.", "small": "Pay is a mean before tax, to October 2026."},
+  {"type": "stat", "h2": "Some have fallen back", "big": "&minus;12.8%", "tone": "blue", "p": "olive oil is this far below its November 2024 high, and still <b>+125%</b> on January 2021.", "small": "Butter is 6.8% cheaper than a year ago, and still +39% on 2021."},
+  {"type": "cta", "h2": "Check the foods you buy", "p": "Tick your foods and compare their cost now with any January since 2019.", "cta": "Free basket calculator: link in bio", "small": "Item indices average many products and shops."}
+ ]
+}

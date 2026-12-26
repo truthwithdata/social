@@ -1,0 +1,232 @@
+{
+ "week": "2026-12-28",
+ "posts": [
+  {
+   "id": "2026-12-28-rd-ukfrugal-food-items",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "UKFrugal",
+   "kind": "self",
+   "title": "UK food prices by item since January 2021 (ONS): olive oil +125%, rice +16%, and none of 49 foods is cheaper than it was",
+   "text": "UK food inflation has fallen from 19.1% (March 2023) to 1.5% (November 2026), but that only means prices are rising slowly. I went through the ONS price indices for 49 foods and drinks to see what has actually happened to the things we buy, measured from January 2021 to November 2026.\n\n**Overall:** food and soft drinks are up 40.3%, against 33.7% for average weekly pay (to October). None of the 49 items is cheaper than in January 2021, and 39 of them rose faster than pay.\n\n**Biggest rises:** olive oil +125%, bottled water +72%, sugar +67%, eggs +64%, beef +63%, whole milk +55%.\n\n**Smallest rises:** pizza and quiche +12%, chips and potato products +13%, frozen seafood +16%, rice +16%, bacon and ham +18%, flour +20%. The famous ones sit in the middle: coffee +43%, chocolate +42%, cheese +40%, butter +39%, bread +32%.\n\n**Coming back down, a bit:** 15 items are cheaper than a year ago, including butter (-6.8%), margarine (-5.9%) and chocolate (-5.1%). Olive oil is 12.8% below its November 2024 peak, though still more than double its January 2021 price.\n\nFor anyone budgeting, the spread between items matters more than the headline: swapping between foods, ranges and shops can move a bill more than inflation does.\n\n**Limits.** These are ONS indices, averages across many products and shops, not the price of your brand in your shop, and switching to a cheaper range counts as a change in what is bought, not as a price fall.\n\nData and code are in the write-up: https://truthwithdata.com/blog/why-is-food-still-so-expensive.html\n\nWhich foods have you stopped buying or switched since 2021, and did the swap actually save you much?",
+   "note": "r/UKFrugal (rules and post requirements checked 24 Dec): no coupons or referral codes, not a general consumer advice forum, no political rants; no flair required, no link restrictions. Written as a practical data summary with one link at the end, no utm. Posted by hand."
+  },
+  {
+   "id": "2026-12-29-li-food-inflation-prices",
+   "date": "2026-12-29",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "UK food inflation has fallen from 19.1% to 1.5%. So why hasn't the weekly shop got cheaper? Because inflation and prices are two different numbers.\n\n1. The inflation rate is how fast prices are rising. It peaked at 19.1% in March 2023 and was 1.5% in November 2026.\n2. The price level is how high they are. UK food and soft drinks cost 40.3% more than in January 2021, and the price index reached a record 145.1 in November 2026.\n3. Pay has caught up with prices in general (average weekly pay +33.7%, all consumer prices +32.6%) but not with food. Measured against food, pay is 4.4% behind.\n4. Of the 49 foods the ONS tracks, none is cheaper than in January 2021.\n\nFor food prices to actually fall, inflation would have to go below zero, as it last did in summer 2021.\n\nThe limits: these are price indices, averages across many products and shops, and average pay is a mean before tax. Your own basket and your own pay will differ, and lower-income households spend a bigger share on food.\n\nIf you are planning a budget for 2027, which of these numbers do you plan around?\n\n#UKEconomy #DataAnalysis #CostOfLiving",
+   "first_comment": "The analysis, with the data and Python and R code: https://truthwithdata.com/blog/why-is-food-still-so-expensive.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-29-li-food-inflation-prices",
+   "images": [
+    "img/2026-12-28/li/food-prices-inflation-rate-vs-price-level.png",
+    "img/2026-12-28/li/food-prices-vs-pay-2019-2026.png"
+   ],
+   "note": "Images: Figures 2 and 3 of the new food prices article (rendered from its SVGs)."
+  },
+  {
+   "id": "2026-12-29-ig-foodprices",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Inflation fell. Why didn't food prices? UK food inflation went from 19.1% to 1.5%, but food and soft drinks still cost 40.3% more than in January 2021. Average pay is up 33.7%.\n\nA shop that cost £100 then costs £140.33 now, and none of the 49 foods ONS tracks is cheaper. Low inflation means prices rise slowly, not that they fall.\n\nCheck your own basket in the free calculator: link in bio.\n\n#foodprices #costofliving #inflation #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-28/foodprices/foodprices-1.png",
+    "img/2026-12-28/foodprices/foodprices-2.png",
+    "img/2026-12-28/foodprices/foodprices-3.png",
+    "img/2026-12-28/foodprices/foodprices-4.png",
+    "img/2026-12-28/foodprices/foodprices-5.png",
+    "img/2026-12-28/foodprices/foodprices-6.png",
+    "img/2026-12-28/foodprices/foodprices-7.png"
+   ],
+   "note": "Lead carousel for the new article (published 22 Dec)."
+  },
+  {
+   "id": "2026-12-29-igs-foodprices",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-28/story/foodprices-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker by hand if you like."
+  },
+  {
+   "id": "2026-12-30-li-food-margins",
+   "date": "2026-12-30",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "Are supermarkets behind food prices? The official evidence is more mixed than the headlines, and it has gaps.\n\nWhat the price data shows, January 2021 to November 2026:\n- Costs moved first. Manufacturers' input costs are up 38.3%, a record.\n- Factory-gate prices rose less, 32.5%.\n- Shop prices rose most, 40.3%.\n\nThat last gap is what \"greedflation\" arguments lean on, but a gap between two price indices is not a margin. The shop index covers fresh produce and imports that never pass through a UK food factory, and retailers have their own costs, including pay, which is up 34%.\n\nThe bodies that can see company accounts have looked. The Competition and Markets Authority found the 11 largest grocers' operating profits fell 41.5% in 2022/23 and their margin fell from 3.2% to 1.8% of sales. Its July 2024 follow-up found margins had risen only slightly and were broadly at or below earlier levels.\n\nThe limits: the CMA ended its monitoring in 2024, the industry estimate I cite comes from an industry-funded body, and price indices cannot measure profit. Whether margins have widened since 2024 is not something this data can answer.\n\nWhat evidence would change your mind either way?\n\n#FoodPrices #DataAnalysis #UKEconomy",
+   "first_comment": "Chart, sources and code: https://truthwithdata.com/blog/why-is-food-still-so-expensive.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-30-li-food-margins",
+   "images": [
+    "img/2026-12-28/li/food-prices-supply-chain-2019-2026.png"
+   ],
+   "note": "Image: Figure 5 of the article (supply chain)."
+  },
+  {
+   "id": "2026-12-30-x-food",
+   "date": "2026-12-30",
+   "time": "08:00",
+   "platform": "x",
+   "thread": [
+    "UK food inflation fell from 19.1% to 1.5%. So why hasn't the shop got cheaper? I went through the ONS price records for 49 foods. Thread.",
+    "Inflation is the speed prices rise. The price level is how high they are. Food and soft drinks cost 40.3% more than in January 2021, and the index hit a record in November 2026.",
+    "Average weekly pay is up 33.7%. Against all consumer prices (+32.6%) pay has caught up. Against food it is 4.4% behind.",
+    "Of 49 foods tracked, none is cheaper than in January 2021. Olive oil +125%, sugar +67%, eggs +64%. The smallest: rice +16%, pizza +12%.",
+    "Supermarkets? Manufacturers' costs rose 38.3%, shop prices 40.3%. The CMA found the largest grocers' margin fell from 3.2% to 1.8% in 2022/23. It stopped monitoring in 2024, so the data can't speak for since.",
+    "These are price indices, averages across many products, not your basket. Data, code and a basket calculator: https://truthwithdata.com/blog/why-is-food-still-so-expensive.html?utm_source=x&utm_medium=social&utm_campaign=2026-12-30-x-food"
+   ],
+   "images": [
+    "img/2026-12-28/li/food-prices-vs-pay-2019-2026.png"
+   ],
+   "note": "Skipped automatically until X is connected."
+  },
+  {
+   "id": "2026-12-30-tt-food-prices",
+   "date": "2026-12-30",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2026-12-28/reel/foodprices-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "Inflation fell from 19.1% to 1.5%, so why is food still so expensive? Because low inflation means prices rise slowly, not that they fall. Food costs 40.3% more than in January 2021 and none of 49 foods is cheaper. Basket calculator: link in bio. #foodprices #costofliving #inflation #datajournalism #truthwithdata",
+   "note": "TikTok inbox draft of Wednesday's reel (carousel slides, not AI footage). Add a sound and post it yourself at about 14:00, when the reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2026-12-30-igr-food-prices",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2026-12-28/reel/foodprices-reel.mp4",
+   "cover": "img/2026-12-28/reel/foodprices-reel-cover.jpg",
+   "text": "Inflation fell from 19.1% to 1.5%, so why is food still so expensive?\n\nBecause low inflation means prices rise slowly, not that they fall. UK food and soft drinks cost 40.3% more than in January 2021 and average pay is up 33.7%. A shop that cost £100 then costs £140.33 now, and none of the 49 foods ONS tracks is cheaper.\n\nCheck your own basket in the free calculator: link in bio.\n\n#foodprices #costofliving #inflation #datavisualization #truthwithdata",
+   "note": "22 s: the seven food prices slides plus the logo outro. Silent via the API."
+  },
+  {
+   "id": "2026-12-30-liv-food-prices",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2026-12-28/reel/foodprices-reel.mp4",
+   "text": "Why is food still so expensive when inflation has fallen? The short version, in 22 seconds.\n\nUK food inflation went from 19.1% in March 2023 to 1.5% in November 2026, but prices are still 40.3% higher than in January 2021. Average pay is up 33.7%. None of the 49 foods the ONS tracks is cheaper than it was.\n\nThese are price indices, averages across many products and shops, not the price of any one basket.\n\n#CostOfLiving #FoodPrices #DataVisualization",
+   "first_comment": "Free basket calculator and the full analysis: https://truthwithdata.com/tools/shopping-basket-price-checker.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-30-liv-food-prices",
+   "note": "LinkedIn native video post of Wednesday's reel."
+  },
+  {
+   "id": "2026-12-30-fbr-food-prices",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2026-12-28/reel/foodprices-reel.mp4",
+   "is_aigc": false,
+   "text": "Inflation fell from 19.1% to 1.5%, so why is food still so expensive?\n\nBecause low inflation means prices rise slowly, not that they fall. UK food and soft drinks cost 40.3% more than in January 2021 and average pay is up 33.7%. A shop that cost £100 then costs £140.33 now, and none of the 49 foods ONS tracks is cheaper.\n\nCheck your own basket in the free calculator: link in bio.\n\n#foodprices #costofliving #inflation #datavisualization #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2026-12-30-rd-cro-alpha",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "CRO",
+   "kind": "self",
+   "title": "I simulated 40,000 A/B tests to see what moving alpha from 0.05 to 0.01 really costs",
+   "text": "A lot of teams get told \"use 99% confidence to be safe\". I wanted to see the price of that, so I simulated it.\n\n**Setup.** 20,000 A/A tests where both versions convert at exactly 5% (any win is a false positive), and 20,000 A/B tests where B truly converts 10% better (5.5%). Every test had 31,234 visitors per version, the sample size for 80% power at alpha 0.05. Two-sided two-proportion z-tests, each judged at four alphas.\n\n| Alpha | False winners (no real difference) | Real 10% lift detected |\n|---|---|---|\n| 0.10 | 9.9% | 87.5% |\n| 0.05 | 4.8% | 80.2% |\n| 0.01 | 1.0% | 59.0% |\n| 0.005 | 0.5% | 49.5% |\n\nSo at alpha 0.01 false winners fall to about 1%, but with the same traffic you spot a real 10% lift only 59% of the time. To get back to 80% power at 0.01 you need about 49% more visitors per version.\n\n**What I take from it.** Alpha is a trade between false winners and missed real wins, and with a fixed traffic budget there is no free setting. 0.05 is a reasonable default; 0.01 makes sense when a false win is expensive or hard to undo; 0.10 for cheap, reversible changes. Whatever you choose, set it before you look.\n\n**Limits.** One baseline rate (5%), one effect size (10% relative), fixed-horizon tests with no peeking. Sequential testing and multiple variants change the picture.\n\nWrite-up with the Python script and the CSV of results: https://truthwithdata.com/blog/what-is-alpha-in-statistics.html\n\nHow do you set alpha for tests with very different downside risk, and does your team decide it per test or once for everything?",
+   "note": "r/CRO (rules and post requirements checked 24 Dec: no rules, no flair required). Last post there 13 Nov. Numbers from the alpha article (simulation, seed 20261215). One link, no utm. Posted by hand."
+  },
+  {
+   "id": "2026-12-31-li-food-items",
+   "date": "2026-12-31",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "Which foods have gone up the most since 2021? I checked all 49 foods and drinks the ONS tracks, January 2021 to November 2026.\n\nThe biggest rises: olive oil +125%, bottled water +72%, sugar +67%, eggs +64%, beef +63%, whole milk +55%.\n\nThe smallest: pizza and quiche +12%, chips and potato products +13%, frozen seafood and rice +16% each, bacon and ham +18%, flour +20%.\n\nThe ones people talk about sit in between: coffee +43%, chocolate +42%, cheese +40%, butter +39%, bread +32%.\n\nTwo numbers stood out. None of the 49 is cheaper than in January 2021. And 39 of 49 rose faster than average weekly pay (+33.7%).\n\nSome prices have come down from their peaks: olive oil is 12.8% below its November 2024 high, and 15 items are cheaper than a year ago. Olive oil is still more than double its January 2021 price.\n\nThe limits: each figure is an index averaging many products and shops, not one pack in one shop, and small items such as offal and flour are noisy because few prices are collected.\n\nWhich price rise has changed what you buy?\n\n#FoodPrices #CostOfLiving #DataAnalysis",
+   "first_comment": "All 49 items, the data and the code: https://truthwithdata.com/blog/why-is-food-still-so-expensive.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-31-li-food-items and a calculator for your own basket: https://truthwithdata.com/tools/shopping-basket-price-checker.html?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-31-li-food-items",
+   "images": [
+    "img/2026-12-28/li/food-prices-every-item-since-2021.png"
+   ],
+   "note": "Image: Figure 4 of the article (all 49 items)."
+  },
+  {
+   "id": "2026-12-31-ig-foodwhich",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Which foods have gone up the most since 2021? Olive oil +125%, sugar +67%, eggs +64%, beef +63%. The smallest rises are rice and pizza, +16% and +12%. None of the 49 foods ONS tracks is cheaper, and 39 rose faster than average pay.\n\nTick the foods you buy in the free basket calculator: link in bio.\n\n#foodprices #costofliving #oliveoil #datavisualization #truthwithdata",
+   "images": [
+    "img/2026-12-28/foodwhich/foodwhich-1.png",
+    "img/2026-12-28/foodwhich/foodwhich-2.png",
+    "img/2026-12-28/foodwhich/foodwhich-3.png",
+    "img/2026-12-28/foodwhich/foodwhich-4.png",
+    "img/2026-12-28/foodwhich/foodwhich-5.png",
+    "img/2026-12-28/foodwhich/foodwhich-6.png",
+    "img/2026-12-28/foodwhich/foodwhich-7.png"
+   ],
+   "note": "Second carousel on the food prices article: item by item."
+  },
+  {
+   "id": "2026-12-31-igs-foodwhich",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-28/story/foodwhich-story.jpg"
+   ],
+   "note": "Story from slide 1."
+  },
+  {
+   "id": "2027-01-01-rd-dib-food-items",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "dataisbeautiful",
+   "kind": "image",
+   "title": "[OC] Price change of 49 UK foods and drinks, January 2021 to November 2026: none is cheaper, 39 rose faster than pay",
+   "images": [
+    "img/reddit/food-prices-every-item-since-2021.png"
+   ],
+   "first_comment": "What it shows: the change in the ONS consumer price index for each of 49 food and drink items, January 2021 to November 2026. Orange bars rose faster than average weekly pay (+34%), green bars slower; the dashed line is the food average (+40%). The black tick marks each item's highest point since 2021, so you can see which have come back down (olive oil is 13% below its peak, still +125%).\n\nData: ONS consumer price inflation dataset (released 16 Dec 2026, data to November 2026) and ONS average weekly earnings (KAB9, total pay, to October 2026). Tools: Python (pandas, matplotlib) for the analysis and chart, checked independently in R.\n\nCaveats: each item is an index averaging many products and shops, not one pack in one shop. Offal, flour and cocoa have small weights and few price quotes, so their changes are noisier. Average pay is a mean before tax.\n\nFull write-up with the code and data: https://truthwithdata.com/blog/why-is-food-still-so-expensive.html\n\nI'd welcome design feedback: is sorting by size with the peak tick too much to read, or would you drop the tick?",
+   "note": "r/dataisbeautiful (rules and post requirements checked 24 Dec: [OC] and sources in the first top-level comment, plain title, not personal or US-politics data; no flair). 12 days after the last post there (20 Dec). Posted by hand."
+  },
+  {
+   "id": "2027-01-02-ig-foodwhy",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "Is it the supermarkets? Is it just Britain? Manufacturers' costs rose 38.3% and shop food prices 40.3%. The competition regulator found the largest grocers' margins fell from 3.2% to 1.8% in 2022/23. Food rose 37.0% in the EU and 28.3% in the US over the same years.\n\nWhat the data can't say: whether margins have widened since the regulator stopped monitoring in 2024.\n\nFull analysis and code: link in bio.\n\n#foodprices #supermarkets #inflation #datajournalism #truthwithdata",
+   "images": [
+    "img/2026-12-28/foodwhy/foodwhy-1.png",
+    "img/2026-12-28/foodwhy/foodwhy-2.png",
+    "img/2026-12-28/foodwhy/foodwhy-3.png",
+    "img/2026-12-28/foodwhy/foodwhy-4.png",
+    "img/2026-12-28/foodwhy/foodwhy-5.png",
+    "img/2026-12-28/foodwhy/foodwhy-6.png",
+    "img/2026-12-28/foodwhy/foodwhy-7.png"
+   ],
+   "note": "Third carousel on the food prices article: supermarkets and other countries."
+  },
+  {
+   "id": "2027-01-02-igs-foodwhy",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2026-12-28/story/foodwhy-story.jpg"
+   ],
+   "note": "Story from slide 1."
+  },
+  {
+   "id": "2027-01-03-nl-food-prices",
+   "date": "2027-01-03",
+   "time": "08:00",
+   "platform": "newsletter",
+   "subject": "Inflation fell. Why didn't food prices? (one chart)",
+   "text": "<p>Hi,</p>\n<h2>This week: why is food still so expensive when inflation has fallen?</h2>\n<p><img src=\"https://truthwithdata.github.io/social/img/2026-12-28/li/food-prices-poster-1080x1350.png\" alt=\"Twelve everyday foods drawn as discs sized by their price now relative to January 2021, olive oil up 125%\" width=\"540\" style=\"max-width:100%;height:auto\"></p>\n<p>UK food inflation fell from 19.1% in March 2023 to 1.5% in November 2026, but food and soft drinks still cost 40.3% more than in January 2021, and the price index is at a record high. Low inflation means prices rise slowly, not that they fall. Average weekly pay is up 33.7%, so it has caught up with prices in general but not with food. Of the 49 foods the ONS tracks, none is cheaper than it was. These are price indices, averages across many products and shops, so your own basket will differ.</p>\n<p><a href=\"https://truthwithdata.com/blog/why-is-food-still-so-expensive.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2027-01-03-nl-food-prices\">Read the analysis</a> or <a href=\"https://truthwithdata.com/tools/shopping-basket-price-checker.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2027-01-03-nl-food-prices\">check what your own basket costs now</a>.</p>\n<p>Vishal</p>",
+   "note": "Image: the article's poster (copied into this repo). The previous Kit newsletter (27 Dec) covered fertility."
+  }
+ ]
+}
