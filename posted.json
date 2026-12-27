@@ -818,6 +818,13 @@
       "platform": "instagram",
       "at": "2026-12-26T19:00:10Z",
       "ref": "18094531040312823"
+    },
+    {
+      "id": "2026-12-27-nl-fertility",
+      "platform": "newsletter",
+      "at": "2026-12-27T07:58:00Z",
+      "ref": null,
+      "skipped": "Kit not connected"
     }
   ]
 }
