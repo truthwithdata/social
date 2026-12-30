@@ -873,6 +873,19 @@
       "platform": "linkedin",
       "at": "2026-12-30T07:58:00Z",
       "ref": "urn:li:share:7543948201981161472"
+    },
+    {
+      "id": "2026-12-30-tt-food-prices",
+      "platform": "tiktok",
+      "at": "2026-12-30T07:58:00Z",
+      "ref": "v_inbox_file~v2.7725002771828623382"
+    },
+    {
+      "id": "2026-12-30-x-food",
+      "platform": "x",
+      "at": "2026-12-30T07:58:00Z",
+      "ref": "",
+      "skipped": "X not connected"
     }
   ]
 }
