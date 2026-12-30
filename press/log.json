@@ -62,6 +62,15 @@
       "file": "control room: press/2026-12-23-why-is-food-still-so-expensive",
       "outlets": 10,
       "drafts": 10
+    },
+    {
+      "slug": "are-british-winters-getting-milder",
+      "article": "blog/are-british-winters-getting-milder.html",
+      "title": "Are British Winters Really Getting Milder? 367 Winters of Data",
+      "date": "2026-12-30",
+      "file": "control room: press/2026-12-30-are-british-winters-getting-milder",
+      "outlets": 8,
+      "drafts": 8
     }
   ]
 }
