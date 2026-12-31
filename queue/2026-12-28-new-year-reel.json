@@ -8,7 +8,7 @@
    "platform": "tiktok",
    "kind": "draft",
    "video": "img/2026-12-28/reel/new-year-2027-reel-tiktok.mp4",
-   "is_aigc": false,
+   "is_aigc": true,
    "text": "Happy New Year! 2027 is a blank chart, and you get to draw the line. PS: if you run a local business, our review reports and planning leads are free for the first four weeks, with no card needed. Link in bio. #happynewyear #newyear2027 #dataviz #smallbusinessuk #truthwithdata",
    "note": "TikTok inbox draft (cover-first). It already has music and a voice, so no added sound is needed. Post it at about 14:00, with the other platforms."
   },
@@ -21,7 +21,7 @@
    "video": "img/2026-12-28/reel/new-year-2027-reel.mp4",
    "cover": "img/2026-12-28/reel/new-year-2027-reel-cover.jpg",
    "text": "Happy New Year from Truth with Data!\n\n2027 is a blank chart, and you get to draw the line. To everyone who read, watched, shared or questioned our charts in 2026: thank you.\n\nAnd a little idea if you run a local business. Our review reports tell you what your Google reviews say in plain English, from £12 a month. Our planning leads send new local applications to your inbox, from £19 a month. The first four weeks of either are free, with no card needed.\n\nSend us a message, or see the services page at truthwithdata.com.\n\n#happynewyear #newyear2027 #dataviz #smallbusinessuk #truthwithdata",
-   "note": "Original animation (17 s). Voice: HeyGen Joanna, recut from the Christmas recording. Music: own arrangement of the traditional Auld Lang Syne. The chart is decorative, not data."
+   "note": "Original animation (32 s). Voice: Supertonic 2 (AI voice, disclosed on the end screen). Music: own arrangement of the traditional Auld Lang Syne. The chart is decorative, not data."
   },
   {
    "id": "2027-01-01-liv-new-year",
@@ -40,7 +40,7 @@
    "platform": "facebook",
    "kind": "reel",
    "video": "img/2026-12-28/reel/new-year-2027-reel.mp4",
-   "is_aigc": false,
+   "is_aigc": true,
    "text": "Happy New Year from Truth with Data!\n\n2027 is a blank chart, and you get to draw the line. To everyone who read, watched, shared or questioned our charts in 2026: thank you.\n\nAnd a little idea if you run a local business. Our review reports tell you what your Google reviews say in plain English, from £12 a month. Our planning leads send new local applications to your inbox, from £19 a month. The first four weeks of either are free, with no card needed.\n\nSend us a message, or see the services page at truthwithdata.com.\n\n#happynewyear #newyear2027 #dataviz #smallbusinessuk #truthwithdata",
    "note": "Facebook Page Reel (Truth with Data page)."
   }
