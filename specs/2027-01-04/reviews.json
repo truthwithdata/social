@@ -1,0 +1,85 @@
+{
+ "out_dir": "img/2027-01-04/reviews",
+ "prefix": "reviews",
+ "source": "Source: Truth with Data calculation; Google Business Profile Help",
+ "slides": [
+  {
+   "type": "title",
+   "h1": "One 1-star review. What does it cost?",
+   "p": "The maths of a Google rating, and a free way to track it.",
+   "kicker": "Swipe &rarr;"
+  },
+  {
+   "type": "stat",
+   "h2": "The repair bill",
+   "big": "9",
+   "p": "five-star reviews to undo one 1-star when your average is <b>4.6</b>. At 4.8 it is <b>19</b>.",
+   "small": "Assumes the rating is the mean of all reviews."
+  },
+  {
+   "type": "bars",
+   "h2": "The higher you are, the more it costs",
+   "bars": [
+    {
+     "label": "4.2 average",
+     "value": 4,
+     "text": "4"
+    },
+    {
+     "label": "4.6 average",
+     "value": 9,
+     "text": "9"
+    },
+    {
+     "label": "4.7 average",
+     "value": 13,
+     "text": "13"
+    },
+    {
+     "label": "4.8 average",
+     "value": 19,
+     "text": "19"
+    },
+    {
+     "label": "4.9 average",
+     "value": 39,
+     "text": "39"
+    }
+   ],
+   "highlight": 4,
+   "p": "Five-star reviews needed to win back one 1-star."
+  },
+  {
+   "type": "stat",
+   "h2": "Small businesses feel it first",
+   "big": "4.6 &rarr; 4.5",
+   "p": "At <b>40 reviews</b>, one 1-star pulls 4.6 down to 4.51 and Google shows 4.5. At <b>400</b>, it is 4.591: still 4.6.",
+   "small": "The count to repair does not depend on review numbers."
+  },
+  {
+   "type": "stat",
+   "h2": "Big ones climb slower",
+   "big": "19 vs 182",
+   "tone": "amber",
+   "p": "five-star reviews in a row to go from 4.2 to a shown 4.5, at 40 reviews versus 400.",
+   "small": "Same rating, very different job."
+  },
+  {
+   "type": "list",
+   "h2": "The free tracking method",
+   "items": [
+    "Switch on <b>Customer activity</b> alerts",
+    "Every Monday, note rating and review count for you and 3 rivals",
+    "A free Google Sheets script adds the date and emails the change"
+   ],
+   "p": "About five minutes a week."
+  },
+  {
+   "type": "cta",
+   "h2": "Free guide and rating calculator",
+   "p": "The full method, the script and the maths behind every number.",
+   "cta": "Link in bio",
+   "small": "It tracks by hand: Google&rsquo;s terms don&rsquo;t allow fetching ratings automatically."
+  }
+ ]
+}
