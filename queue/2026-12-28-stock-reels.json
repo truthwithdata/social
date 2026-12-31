@@ -45,8 +45,8 @@
    "note": "Facebook Page Reel (Truth with Data page)."
   },
   {
-   "id": "2027-01-01-tt-card-shuffle",
-   "date": "2027-01-01",
+   "id": "2027-01-02-tt-card-shuffle",
+   "date": "2027-01-02",
    "time": "08:00",
    "platform": "tiktok",
    "kind": "draft",
@@ -56,8 +56,8 @@
    "note": "TikTok inbox draft (cover-first -tiktok.mp4). Add a sound and post it yourself at about 14:00, when the same reel goes out on Instagram, LinkedIn and Facebook."
   },
   {
-   "id": "2027-01-01-igr-card-shuffle",
-   "date": "2027-01-01",
+   "id": "2027-01-02-igr-card-shuffle",
+   "date": "2027-01-02",
    "time": "14:00",
    "platform": "instagram",
    "kind": "reel",
@@ -67,18 +67,18 @@
    "note": "Stock footage from Pixabay (free for commercial use, no attribution required), brand text cards, Kokoro TTS voiceover (bf_emma), logo outro, designed cover. Over 60 s for TikTok Creator Rewards. Figures: analysis/reels_maths_2026_12b.py."
   },
   {
-   "id": "2027-01-01-liv-card-shuffle",
-   "date": "2027-01-01",
+   "id": "2027-01-02-liv-card-shuffle",
+   "date": "2027-01-02",
    "time": "14:00",
    "platform": "linkedin",
    "video": "img/2026-12-28/reel/card-shuffle-reel.mp4",
    "text": "Every properly shuffled deck of cards is almost certainly an order that has never existed before.\n\n52 cards can be arranged in 52! ways: 52 × 51 × 50 and so on down to 1. That is a 68-digit number, about 8 × 10^67.\n\nIf a machine had shuffled a billion decks every second since the Big Bang, it would have produced about 4 × 10^26 orders. That is less than a trillion-trillion-trillionth of the total.\n\nIt's my favourite example of how quickly combinations explode, and why brute-forcing a good password or a large search space is hopeless.\n\nWhere have you seen combinatorial explosion bite in your own work?\n\n#Probability #Maths #DataScience",
-   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-01-liv-card-shuffle",
+   "first_comment": "More questions answered with public data, each with the method and code: https://truthwithdata.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-02-liv-card-shuffle",
    "note": "LinkedIn native video post of the same reel."
   },
   {
-   "id": "2027-01-01-fbr-card-shuffle",
-   "date": "2027-01-01",
+   "id": "2027-01-02-fbr-card-shuffle",
+   "date": "2027-01-02",
    "time": "14:00",
    "platform": "facebook",
    "kind": "reel",
