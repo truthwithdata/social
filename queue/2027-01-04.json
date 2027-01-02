@@ -1,0 +1,231 @@
+{
+ "week": "2027-01-04",
+ "posts": [
+  {
+   "id": "2027-01-04-rd-indiainv-gold-sensex",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "IndiaInvestments",
+   "kind": "self",
+   "title": "Gold vs Sensex since April 1993: 11.3% a year vs 11.0% on price, but gold won only about a third of 10-year windows once dividends are counted",
+   "text": "I compared gold in rupees with the Sensex for every month from April 1993 to October 2026 (403 monthly averages), because the usual \"gold beat the Sensex\" or \"Sensex beat gold\" headlines depend almost entirely on the start date.\n\n**Whole period:** gold 11.3% a year, the Sensex 11.0% a year on price alone. The Sensex does not include dividends, so I added an assumed 1.25% a year yield (my assumption, not a measured series), which puts it at roughly 12.4%. The correlation between their monthly returns is -0.04.\n\n**Why the headlines disagree:** gold beat the Sensex over the last 3, 5, 10 and 20 years to October 2026, helped by a record gold price and a 12% fall in the Sensex over the past year. Over 15, 25 and 30 years the Sensex (with dividends) is ahead.\n\n**Every start month:** across all 283 ten-year windows, gold beat the Sensex 47% of the time on price and about 33% of the time with the 1.25% dividend. The median 10-year return was 10.8% a year for gold and 13.7% for the Sensex with dividends. These windows overlap heavily: there are only three separate 10-year periods in 33 years, so read the shares as a description of this history, not as odds.\n\n**The rupee is doing some of the work:** in dollars gold rose 7.7% a year, while the rupee lost 3.4% a year against the dollar, which adds almost as much again for an Indian buyer.\n\n**Risk:** the largest fall from a high was -25% for gold (Feb 1996 to Jul 1999) and -55% for the Sensex (Dec 2007 to Mar 2009). Gold's longest spell below a previous high was 81 months.\n\n**After inflation (to December 2025):** gold 4.8% a year, the Sensex 5.0% on price and about 6.3% with dividends.\n\n**Limits:** no costs or taxes, and gold uses the international price converted to rupees, so Indian shop prices (import duty, GST, making charges) are higher. Dividends are an assumption. Not a recommendation either way.\n\nData and the Python and R code are in the write-up: https://truthwithdata.com/blog/has-gold-beaten-the-sensex.html\n\nFor those of you who hold both: do you treat gold as a hedge against the rupee, against equities, or neither, and does the 1993-2026 history change that?",
+   "note": "r/IndiaInvestments (rules checked 31 Dec): no buy/sell recommendations, no link-only posts, finance-related; written as a research summary with one link at the end. A different finding from the 10 Dec post there (rolling windows and the rupee effect, not SIP gold shares). 25 days after the last post there. Posted by hand."
+  },
+  {
+   "id": "2027-01-05-li-reviews-bill",
+   "date": "2027-01-05",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "At a 4.6 Google rating, it takes 9 five-star reviews to undo a single 1-star review.\n\nAt 4.8 it takes 19. At 4.9 it takes 39.\n\nI worked out the arithmetic, treating a Google rating as the mean of all reviews shown to one decimal place:\n\n1. The repair bill depends on where your rating starts, not on how many reviews you have. For an average of exactly 4.0 to 4.9 it is 3, 4, 4, 5, 6, 7, 9, 13, 19 and 39 five-star reviews.\n2. Small businesses feel the drop first. At 40 reviews, one 1-star pulls a 4.6 down to 4.51, so Google shows 4.5. At 400 reviews it moves to 4.591 and Google still shows 4.6.\n3. Big ones climb slower. Going from 4.2 to a shown 4.5 takes 19 five-star reviews in a row at 40 reviews and 182 at 400.\n\nThe limit: this assumes the rating is the plain mean of every review. Google does not publish its exact method, so treat the numbers as the arithmetic of a simple average.\n\nIf you run a small business, do you know your rating and your three closest competitors' this week?\n\n#GoogleReviews #SmallBusiness #DataAnalysis",
+   "first_comment": "The maths, the free rating calculator and a free weekly tracking method: https://truthwithdata.com/blog/how-to-track-google-reviews-for-free.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-05-li-reviews-bill",
+   "images": [
+    "img/2027-01-04/li/google-reviews-repair-bill.png"
+   ],
+   "note": "Image: the article's repair bill poster, rendered from its SVG. New article, published 29 Dec."
+  },
+  {
+   "id": "2027-01-05-ig-reviews",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "One bad review. What does it really cost?\n\nAt a 4.6 Google average, one 1-star review takes 9 five-star reviews to undo. At 4.8 it takes 19. It depends on your rating, not on how many reviews you have.\n\nSmall businesses feel it first: at 40 reviews a 4.6 drops to 4.51 and Google shows 4.5. At 400 reviews it stays 4.6.\n\nThe free guide, rating calculator and tracking script: link in bio.\n\n#googlereviews #smallbusiness #localbusiness #datavisualization #truthwithdata",
+   "images": [
+    "img/2027-01-04/reviews/reviews-1.png",
+    "img/2027-01-04/reviews/reviews-2.png",
+    "img/2027-01-04/reviews/reviews-3.png",
+    "img/2027-01-04/reviews/reviews-4.png",
+    "img/2027-01-04/reviews/reviews-5.png",
+    "img/2027-01-04/reviews/reviews-6.png",
+    "img/2027-01-04/reviews/reviews-7.png"
+   ],
+   "note": "Lead carousel for the new article (published 29 Dec)."
+  },
+  {
+   "id": "2027-01-05-igs-reviews",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2027-01-04/story/reviews-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker by hand if you like."
+  },
+  {
+   "id": "2027-01-06-li-nhs-wait",
+   "date": "2027-01-06",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "How long will you actually wait for NHS treatment in England? There are two honest answers, and they differ.\n\nI used NHS England's own figures for every provider and specialty in August 2026, the latest in my analysis.\n\n1. The list is 7.37 million pathways, which is about 6.24 million people, because some people wait for more than one thing.\n2. The median wait so far for people still on the list is 12.2 weeks. One in 12 had waited 38.8 weeks or more.\n3. People admitted for treatment that month had waited a median of 13.0 weeks, with the 95th percentile at 56.2 weeks.\n4. Where you go matters: median waits across 117 large NHS trusts run from 7.7 to 17.8 weeks.\n5. 65.2% of people wait under 18 weeks, against a 92% standard that was last met in September 2015. At the recent pace it returns around 2032 to 2035, not by the March 2029 target.\n\nThe limits: NHS England publishes counts by week band, so medians and percentiles are interpolated within bands, and a wait so far is not a final wait. Trust differences partly reflect case mix.\n\nIf you have been referred in the last year, how did your wait compare with the typical one?\n\n#NHS #HealthData #DataAnalysis",
+   "first_comment": "The analysis, with a free lookup by hospital and specialty, and the Python and R code: https://truthwithdata.com/blog/how-long-will-i-wait-for-nhs-treatment.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-06-li-nhs-wait",
+   "images": [
+    "img/2027-01-04/li/nhs-waiting-list-and-18-week-performance-2007-2026.png",
+    "img/2027-01-04/li/nhs-trust-median-waits.png"
+   ],
+   "note": "Images: two charts from the NHS waits article (rendered from SVGs). Article published 10 Nov and last covered the week of 16 Nov; data are August 2026, the latest in the article."
+  },
+  {
+   "id": "2027-01-06-x-reviews",
+   "date": "2027-01-06",
+   "time": "08:00",
+   "platform": "x",
+   "thread": [
+    "At a 4.6 Google rating, it takes 9 five-star reviews to undo one 1-star review. At 4.8 it takes 19. I worked out the arithmetic and a free way to track it. Thread.",
+    "For an average of exactly 4.0 to 4.9, one 1-star needs 3, 4, 4, 5, 6, 7, 9, 13, 19 and 39 five-star reviews to win back. It depends on your rating, not on how many reviews you have.",
+    "Small businesses feel the drop first. At 40 reviews, one 1-star pulls a 4.6 down to 4.51, so Google shows 4.5. At 400 reviews it moves to 4.591 and Google still shows 4.6.",
+    "Going from 4.2 to a shown 4.5 takes 19 five-star reviews in a row at 40 reviews and 182 at 400.",
+    "The free method: switch on Google's Customer activity alerts, then each Monday note your rating and review count and three competitors'. A free Google Sheets script adds the date and emails you the change. About five minutes a week.",
+    "It tracks by hand, because Google's terms don't allow fetching ratings automatically. Assumes the rating is the mean of all reviews. Guide, script and calculator: https://truthwithdata.com/blog/how-to-track-google-reviews-for-free.html?utm_source=x&utm_medium=social&utm_campaign=2027-01-06-x-reviews"
+   ],
+   "images": [
+    "img/2027-01-04/li/google-reviews-repair-bill.png"
+   ],
+   "note": "Skipped automatically until X is connected."
+  },
+  {
+   "id": "2027-01-06-tt-reviews",
+   "date": "2027-01-06",
+   "time": "08:00",
+   "platform": "tiktok",
+   "kind": "draft",
+   "video": "img/2027-01-04/reel/reviews-reel-tiktok.mp4",
+   "is_aigc": false,
+   "text": "One 1-star Google review takes 9 five-star reviews to undo at a 4.6 average, and 19 at 4.8. It depends on your rating, not on how many reviews you have. At 40 reviews a 4.6 drops to 4.51 and Google shows 4.5; at 400 reviews it stays 4.6. Free tracking guide: link in bio. #googlereviews #smallbusiness #localbusiness #datajournalism #truthwithdata",
+   "note": "TikTok inbox draft of Wednesday's reel (carousel slides, not AI footage). Add a sound and post it yourself at about 14:00, when the reel goes out on Instagram, LinkedIn and Facebook."
+  },
+  {
+   "id": "2027-01-06-igr-reviews",
+   "date": "2027-01-06",
+   "time": "14:00",
+   "platform": "instagram",
+   "kind": "reel",
+   "video": "img/2027-01-04/reel/reviews-reel.mp4",
+   "cover": "img/2027-01-04/reel/reviews-reel-cover.jpg",
+   "text": "One bad Google review. What does it really cost?\n\nAt a 4.6 average it takes 9 five-star reviews to undo one 1-star review. At 4.8 it takes 19. It depends on your rating, not on how many reviews you have. At 40 reviews a 4.6 drops to 4.51 and Google shows 4.5. At 400 reviews it stays 4.6.\n\nThe free guide, rating calculator and weekly tracking script: link in bio.\n\n#googlereviews #smallbusiness #localbusiness #datavisualization #truthwithdata",
+   "note": "22 s: the seven reviews slides plus the logo outro. Silent via the API."
+  },
+  {
+   "id": "2027-01-06-liv-reviews",
+   "date": "2027-01-06",
+   "time": "14:00",
+   "platform": "linkedin",
+   "video": "img/2027-01-04/reel/reviews-reel.mp4",
+   "text": "What does one 1-star Google review really cost? The short version, in 22 seconds.\n\nAt a 4.6 average it takes 9 five-star reviews to undo one 1-star review, and 19 at 4.8. The number depends on your rating, not on how many reviews you have. At 40 reviews a 4.6 drops to 4.51 and Google shows 4.5; at 400 reviews it stays 4.6.\n\nThis assumes the rating is the plain mean of all reviews, shown to one decimal place.\n\n#GoogleReviews #SmallBusiness #LocalBusiness",
+   "first_comment": "Free rating calculator, tracking script and the full guide: https://truthwithdata.com/blog/how-to-track-google-reviews-for-free.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-06-liv-reviews",
+   "note": "LinkedIn native video post of Wednesday's reel."
+  },
+  {
+   "id": "2027-01-06-fbr-reviews",
+   "date": "2027-01-06",
+   "time": "14:00",
+   "platform": "facebook",
+   "kind": "reel",
+   "video": "img/2027-01-04/reel/reviews-reel.mp4",
+   "is_aigc": false,
+   "text": "One bad Google review. What does it really cost?\n\nAt a 4.6 average it takes 9 five-star reviews to undo one 1-star review. At 4.8 it takes 19. It depends on your rating, not on how many reviews you have. At 40 reviews a 4.6 drops to 4.51 and Google shows 4.5. At 400 reviews it stays 4.6.\n\nThe free guide, rating calculator and weekly tracking script: link in bio.\n\n#googlereviews #smallbusiness #localbusiness #datavisualization #truthwithdata",
+   "note": "Facebook Page Reel (Truth with Data page)."
+  },
+  {
+   "id": "2027-01-06-rd-dataanalysis-happiness",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "dataanalysis",
+   "kind": "self",
+   "title": "Life satisfaction vs income for 144 countries: a line in dollars fits poorly (R² 0.46), a line in log dollars fits well (R² 0.62). How would you show the thin top end?",
+   "text": "I matched the World Happiness Report 2026 life evaluations (0 to 10, three-year average for 2023 to 2025) with World Bank GDP per person (PPP, constant 2021 dollars) for 144 countries, to test two popular claims: that money does not buy happiness, and that it stops mattering above about $75,000.\n\n**Method:** every regression uses income on a log scale (base 2), so a slope means \"points per doubling of income\". I checked each headline number with an independent R script, which matched the Python results to within rounding.\n\n**Findings:**\n- Slope +0.55 points per doubling (95% CI 0.48 to 0.62); income accounts for 62% of the differences between countries (R²). A straight line in raw dollars gives R² 0.46.\n- Same slope in every three-year window since 2009-2011: R² 61% to 68%, slope 0.52 to 0.57.\n- No bend: adding a curve term improves nothing (t = 0.37). Fitting the poorest, middle and richest third separately gives +0.40, +0.45 and +0.54 per doubling.\n- The thin end: only 26 countries have GDP per person above $50,000, and within them the slope is +0.27 with a 95% interval from -0.25 to 0.78. So I can't rule out a flattening there, or a steeper rise.\n- Income leaves a lot unexplained: the typical country sits 0.70 points above or below the line, and for 85% of countries that gap is wider than the survey's own margin of error.\n- Splitting the World Happiness Report's six factors with a Shapley decomposition (they explain 83% of the variation between 145 countries): social support 34% of what they explain, GDP 22%, freedom 20%, healthy life expectancy 18%.\n\n**Limits:** these are associations between countries, not proof of cause, and country averages say little about any one person.\n\nCharts, data and code: https://truthwithdata.com/blog/does-money-buy-happiness.html\n\nTwo questions for people who do this kind of work: is the log-income slope the best way to report it to a general audience, and how would you present the 26-country top end without overclaiming either a plateau or a continued rise?",
+   "note": "r/dataanalysis (rules checked 31 Dec: civil, no personal information, no spam, no URL shorteners or social links). 14 days after the last post there (23 Dec). Method-focused angle, different from the 8 Dec r/dataisbeautiful and 12 Dec r/datasets posts on this article. Posted by hand."
+  },
+  {
+   "id": "2027-01-07-li-reviews-track",
+   "date": "2027-01-07",
+   "time": "08:00",
+   "platform": "linkedin",
+   "text": "Google tells you when you get a new review. It does not show you your trend, or what your competitors are doing.\n\nYou can track both for free with about five minutes a week. This is the method I wrote up:\n\n1. Switch on \"Customer activity\" notifications in your Google Business Profile, so you hear about each new review. Check they go to an inbox someone actually reads.\n2. Every Monday, note your star rating and review count, and those of three competitors your customers genuinely choose between. Same trade, same area, similar price.\n3. Keep it in a Google Sheet, one row per week. A free Apps Script can add the date, work out what changed and email you a summary.\n4. Read it with the arithmetic in mind: at a 4.6 average, one 1-star takes 9 five-star reviews to undo.\n\nOne limit worth stating: the script does not fetch ratings from Google, because Google's terms do not allow it. You type the numbers in. I think that is the right trade for a free method.\n\nDisclosure: I also sell a paid review report. Nothing in the free method is held back to push you towards it.\n\nWho tracks their competitors' reviews now, and how?\n\n#GoogleReviews #LocalBusiness #SmallBusiness",
+   "first_comment": "The step-by-step guide, the free script and the rating calculator: https://truthwithdata.com/blog/how-to-track-google-reviews-for-free.html?utm_source=linkedin&utm_medium=social&utm_campaign=2027-01-07-li-reviews-track",
+   "images": [
+    "img/2027-01-04/li/google-reviews-climb-4-2-to-4-5.png"
+   ],
+   "note": "Image: the article's chart on climbing from 4.2 to 4.5 (rendered from its SVG). Includes the article's own disclosure of the paid report."
+  },
+  {
+   "id": "2027-01-07-ig-nhs",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "How long will you actually wait for NHS treatment in England?\n\nAt the end of August 2026 the typical person on the list had waited 12.2 weeks so far, and 1 in 12 had waited 38.8 weeks or more. People admitted for treatment had waited a median of 13.0 weeks. Across 117 large trusts the median runs from 7.7 to 17.8 weeks.\n\nCheck a hospital and specialty in the free lookup: link in bio.\n\n#nhs #waitinglist #healthdata #datavisualization #truthwithdata",
+   "images": [
+    "img/2027-01-04/nhs/nhs-1.png",
+    "img/2027-01-04/nhs/nhs-2.png",
+    "img/2027-01-04/nhs/nhs-3.png",
+    "img/2027-01-04/nhs/nhs-4.png",
+    "img/2027-01-04/nhs/nhs-5.png",
+    "img/2027-01-04/nhs/nhs-6.png",
+    "img/2027-01-04/nhs/nhs-7.png"
+   ],
+   "note": "Carousel from the NHS waits article (data are August 2026)."
+  },
+  {
+   "id": "2027-01-07-igs-nhs",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2027-01-04/story/nhs-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker by hand if you like."
+  },
+  {
+   "id": "2027-01-08-rd-dataviz-reviews-stars",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "platform": "reddit",
+   "subreddit": "datavisualization",
+   "kind": "image",
+   "title": "[OC] One red star = one 1-star review; the gold stars are the 5-star reviews needed to win the average back, for ratings from 4.0 to 4.9",
+   "images": [
+    "img/reddit/google-reviews-repair-bill.png"
+   ],
+   "first_comment": "What it shows: for a Google rating that averages exactly 4.0 to 4.9, how many five-star reviews it takes to undo one new 1-star review. It is 3, 4, 4, 5, 6, 7, 9, 13, 19 and 39. The count does not depend on how many reviews a business has; how far the 1-star drags the average down in the meantime does (at 40 reviews a 4.6 falls to 4.51, at 400 to 4.591).\n\nMethod: the rating is treated as the mean of all star ratings, shown to one decimal place (Google doesn't publish its rounding rule), and the average is assumed to start at exactly the stated value. The tables were computed in Python with exact fractions and checked independently in R. Google does not publish its exact method, so this is the arithmetic of a simple average.\n\nI'd welcome design feedback: counting stars is easy to read up to about 9, but the 4.9 row (39 stars) wraps onto two lines. Would you keep the stars, or switch to a bar for the larger values?\n\nWrite-up with the full calculation: https://truthwithdata.com/blog/how-to-track-google-reviews-for-free.html",
+   "note": "r/datavisualization (rules page is empty, checked 31 Dec; asks for design feedback). 12 days after the last post there (27 Dec). The method note follows the article's 'How we worked out the numbers' section (exact fractions in Python, checked in R). Posted by hand."
+  },
+  {
+   "id": "2027-01-09-ig-salary",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "platform": "instagram",
+   "text": "What is a salary really worth in another country?\n\nIn the median of 164 countries, $1,000 changed at the market rate buys what $2,075 buys in the US. In India it is $4,393.\n\nRs 1 lakh a month buys the same average basket as about £3,536 a month in the UK, but sits far higher up India's pay ladder (6.7 times the median, against 1.3 times for £3,536 in the UK).\n\nFree salary converter: link in bio.\n\n#salary #purchasingpower #personalfinance #datavisualization #truthwithdata",
+   "images": [
+    "img/2027-01-04/salary/salary-1.png",
+    "img/2027-01-04/salary/salary-2.png",
+    "img/2027-01-04/salary/salary-3.png",
+    "img/2027-01-04/salary/salary-4.png",
+    "img/2027-01-04/salary/salary-5.png",
+    "img/2027-01-04/salary/salary-6.png"
+   ],
+   "note": "Carousel from the salary PPP article (World Bank and ILOSTAT data), last covered the week of 30 Nov."
+  },
+  {
+   "id": "2027-01-09-igs-salary",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "platform": "instagram",
+   "kind": "story",
+   "images": [
+    "img/2027-01-04/story/salary-story.jpg"
+   ],
+   "note": "Story from slide 1. Add a link sticker by hand if you like."
+  },
+  {
+   "id": "2027-01-10-nl-nhs-waits",
+   "date": "2027-01-10",
+   "time": "08:00",
+   "platform": "newsletter",
+   "subject": "How long will you actually wait for NHS treatment? (one chart)",
+   "text": "<p>Hi,</p>\n<h2>This week: how long will I actually wait for NHS treatment?</h2>\n<p><img src=\"https://truthwithdata.github.io/social/img/2027-01-04/li/nhs-waiting-list-and-18-week-performance-2007-2026.png\" alt=\"England's NHS waiting list since 2007 and the share waiting under 18 weeks\" width=\"540\" style=\"max-width:100%;height:auto\"></p>\n<p>At the end of August 2026 England's waiting list held 7.37 million pathways, about 6.24 million people. The median wait so far was 12.2 weeks, and 1 in 12 people had waited 38.8 weeks or more. Where you are treated matters: across 117 large trusts the median wait runs from 7.7 to 17.8 weeks. 65.2% of people wait under 18 weeks, against a 92% standard last met in September 2015, and at the recent pace it returns around 2032 to 2035. A wait so far is not a final wait, and trust differences partly reflect case mix.</p>\n<p><a href=\"https://truthwithdata.com/blog/how-long-will-i-wait-for-nhs-treatment.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2027-01-10-nl-nhs-waits\">Read the analysis</a> or <a href=\"https://truthwithdata.com/tools/nhs-waiting-time-lookup.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=2027-01-10-nl-nhs-waits\">check a hospital and specialty</a>.</p>\n<p>Vishal</p>",
+   "note": "Image: the article's national waiting-list chart (copied into this repo). The previous Kit newsletter (3 Jan) covered food prices; the Kit newsletter for the Thursday edition's topic had already had an edition, so the LinkedIn edition uses the new reviews article."
+  }
+ ]
+}

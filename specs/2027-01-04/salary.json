@@ -1,0 +1,15 @@
+{
+ "out_dir": "img/2027-01-04/salary",
+ "prefix": "salary",
+ "source": "Source: World Bank, ILOSTAT",
+ "slides": [
+  {"type": "title", "h1": "What is a salary really worth in another country?", "p": "164 countries, exchange rates against purchasing power.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "$1,000 is not $1,000", "big": "$2,075", "p": "In the median country, $1,000 changed at the market rate buys what <b>$2,075</b> buys in the US.", "small": "Purchasing power parity (PPP), 164 countries."},
+  {"type": "stat", "h2": "In India", "big": "$4,393", "tone": "amber", "p": "is what $1,000 buys in US terms, once local prices are counted.", "small": "Market exchange rates hide what money buys locally."},
+  {"type": "stat", "h2": "Rs 1 lakh a month", "big": "&pound;3,536", "p": "buys the same average basket as about <b>&pound;3,536</b> a month in the UK.", "small": "PPP-equivalent, not a market conversion."},
+  {"type": "bars", "h2": "Where it sits on the pay ladder", "bars": [
+    {"label": "Rs 1 lakh in India (times the median)", "value": 6.7, "text": "6.7x"},
+    {"label": "&pound;3,536 in the UK (times the median)", "value": 1.3, "text": "1.3x"}], "highlight": 0, "p": "Same basket, very different position."},
+  {"type": "cta", "h2": "Try the salary converter", "p": "Free tool, with the data and Python and R code.", "cta": "Link in bio", "small": "Averages, not the cost of your own life."}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "out_dir": "img/2027-01-04/nhs",
+ "prefix": "nhs",
+ "source": "Source: NHS England RTT waiting times, August 2026",
+ "slides": [
+  {"type": "title", "h1": "How long will I actually wait for NHS treatment?", "p": "England&rsquo;s waiting list, using NHS England&rsquo;s own figures for August 2026.", "kicker": "Swipe &rarr;"},
+  {"type": "stat", "h2": "The typical wait so far", "big": "12.2 weeks", "p": "is the median for people on the list. <b>1 in 12</b> had waited 38.8 weeks or more.", "small": "7.37m pathways, about 6.24m people."},
+  {"type": "stat", "h2": "If you need an operation", "big": "13.0 weeks", "p": "was the median wait of people admitted for treatment that month. The 95th percentile was <b>56.2 weeks</b>.", "small": "Different question, different number."},
+  {"type": "stat", "h2": "Where you go matters", "big": "7.7 &rarr; 17.8", "tone": "amber", "p": "weeks: the range of median waits across 117 large NHS trusts.", "small": "Waits differ more between hospitals than between specialties."},
+  {"type": "bars", "h2": "Share waiting under 18 weeks", "bars": [
+    {"label": "Standard (NHS Constitution)", "value": 92, "text": "92%"},
+    {"label": "August 2026", "value": 65.2, "text": "65.2%"},
+    {"label": "March 2024", "value": 57.2, "text": "57.2%"}], "highlight": 1, "p": "The 92% standard was last met in September 2015."},
+  {"type": "stat", "h2": "When could it return?", "big": "2032&ndash;2035", "p": "at the recent pace of improvement, not by the government&rsquo;s March 2029 target. It has not improved since March 2026.", "small": "A projection, not a forecast."},
+  {"type": "cta", "h2": "Check a hospital and specialty", "p": "Free waiting-time lookup, with the analysis, data and code.", "cta": "Link in bio", "small": "Waits so far are not final waits."}
+ ]
+}
